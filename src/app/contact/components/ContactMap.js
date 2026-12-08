@@ -1,6 +1,6 @@
 import SITE_CONFIG from "@/app/SITE_CONFIG";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
-import { FiMapPin, FiPhone, FiClock, FiExternalLink, FiStar } from "react-icons/fi";
+import { FiMapPin, FiPhone, FiClock, FiExternalLink, FiEdit3 } from "react-icons/fi";
 import { TbDeviceLandlinePhone } from "react-icons/tb";
 
 export default function ContactMap() {
@@ -26,8 +26,7 @@ export default function ContactMap() {
                 <div>
                   <h4 className="text-sm font-bold text-slate-900">Address</h4>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mt-0.5">
-                    {SITE_CONFIG.address.line1}, {SITE_CONFIG.address.street},<br />
-                    {SITE_CONFIG.address.city}, {SITE_CONFIG.address.district}, {SITE_CONFIG.address.state} - {SITE_CONFIG.address.postalCode}
+                    {SITE_CONFIG.address.formatted}
                   </p>
                 </div>
               </div>
@@ -37,10 +36,10 @@ export default function ContactMap() {
                 <div>
                   <h4 className="text-sm font-bold text-slate-900">Working Hours</h4>
                   <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
-                    Mon – Fri: 7:30 AM – 8:00 PM<br />
-                    Saturday: 8:30 AM – 5:30 PM<br />
-                    Sunday: 9:00 AM – 4:00 PM<br />
-                    <span className="font-semibold text-blue-700">Elderly Hours: 9:00 AM – 5:00 PM (Daily)</span>
+                    Mon – Fri: {SITE_CONFIG.hoursDisplay.monFri}<br />
+                    Saturday: {SITE_CONFIG.hoursDisplay.saturday}<br />
+                    Sunday: {SITE_CONFIG.hoursDisplay.sunday}<br />
+                    <span className="font-semibold text-blue-700">Elderly Hours: {SITE_CONFIG.hoursDisplay.elderly} (Daily)</span>
                   </p>
                 </div>
               </div>
@@ -77,7 +76,7 @@ export default function ContactMap() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-xs sm:text-sm font-bold text-white transition hover:bg-blue-700 shadow-sm"
               >
-                <span>Get Directions on Google Maps</span>
+                <span>Get Directions</span>
                 <FiExternalLink />
               </a>
               <a
@@ -86,8 +85,8 @@ export default function ContactMap() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-xs sm:text-sm font-bold text-slate-700 transition hover:bg-slate-50"
               >
-                <FiStar className="text-amber-500" />
-                <span>Rate Us on Google</span>
+                <FiEdit3 className="text-blue-600" />
+                <span>Write a review</span>
                 <FiExternalLink />
               </a>
             </div>

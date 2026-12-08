@@ -33,7 +33,7 @@ export default function WhyChooseUs({ location }) {
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Dependable pathology services through modern technology, experienced professionals, and patient care.
+            Pathology services with experienced professionals, free home collection in Garhshankar, and patient care.
           </p>
         </div>
 

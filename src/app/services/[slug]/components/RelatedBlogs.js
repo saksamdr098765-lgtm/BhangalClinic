@@ -24,7 +24,7 @@ export default function RelatedBlogs({ service }) {
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Explore expert-written articles covering symptoms, diagnostic tests, and preventive care.
+            Explore health guides covering symptoms, diagnostic tests, and preventive care.
           </p>
         </div>
 
@@ -44,7 +44,7 @@ export default function RelatedBlogs({ service }) {
               </h3>
 
               <p className="mt-1.5 text-xs leading-5 text-slate-600 sm:text-sm sm:leading-6">
-                Browse our collection of expert-written blogs covering preventive healthcare and wellness.
+                Browse our collection of health guides covering preventive healthcare and wellness.
               </p>
             </div>
 

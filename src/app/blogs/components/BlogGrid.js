@@ -17,7 +17,7 @@ export default function BlogGrid({ blogs = [], totalArticles }) {
           </h2>
 
           <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Browse expert-written articles covering preventive healthcare, laboratory testing, nutrition, and wellness diagnostics.
+            Browse health guides covering preventive healthcare, laboratory testing, nutrition, and wellness diagnostics.
           </p>
         </div>
 

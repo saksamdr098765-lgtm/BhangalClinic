@@ -62,9 +62,9 @@ export default function CTA() {
             </h2>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-              Get reliable pathology testing with expert care,
+              Get convenient diagnostic testing with attentive care,
               doorstep sample collection and accurate digital reports
-              from trusted laboratory professionals.
+              through our diagnostic centre.
             </p>
 
             {/* Medical Trust Items */}

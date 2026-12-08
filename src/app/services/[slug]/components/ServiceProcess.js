@@ -80,7 +80,7 @@ export default function ServiceProcess({ service }) {
               </h3>
 
               <p className="mt-2 text-xs leading-5 text-sky-100 sm:text-base sm:leading-7">
-                Every sample collected follows standardized quality protocols for timely, accurate results.
+                Every sample collected at our centre or at home is processed by our partner laboratories with online digital reports.
               </p>
             </div>
 

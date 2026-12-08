@@ -97,7 +97,7 @@ export default async function TestSlugPage({ params }) {
 
   return (
     <main className="bg-white">
-      <Hero hero={test.hero} />
+      <Hero hero={test.hero} homeCollection={test.homeCollection} />
       <QuickFacts quickFacts={test.quickFacts} />
       <ResultGuide data={test.resultGuide} />
       <WhyChooseUs whyChooseUs={test.whyChooseUs} />

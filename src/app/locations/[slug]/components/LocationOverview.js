@@ -12,7 +12,7 @@ export default function LocationOverview({ location }) {
     "Preventive Health Packages",
     "ECG Services",
     "Home Sample Collection",
-    "Quick Report Delivery",
+    "Reports Within 24 Hours",
   ];
 
   return (
@@ -66,7 +66,7 @@ export default function LocationOverview({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-sm">
-              We provide reliable laboratory testing using modern equipment, experienced staff, and strict quality control standards.
+              We provide ECG at our Garhshankar centre, free home blood collection across Garhshankar, and timely digital reports.
             </p>
 
             {/* Services */}

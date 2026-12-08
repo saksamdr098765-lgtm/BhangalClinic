@@ -54,7 +54,7 @@ export default function AreasWeServe({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-sm">
-              Whether you live in central {location.city} or nearby towns and villages, our laboratory provides dependable diagnostic services with timely reporting and compassionate patient care.
+              Whether you live in {location.city} or nearby villages, visit our centre opposite Civil Hospital, Garhshankar for ECG and blood tests, or book free home sample collection (available across Garhshankar only) with reports delivered online.
             </p>
 
             <div className="mt-4">
@@ -75,7 +75,7 @@ export default function AreasWeServe({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-emerald-100 sm:text-sm">
-              Trained phlebotomists safely collect blood samples from your doorstep across {location.city} and surrounding areas.
+              Trained phlebotomists safely collect blood samples from your doorstep across Garhshankar only (free within Garhshankar).
             </p>
 
             <div className="mt-4 flex items-center justify-between gap-4">

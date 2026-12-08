@@ -54,7 +54,14 @@ export default function RelatedTests({ relatedTests = [] }) {
                     {testName}
                   </p>
                   {test.price && (
-                    <p className="text-xs text-slate-500">₹{test.price}</p>
+                    <div className="flex items-baseline gap-1.5 text-xs">
+                      {(test.originalPrice || test.actualPrice) && (
+                        <span className="text-slate-400 line-through">
+                          ₹{test.originalPrice || test.actualPrice}
+                        </span>
+                      )}
+                      <span className="text-slate-500">₹{test.price}</span>
+                    </div>
                   )}
                 </div>
               </div>

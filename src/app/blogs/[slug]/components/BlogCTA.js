@@ -22,7 +22,7 @@ export default function BlogCTA({ CTA }) {
 
   const description =
     CTA?.description ||
-    "Visit Bhangal Clinical Laboratories opposite Civil Hospital, Garhshankar or request convenient home blood sample collection with verified same-day digital reports.";
+    "Visit Bhangal Clinical Laboratories opposite Civil Hospital, Garhshankar or request convenient home blood sample collection with digital reports within 24 hours.";
 
   const serviceName = CTA?.serviceName || "Test";
   const serviceLink = CTA?.serviceLink;
@@ -37,7 +37,7 @@ export default function BlogCTA({ CTA }) {
         <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-500/20 px-3 py-1 text-xs font-semibold text-cyan-300 backdrop-blur">
           {isEcg
             ? "⚡ In-Lab 12-Lead ECG Testing • Opposite Civil Hospital"
-            : "✓ Free Home Sample Collection in Garhshankar • Same-Day Reports"}
+            : "✓ Free Home Sample Collection in Garhshankar • Reports Within 24 Hours"}
         </span>
 
         <span className="text-xs font-medium text-slate-300">
@@ -129,6 +129,16 @@ export default function BlogCTA({ CTA }) {
               <FaMapMarkerAlt size={11} className="text-red-400" />
             </a>
           </div>
+
+          {/* Home Sample Collection Service Link */}
+          <TrackingLink
+            href="/services/home-sample-collection"
+            tracking={`blog-local-cta-home-collection-${serviceName}`}
+            className="flex items-center justify-center gap-2 rounded-xl border border-cyan-400/30 bg-cyan-950/40 py-2.5 px-3 text-center text-xs font-semibold text-cyan-200 transition hover:bg-cyan-900/60 hover:text-white"
+          >
+            <span>🏠 Free Home Sample Collection Across Garhshankar</span>
+            <FaArrowRight size={10} />
+          </TrackingLink>
         </div>
       </div>
     </section>

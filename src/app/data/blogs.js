@@ -1,6 +1,6 @@
 
 import SITE_CONFIG from "../SITE_CONFIG";
-import { getTestPrice } from "./tests";
+import { ECG_PRICE, getTestPrice } from "./tests";
 
 export const blogs = [
 
@@ -17,7 +17,7 @@ export const blogs = [
   category: "Health Tips",
 
    author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
 
@@ -113,7 +113,7 @@ quickInfo: [
   },
   {
     label: "Report Time",
-    value: "Same Day",
+    value: "Within 24 Hours",
     icon: "clock",
   },
   {
@@ -396,7 +396,7 @@ quickInfo: [
 
     {
       type: "paragraph",
-      text: "Most blood draws take only 5-10 minutes, and results for common tests like CBC, sugar, and lipid profile are usually ready the same day. Fasting for 8-10 hours is recommended for sugar and lipid profile tests to get accurate results, but tests like CBC, thyroid, or Vitamin D generally don't require fasting.",
+      text: "Most blood draws take only 5-10 minutes, and results for common tests like CBC, sugar, and lipid profile are ready within 24 hours. Fasting for 8-10 hours is recommended for sugar and lipid profile tests to get accurate results, but tests like CBC, thyroid, or Vitamin D generally don't require fasting.",
     },
 
     {
@@ -452,12 +452,10 @@ quickInfo: [
     {
       title: "Hoshiarpur",
       description: "Diagnostic laboratory services.",
-      // href: "/locations/hoshiarpur",
     },
     {
       title: "Nawanshahr",
       description: "Health checkups and pathology tests.",
-      // href: "/locations/nawanshahr",
     },
   ],
 },
@@ -533,14 +531,14 @@ quickInfo: [
     {
       question: "How long does a blood test take?",
       answer:
-        "The blood draw itself takes about 5-10 minutes, and results for most routine tests are available the same day.",
+        "The blood draw itself takes about 5-10 minutes, and results are available within 24 hours.",
     },
   ],
 cta: {
   title: "Book Your Blood Test Today",
 
   description:
-    "Looking for reliable blood testing? Book your blood test with convenient home sample collection, affordable pricing, and fast digital reports.",
+    "Looking for reliable blood testing? Book your blood test with convenient home sample collection, affordable pricing, and reports within 24 hours.",
 
   serviceName: "Blood Test",
 
@@ -555,7 +553,7 @@ cta: {
   features: [
     "200+ Blood Tests Available",
     "Home Sample Collection",
-    "Fast Digital Reports",
+    "Reports Within 24 Hours",
     "Affordable Pricing",
     "Experienced Phlebotomists",
   ],
@@ -565,19 +563,33 @@ cta: {
   id: 2,
 
   slug: "ecg-test-full-guide",
-title: "ECG Full Form: Electrocardiogram Test, Procedure, Price & Normal Report",
+  title: "ECG Full Form: Meaning, Normal Report Values & Test Procedure",
+
+  quickDefinition:
+    "ECG stands for Electrocardiogram (also known as EKG). It is a quick, non-invasive diagnostic test that records the electrical signals of your heart to evaluate rhythm, heart rate, and overall cardiac health, helping detect arrhythmias, previous or active heart attacks, and structural heart changes.",
+
+  topCta: {
+    note: "ECG is performed in-house at our centre in Garhshankar (opposite Civil Hospital). Digital reports are available within 24 hours.",
+    links: [
+      { label: "ECG Test Overview", href: "/services/ecg-test" },
+      { label: "Check ECG Price", href: "/prices/ecg-test-price-garhshankar" },
+      { label: "Garhshankar Centre Location", href: "/locations/ecg-test-in-garhshankar" },
+      { label: "Home Blood Sample Collection", href: "/services/home-sample-collection" },
+    ],
+  },
 
   excerpt:
     "Everything you need to know about the ECG test — full form, how it works, procedure steps, cost, preparation, and how to read a normal ECG report.",
 
   category: "Health Tips",
 
-  author: { 
-    name: "Bhangal Clinical Laboratories & ECG Center",
+  author: {
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
 
   publishedAt: "August 18, 2026",
+  updatedAt: "2026-12-01",
 
   readingTime: "9 min read",
 
@@ -600,10 +612,10 @@ title: "ECG Full Form: Electrocardiogram Test, Procedure, Price & Normal Report"
   ],
 
 seo: {
-  title: "ECG Full Form, Normal Report & Price (₹199)",
+  title: "ECG Full Form: Meaning, Normal Report Values & Test Procedure",
 
   description:
-    "ECG full form is Electrocardiogram. See how the 5-minute test works, normal report values and the ₹199 price. In-lab at Garhshankar, same-day report.",
+    "What is the ECG full form? Learn what an electrocardiogram measures, how to read normal report values, test procedure steps, and in-lab pricing in Garhshankar.",
 
     keywords: [
       "ecg",
@@ -654,12 +666,12 @@ seo: {
     },
     {
       label: "Report Time",
-      value: "Same Day",
+      value: "Within 24 Hours",
       icon: "clock",
     },
     {
       label: "Price",
-      value: "₹199",
+      value: `₹${ECG_PRICE}`,
       icon: "price",
     },
     {
@@ -693,7 +705,7 @@ seo: {
   
    {
   type: "paragraph",
-  text: "ECG stands for Electrocardiogram. It is a painless 5–10 minute test that records your heart's electrical activity through small electrodes on your chest, arms and legs. No fasting is needed. At our Garhshankar centre an ECG costs ₹199, with the report the same day.",
+  text: `ECG stands for Electrocardiogram. It is a painless 5–10 minute test that records your heart's electrical activity through small electrodes on your chest, arms and legs. No fasting is needed. At our Garhshankar centre an ECG costs ₹${ECG_PRICE}, with the report within 24 hours.`,
 },
 
 {
@@ -757,7 +769,7 @@ seo: {
 
     {
       type: "paragraph",
-      text: "No fasting is required before an ECG. It's best to avoid applying oils or lotions to your chest on the day of the test, as this can affect electrode contact. Wearing a top that's easy to remove or lift also makes the process quicker — something our technicians often mention to patients booking same-day walk-in appointments.",
+      text: "No fasting is required before an ECG. It's best to avoid applying oils or lotions to your chest on the day of the test, as this can affect electrode contact. Wearing a top that's easy to remove or lift also makes the process quicker — something our technicians often mention to patients booking walk-in appointments (with reports within 24 hours).",
     },
 
     {
@@ -793,7 +805,7 @@ seo: {
 
     {
       type: "paragraph",
-      text: "An ECG report shows a repeating wave pattern for each heartbeat, made up of sections labeled P wave, QRS complex, and T wave. Each part reflects a different phase of your heart's electrical cycle. A normal ECG shows a regular, evenly spaced pattern; irregularities in spacing, height, or shape can point to issues like arrhythmia, heart block, or reduced blood flow — though only a doctor can properly interpret these findings alongside your symptoms and history. Our lab shares digital reports the same day so your doctor can review them without delay.",
+      text: "An ECG report shows a repeating wave pattern for each heartbeat, made up of sections labeled P wave, QRS complex, and T wave. Each part reflects a different phase of your heart's electrical cycle. A normal ECG shows a regular, evenly spaced pattern; irregularities in spacing, height, or shape can point to issues like arrhythmia, heart block, or reduced blood flow — though only a doctor can properly interpret these findings alongside your symptoms and history. Our lab shares digital reports within 24 hours so your doctor can review them without delay.",
     },
 
     {
@@ -815,18 +827,18 @@ seo: {
 
 {
   type: "paragraph",
-  text: "The ECG recording itself takes about 5–10 minutes, and your report is ready the same day. We share digital reports so your doctor can review them without delay.",
+  text: "The ECG recording itself takes about 5–10 minutes, and your report is ready within 24 hours. We share digital reports so your doctor can review them without delay.",
 },
 
    {
   type: "heading",
   level: 2,
-  text: "ECG Test Price in Garhshankar: ₹199",
+  text: `ECG Test Price in Garhshankar: ₹${ECG_PRICE}`,
 },
 
 {
   type: "paragraph",
-  text: "A 12-lead ECG at Bhangal Clinical Laboratories & ECG Center costs ₹199, with the report the same day. You can walk in or call ahead. Bundled packages that include ECG alongside other heart-health screenings are listed below.",
+  text: `A 12-lead ECG at Bhangal Clinical Laboratories & ECG Center costs ₹${ECG_PRICE}, with the report within 24 hours. You can walk in or call ahead. Bundled packages that include ECG alongside other heart-health screenings are listed below.`,
 },
 
     {
@@ -872,7 +884,7 @@ seo: {
       items: [
         {
           title: "Garhshankar",
-          description: "12-Lead ECG test and certified diagnostics.",
+          description: "In-house 12-lead ECG testing and online reports.",
           href: "/locations/ecg-test-in-garhshankar",
         },
         {
@@ -937,7 +949,7 @@ seo: {
     {
       question: "How do I check my ECG report and what does it cost?",
       answer:
-        "Your ECG report is usually ready the same day and shows your heart rate, rhythm, and wave pattern details reviewed by a doctor or technician. ECG is one of the more affordable diagnostic tests — check our current price list for the exact rate.",
+        "Your ECG report is ready within 24 hours and shows your heart rate, rhythm, and wave pattern details reviewed by a doctor or technician. ECG is one of the more affordable diagnostic tests — check our current price list for the exact rate.",
     },
     {
       question: "Which patients need an ECG?",
@@ -952,7 +964,7 @@ seo: {
     {
       question: "Can I book an ECG test at home?",
       answer:
-        "No, ECG testing is performed exclusively at our diagnostic centre opposite Civil Hospital, Garhshankar. An accurate 12-lead ECG requires specialized calibrated equipment, proper electrical grounding, and a quiet, stable resting environment. While blood samples can be collected from your home, ECG tests require a short in-person visit to our lab.",
+        "No, ECG testing is performed exclusively at our diagnostic centre opposite Civil Hospital, Garhshankar. A 12-lead ECG requires proper electrical grounding and a quiet, stable resting environment. While blood samples can be collected from your home, ECG tests require a short visit to our centre.",
     },
     {
       question: "Why is ECG called a 12-lead test?",
@@ -972,7 +984,7 @@ seo: {
 {
   question: "ECG test kitne ka hota hai?",
   answer:
-    "Bhangal Lab Garhshankar me 12-lead ECG test ₹199 me hota hai. Report usi din mil jaati hai.",
+    `Bhangal Lab Garhshankar me 12-lead ECG test ₹${ECG_PRICE} me hota hai. Report 24 ghante ke andar (within 24 hours) mil jaati hai.`,
 },
 {
   question: "ECG ki jaanch kaise hoti hai?",
@@ -987,7 +999,7 @@ seo: {
 {
   question: "ECG report kitne time me milti hai?",
   answer:
-    "ECG ki report usi din mil jaati hai. Recording me khud sirf 5-10 minute lagte hain.",
+    "ECG ki report 24 ghante ke andar (within 24 hours) mil jaati hai. Recording me khud sirf 5-10 minute lagte hain.",
 },
 {
   question: "Kya ECG ghar par ho sakta hai?",
@@ -1000,7 +1012,7 @@ seo: {
     title: "Book Your ECG Test Today",
 
     description:
-      "Looking for reliable ECG testing in Garhshankar? Visit Bhangal Clinical Laboratories & ECG Center opposite Civil Hospital for quick in-lab 12-lead ECG testing, affordable pricing, and fast digital reports.",
+      "Looking for reliable ECG testing in Garhshankar? Visit Bhangal Clinical Laboratories & ECG Center opposite Civil Hospital for quick in-lab 12-lead ECG testing, affordable pricing, and reports within 24 hours.",
 
     serviceName: "ECG Test",
 
@@ -1015,7 +1027,7 @@ seo: {
    features: [
   "Quick & Painless Test",
   "12-Lead Digital ECG",
-  "Fast Digital Reports",
+  "Reports Within 24 Hours",
   "Affordable Pricing",
   "Experienced Technicians",
 ],
@@ -1026,7 +1038,20 @@ seo: {
 
   slug: "cbc-test-full-guide",
 
-  title: "CBC Test: Full Form, Normal Range, Price & What It Detects (Complete Guide)",
+  title: "CBC Full Form: Meaning, Normal Range Chart & Test Components",
+
+  quickDefinition:
+    "CBC stands for Complete Blood Count. It is a routine blood test that measures the cellular components of your blood—including red blood cells, white blood cells, hemoglobin, hematocrit, and platelets—to assess overall health, screen for infections, and identify conditions such as anemia and bleeding disorders.",
+
+  topCta: {
+    note: "Free home blood sample collection across all of Garhshankar.",
+    links: [
+      { label: "CBC Test Details", href: "/tests/cbc-test" },
+      { label: "Check CBC Price", href: "/prices/cbc-test-price-garhshankar" },
+      { label: "Garhshankar Location", href: "/locations/cbc-test-in-garhshankar" },
+      { label: "Book Free Home Collection", href: "/services/home-sample-collection" },
+    ],
+  },
 
   excerpt:
     "Everything about the CBC test — full form, normal range by age and gender, price, procedure, fasting rules, and what abnormal results can mean.",
@@ -1034,11 +1059,12 @@ seo: {
   category: "Health Tips",
 
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
 
   publishedAt: "August 30, 2026",
+  updatedAt: "2026-12-01",
 
   readingTime: "9 min read",
 
@@ -1067,10 +1093,10 @@ seo: {
 ],
 
 seo: {
- title: "CBC Full Form, Normal Range Chart & Price",
+  title: "CBC Full Form: Meaning, Normal Range Chart & What It Checks",
 
   description:
-    "CBC full form: Complete Blood Count. Normal range chart for men, women & children, no-fasting rule, price and how to read your report. Garhshankar lab.",
+    "What is the CBC full form? Discover what a Complete Blood Count detects, normal reference ranges for RBC, WBC, and platelets, fasting rules, and report timing.",
 
 
     keywords: [
@@ -1097,7 +1123,7 @@ seo: {
     { label: "Symptoms", value: "Fatigue, Fever, Weakness, Infection", icon: "heart" },
     { label: "Recommended Test", value: "CBC Blood Test", icon: "test" },
     { label: "Fasting", value: "Not Required", icon: "file" },
-    { label: "Report Time", value: "24 Hours", icon: "clock" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
     { label: "Price", value: getTestPrice("cbc-test"), icon: "price" },
     { label: "Home Collection", value: "Available", icon: "home" },
   ],
@@ -1419,7 +1445,7 @@ seo: {
     {
       question: "How long does it take to get CBC test results?",
       answer:
-        "CBC results are typically available within 24 Hours , often within a few hours of the blood draw.",
+        "CBC results are available within 24 hours of the blood draw.",
     },
   ],
 
@@ -1427,7 +1453,7 @@ seo: {
     title: "Book Your CBC Test Today",
 
     description:
-      "Looking for reliable CBC testing in Garhshankar? Book your CBC test with Bhangal Clinical Laboratories & ECG Center with convenient home sample collection, affordable pricing, and fast digital reports.",
+      "Looking for reliable CBC testing in Garhshankar? Book your CBC test with Bhangal Clinical Laboratories & ECG Center with convenient home sample collection, affordable pricing, and reports within 24 hours.",
 
     serviceName: "CBC Test",
 
@@ -1442,7 +1468,7 @@ seo: {
     features: [
       "200+ Blood Tests Available",
       "Home Sample Collection",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
       "Affordable Pricing",
       "Experienced Phlebotomists",
     ],
@@ -1462,7 +1488,7 @@ seo: {
   category: "Health Tips",
  
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
  
@@ -1550,7 +1576,7 @@ seo: {
     },
     { label: "Recommended Test", value: "Blood Sugar / HbA1c", icon: "test" },
     { label: "Fasting", value: "Required for Fasting Sugar Only", icon: "file" },
-    { label: "Report Time", value: "Same Day", icon: "clock" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
     { label: "Price", value: getTestPrice("blood-sugar-test"), icon: "price" },
     { label: "Home Collection", value: "Available", icon: "home" },
   ],
@@ -1648,7 +1674,7 @@ seo: {
  
     {
       type: "paragraph",
-      text: "Unlike a same-day sugar test, HbA1c gives a 3-month average, which makes it harder to influence with a single good or bad day before the test — and more useful for tracking long-term diabetes control.",
+      text: "Unlike a single-day sugar test, HbA1c gives a 3-month average, which makes it harder to influence with a single good or bad day before the test — and more useful for tracking long-term diabetes control.",
     },
  
     {
@@ -1892,7 +1918,7 @@ seo: {
     title: "Book Your Blood Sugar or HbA1c Test Today",
  
     description:
-      "Looking for reliable diabetes screening? Book your Blood Sugar or HbA1c test with home sample collection, affordable pricing, and fast digital reports.",
+      "Looking for reliable diabetes screening? Book your Blood Sugar or HbA1c test with home sample collection, affordable pricing, and reports within 24 hours.",
  
     serviceName: "Blood Sugar & HbA1c Test",
  
@@ -1907,7 +1933,7 @@ seo: {
     features: [
       "Fasting, Random & HbA1c Available",
       "Home Sample Collection",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
       "Affordable Pricing",
       "Experienced Phlebotomists",
     ],
@@ -1916,15 +1942,30 @@ seo: {
 {
   id: 5,
   slug: "full-body-checkup-full-guide",
-  title: "Full Body Checkup: Tests Included, Price & How Often to Get One (Complete Guide)",
+  title: "Full Body Checkup: Complete Tests List, Packages & Preparation Guide",
+
+  quickDefinition:
+    "A full body checkup is a comprehensive preventive health screening comprising multiple diagnostic tests—including complete blood count, blood sugar, lipid profile, liver function, kidney function, and urine analysis—to evaluate your major organ systems, detect hidden health issues early, and monitor overall wellness.",
+
+  topCta: {
+    note: "Explore preventive full body packages with free home sample collection available throughout Garhshankar.",
+    links: [
+      { label: "Explore Packages", href: "/packages" },
+      { label: "Compare Package Prices", href: "/prices/full-body-checkup-price-garhshankar" },
+      { label: "Garhshankar Centre", href: "/locations/full-body-checkup-in-garhshankar" },
+      { label: "Free Home Collection", href: "/services/home-sample-collection" },
+    ],
+  },
+
   excerpt:
     "A complete guide to full body checkups — which tests are included, how much they cost, how often you need one, and how to choose between basic and advance packages.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "September 20, 2026",
+  updatedAt: "2026-12-01",
   readingTime: "10 min read",
   coverImage: "/blogs/full-body-checkup-full-guide/cover.webp",
   featured: false,
@@ -1949,11 +1990,9 @@ seo: {
   ],
 
   seo: {
-    title: "Full Body Checkup: Tests Included, Price & Guide",
-    // 51 chars
+    title: "Full Body Checkup: Tests List, Package Prices & Preparation",
     description:
-      "Full body checkup guide — which tests are included, price range, fasting rules, and how often to get one. Compare packages in Garhshankar.",
-    // 143 chars
+      "Wondering what a full body checkup includes? Compare basic vs advance packages, key test parameters, 10–12 hour fasting rules, and package prices in Garhshankar.",
     keywords: [
       "full body checkup",
       "full body checkup package",
@@ -1975,7 +2014,7 @@ seo: {
     { label: "Symptoms", value: "Routine Screening, Fatigue, Lifestyle Risk", icon: "heart" },
     { label: "Recommended Test", value: "Advance Full Body Checkup", icon: "test" },
     { label: "Fasting", value: "10-12 Hours Required", icon: "file" },
-    { label: "Report Time", value: "24-48 Hours", icon: "clock" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
     { label: "Price", value: "₹2499", icon: "price" },
     { label: "Home Collection", value: "Available", icon: "home" },
   ],
@@ -2204,7 +2243,7 @@ seo: {
   cta: {
     title: "Book Your Full Body Checkup Today",
     description:
-      "Looking for a reliable full body checkup in Garhshankar? Book with home sample collection, affordable pricing, and fast digital reports.",
+      "Looking for a reliable full body checkup in Garhshankar? Book with home sample collection, affordable pricing, and reports within 24 hours.",
     serviceName: "Full Body Checkup",
     serviceLink: "/packages/bhangal-advance-full-body-checkup",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Full%20Body%20Checkup.%20Please%20share%20the%20available%20slots.`,
@@ -2212,7 +2251,7 @@ seo: {
     features: [
       "45-79 Tests Available Across Packages",
       "Home Sample Collection",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
       "Affordable Pricing",
       "Experienced Phlebotomists",
     ],
@@ -2226,7 +2265,7 @@ seo: {
     "Everything about the Widal test — what it checks, titre normal range, O and H antigen meaning, price, and how it compares to Typhidot for typhoid diagnosis.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "September 21, 2026",
@@ -2264,7 +2303,7 @@ seo: {
     { label: "Symptoms", value: "Persistent Fever, Weakness, Abdominal Pain", icon: "heart" },
     { label: "Recommended Test", value: "Widal Test", icon: "test" },
     { label: "Fasting", value: "Not Required", icon: "file" },
-    { label: "Report Time", value: "Same Day", icon: "clock" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
     { label: "Price", value: getTestPrice("widal-test"), icon: "price" },
     { label: "Home Collection", value: "Available", icon: "home" },
   ],
@@ -2330,7 +2369,7 @@ seo: {
       headers: ["Feature", "Widal Test", "Typhidot Test"],
       rows: [
         ["What it detects", "Antibody titre (O & H antigens)", "Specific IgM & IgG antibodies"],
-        ["Speed", "Same day", "Faster, often within hours"],
+        ["Speed", "Within 24 hours", "Within 24 hours"],
         ["Specificity", "Can give false positives from past exposure", "More specific to current infection"],
         ["Cost", "More affordable", "Slightly higher"],
         ["Best for", "Initial screening, repeat titre tracking", "Confirming a recent, active infection"],
@@ -2469,12 +2508,12 @@ seo: {
 
   cta: {
     title: "Book Your Widal Test Today",
-    description: "Looking for reliable typhoid screening in Garhshankar? Book your Widal test with home sample collection, affordable pricing, and fast digital reports.",
+    description: "Looking for reliable typhoid screening in Garhshankar? Book your Widal test with home sample collection, affordable pricing, and reports within 24 hours.",
     serviceName: "Widal Test",
     serviceLink: "/tests/widal-test",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Widal%20Test.%20Please%20share%20the%20available%20slots.`,
     whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20Widal%20Test.`,
-    features: ["Home Sample Collection", "Fast Digital Reports", "Affordable Pricing", "Experienced Phlebotomists"],
+    features: ["Home Sample Collection", "Reports Within 24 Hours", "Affordable Pricing", "Experienced Phlebotomists"],
   },
 },
 {
@@ -2485,7 +2524,7 @@ seo: {
     "A complete guide to typhoid fever testing — symptoms, how doctors diagnose it (Widal vs Typhidot), normal range, price, and treatment overview.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "September 21, 2026",
@@ -2523,7 +2562,7 @@ seo: {
     { label: "Symptoms", value: "Persistent Fever, Weakness, Abdominal Pain", icon: "heart" },
     { label: "Recommended Test", value: "Typhidot-Test", icon: "test" },
     { label: "Fasting", value: "Not Required", icon: "file" },
-    { label: "Report Time", value: "Same Day", icon: "clock" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
     { label: "Price", value: getTestPrice("typhidot-test"), icon: "price" },
     { label: "Home Collection", value: "Available", icon: "home" },
   ],
@@ -2573,15 +2612,15 @@ seo: {
     },
     {
       type: "paragraph",
-      text: "Doctors diagnose typhoid using blood tests that detect the body's immune response to Salmonella bacteria. The two most common tests are Widal and Typhidot — at our lab, we use the Widal test as our primary typhoid screening method.",
+      text: "Doctors diagnose typhoid using blood tests that detect the body's immune response to Salmonella bacteria. The two most common tests are Widal and Typhidot — Widal is commonly used as a first-line screening option booked through our centre and processed by partner laboratories.",
     },
     {
       type: "table",
       title: "How Typhoid Is Diagnosed",
       headers: ["Test", "What It Measures", "Turnaround"],
       rows: [
-        ["Widal Test", "Antibody titres (O & H antigens)", "Same day"],
-        ["Typhidot Test", "Specific IgM/IgG antibodies", "Same day, often faster"],
+        ["Widal Test", "Antibody titres (O & H antigens)", "Within 24 hours"],
+        ["Typhidot Test", "Specific IgM/IgG antibodies", "Within 24 hours"],
         ["Blood Culture", "Direct bacterial growth (gold standard, hospital setting)", "48-72 hours"],
       ],
     },
@@ -2735,26 +2774,41 @@ seo: {
 
   cta: {
     title: "Book Your Typhoid Test Today",
-    description: "Looking for reliable typhoid screening in Garhshankar? Book your test with home sample collection, affordable pricing, and fast digital reports.",
+    description: "Looking for reliable typhoid screening in Garhshankar? Book your test with home sample collection, affordable pricing, and reports within 24 hours.",
     serviceName: "Typhoid Test (Widal)",
     serviceLink: "/tests/widal-test",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Typhoid%20Test.%20Please%20share%20the%20available%20slots.`,
     whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20Typhoid%20Test.`,
-    features: ["Home Sample Collection", "Fast Digital Reports", "Affordable Pricing", "Experienced Phlebotomists"],
+    features: ["Home Sample Collection", "Reports Within 24 Hours", "Affordable Pricing", "Experienced Phlebotomists"],
   },
 },
 {
   id: 8,
   slug: "dengue-test-full-guide",
-  title: "Dengue Fever: Symptoms, Tests, Platelet Count & When to Worry (Complete Guide)",
+  title: "Dengue Test Guide: NS1 Antigen, IgM, IgG & Platelet Count Window",
+
+  quickDefinition:
+    "A dengue test is a targeted diagnostic blood test that identifies dengue virus infection by detecting the NS1 viral antigen during early fever (days 1 to 5) or IgM and IgG antibodies in later stages, accompanied by platelet count monitoring to assess disease progression.",
+
+  topCta: {
+    note: "Fast dengue testing (NS1 antigen & platelet count) with free home sample collection across Garhshankar.",
+    links: [
+      { label: "Dengue Test Details", href: "/tests/dengue-test" },
+      { label: "Check Dengue Test Price", href: "/prices/dengue-test-price-garhshankar" },
+      { label: "Garhshankar Centre", href: "/locations/dengue-test-in-garhshankar" },
+      { label: "Request Home Sample Collection", href: "/services/home-sample-collection" },
+    ],
+  },
+
   excerpt:
     "Dengue symptoms and stages, which test to take on which day of fever (NS1, IgM, IgG), normal platelet count, warning signs and treatment basics.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "October 17, 2026",
+  updatedAt: "2026-12-01",
   readingTime: "11 min read",
   coverImage: "/blogs/dengue-test-full-guide/cover.webp",
   featured: false,
@@ -2775,11 +2829,9 @@ seo: {
   ],
 
   seo: {
-    title: "Dengue Symptoms, Test & Platelet Count Guide",
-    // 44 chars
+    title: "Dengue Test Guide: NS1, IgM, IgG & Platelet Count",
     description:
-      "Dengue symptoms, which test to take on which day (NS1, IgM, IgG), normal platelet count, warning signs and treatment basics explained.",
-    // 134 chars
+      "Which dengue test is right for your fever day? Learn when to take NS1 antigen vs IgM/IgG, how to monitor platelet count drops, and critical warning signs.",
     keywords: [
       "dengue symptoms",
       "dengue treatment",
@@ -3110,7 +3162,7 @@ seo: {
     serviceLink: "/tests/dengue-test",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Dengue%20Test.%20Please%20share%20the%20available%20slots.`,
     whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Dengue%20Test.`,
-    features: ["NS1 + IgM + IgG Covered", "Home Sample Collection", "Fast Digital Reports", "Experienced Phlebotomists"],
+    features: ["NS1 + IgM + IgG Covered", "Home Sample Collection", "Reports Within 24 Hours", "Experienced Phlebotomists"],
   },
   
 },
@@ -3122,7 +3174,7 @@ seo: {
     "Signs of low vitamin D, what your ng/mL result means, foods and sunlight that help, and how deficiency is treated.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "November 9, 2026",
@@ -3272,7 +3324,7 @@ seo: {
     {
       type: "interlinking",
       title: "Get Tested in Garhshankar",
-      description: "A vitamin D3 test needs no fasting and the report is ready in about 24 hours.",
+      description: "A vitamin D3 test needs no fasting and the report is delivered online.",
       items: [
         {
           title: "Vitamin D3 Test Details",
@@ -3293,7 +3345,7 @@ seo: {
     },
     {
       type: "paragraph",
-      text: "A blood test measures your vitamin D level. At our lab it is the Vitamin D3 test. Reports may print it as Vitamin D or Vitamin D3, and these refer to the same test. A CBC cannot detect vitamin D deficiency, although it can show anaemia, which sometimes travels with it.",
+      text: "A blood test measures your vitamin D level, commonly listed as the Vitamin D3 test. Reports may print it as Vitamin D or Vitamin D3, and these refer to the same test. A CBC cannot detect vitamin D deficiency, although it can show anaemia, which sometimes travels with it.",
     },
     {
       type: "heading",
@@ -3403,7 +3455,7 @@ seo: {
     },
     {
       type: "paragraph",
-      text: `At our lab the vitamin D3 test is ₹${getTestPrice("vitamin-d-test")} (MRP ₹1200), with home sample collection available. It costs more than routine tests like blood sugar because it runs on a specialised analyser. See our price list for the related tests doctors order alongside it.`,
+      text: `Booked through our centre, the vitamin D3 test is ₹${getTestPrice("vitamin-d-test")} (MRP ₹1200), with free home sample collection across Garhshankar and processing at a partner laboratory. See our price list for the related tests doctors order alongside it.`,
     },
     {
       type: "success",
@@ -3509,7 +3561,7 @@ seo: {
     },
     {
       question: "Why is my vitamin D test taking so long?",
-      answer: "Vitamin D runs on a specialised analyser, and some labs process it in batches or send it out, which can add a day. At our lab the report is usually ready within 24 hours.",
+      answer: "Vitamin D samples are processed at a partner laboratory and some labs run them in batches, which can add time. Reports booked through our centre are delivered online.",
     },
     {
       question: "Are rapid vitamin D tests accurate?",
@@ -3528,22 +3580,23 @@ seo: {
     serviceLink: "/tests/vitamin-d-test",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Vitamin%20D3%20Test.%20Please%20share%20the%20available%20slots.`,
     whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Vitamin%20D3%20Test.`,
-    features: ["No Fasting Needed", "Home Sample Collection", "Fast Digital Reports", "Experienced Phlebotomists"],
+    features: ["No Fasting Needed", "Home Sample Collection", "Reports Within 24 Hours", "Experienced Phlebotomists"],
   },
 },
 
 {
   id: 10,
   slug: "vitamin-b12-deficiency-symptoms-guide",
-  title: "Vitamin B12 Deficiency: Symptoms, Normal Range, Foods & Treatment (Complete Guide)",
+  title: "Vitamin B12 Deficiency Symptoms: Early Warning Signs & Normal Range",
   excerpt:
     "Signs of low vitamin B12, what your pg/mL result means, what high B12 can mean, tablets versus injections, and B12-rich foods for vegetarians.",
   category: "Health Tips",
   author: {
-    name: "Bhangal Clinical Laboratories & ECG Center",
+    name: "Bhangal Lab",
     image: "/team/author.jpg",
   },
   publishedAt: "November 13, 2026",
+  updatedAt: "2026-12-01",
   readingTime: "12 min read",
   coverImage: "/blogs/vitamin-b12-deficiency-symptoms-guide/cover.webp",
   featured: true,
@@ -3564,11 +3617,9 @@ seo: {
   ],
 
   seo: {
-    title: "Vitamin B12 Deficiency: Symptoms, Normal Range & Foods",
-    // 54 chars
+    title: "Vitamin B12 Deficiency Symptoms: Warning Signs & Normal Range",
     description:
-      "Vitamin B12 deficiency symptoms, normal range in pg/mL, rich foods, tablets vs injections and when to test. A plain guide to low and high B12.",
-    // 142 chars
+      "Feeling tired or experiencing numbness? Check key Vitamin B12 deficiency symptoms, normal blood levels (200–900 pg/mL), causes, and vegetarian diet fixes.",
     keywords: [
       "vitamin b12 deficiency symptoms",
       "vitamin b12 ki kami ke lakshan",
@@ -3687,7 +3738,7 @@ seo: {
     {
       type: "interlinking",
       title: "Get Tested in Garhshankar",
-      description: "The vitamin B12 test needs only a small blood sample and the report is ready in about 24 hours.",
+      description: "The vitamin B12 test needs only a small blood sample and the report is delivered online.",
       items: [
         {
           title: "Vitamin B12 Test Details",
@@ -3805,7 +3856,7 @@ seo: {
     },
     {
       type: "paragraph",
-      text: `Low B12 and low vitamin D are both very common in India and cause overlapping symptoms such as tiredness, aches and hair fall, so doctors often order them together. Booking the Vitamin D3 + B12 combo at our lab costs ₹${getTestPrice("vitamin-d3-b12-combo")} instead of ₹${getTestPrice("vitamin-d-test") + getTestPrice("vitamin-b12-test")} separately, and both run from one sample.`,
+      text: `Low B12 and low vitamin D are both very common in India and cause overlapping symptoms such as tiredness, aches and hair fall, so doctors often order them together. Booking the Vitamin D3 + B12 combo through our centre costs ₹${getTestPrice("vitamin-d3-b12-combo")} instead of ₹${getTestPrice("vitamin-d-test") + getTestPrice("vitamin-b12-test")} separately, and both are processed by a partner laboratory from one sample.`,
     },
     {
       type: "heading",
@@ -3814,7 +3865,7 @@ seo: {
     },
     {
       type: "paragraph",
-      text: `At our lab the vitamin B12 test is ₹${getTestPrice("vitamin-b12-test")} (MRP ₹1000), with home sample collection available. It costs more than routine tests like blood sugar because it runs on a specialised analyser. See our price list for the related tests doctors order alongside it.`,
+      text: `Booked through our centre, the vitamin B12 test is ₹${getTestPrice("vitamin-b12-test")} (MRP ₹1000), with free home sample collection across Garhshankar and processing at a partner laboratory. See our price list for the related tests doctors order alongside it.`,
     },
     {
       type: "success",
@@ -3939,7 +3990,7 @@ seo: {
     serviceLink: "/tests/vitamin-b12-test",
     bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Vitamin%20B12%20Test.%20Please%20share%20the%20available%20slots.`,
     whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Vitamin%20B12%20Test.`,
-    features: ["Home Sample Collection", "Fast Digital Reports", "D3 + B12 Combo Available", "Experienced Phlebotomists"],
+    features: ["Home Sample Collection", "Reports Within 24 Hours", "D3 + B12 Combo Available", "Experienced Phlebotomists"],
   },
 },
 

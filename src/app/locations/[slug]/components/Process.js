@@ -25,7 +25,7 @@ const steps = [
     icon: FiActivity,
     title: "Lab Analysis",
     description:
-      "Samples processed using automated technology and strict quality control.",
+      "Blood samples are processed at our partner laboratories with reports delivered online.",
   },
   {
     icon: FiFileText,

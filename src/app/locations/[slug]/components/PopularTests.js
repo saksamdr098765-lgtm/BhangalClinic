@@ -42,7 +42,7 @@ if(!popularTests.length) return
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Book individual laboratory tests in {location.city} with doorstep sample collection & fast report turnaround.
+            Book individual laboratory tests in {location.city} with doorstep sample collection & reports within 24 hours.
           </p>
         </div>
 
@@ -79,9 +79,16 @@ if(!popularTests.length) return
                   </h3>
 
                   {test.price ? (
-                    <p className="mt-1 text-xs font-black text-sky-600">
-                      ₹{test.price}
-                    </p>
+                    <div className="mt-1 flex items-baseline gap-1.5">
+                      {(test.originalPrice || test.actualPrice) && (
+                        <span className="text-[11px] text-slate-400 line-through">
+                          ₹{test.originalPrice || test.actualPrice}
+                        </span>
+                      )}
+                      <p className="text-xs font-black text-sky-600">
+                        ₹{test.price}
+                      </p>
+                    </div>
                   ) : (
                     <p className="mt-1 text-[10px] text-slate-500">
                       Affordable Pricing

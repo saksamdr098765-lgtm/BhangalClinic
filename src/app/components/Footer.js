@@ -63,9 +63,11 @@ const healthGuides = [
   { name: "Blood Sugar & HbA1c Guide", href: "/blogs/blood-sugar-hba1c-test-full-guide" },
   { name: "Full Body Checkup Guide", href: "/blogs/full-body-checkup-full-guide" },
   { name: "Dengue Fever Blood Tests", href: "/blogs/dengue-test-full-guide" },
+  { name: "Typhoid Test Price Guide", href: "/prices/typhoid-test-price-garhshankar" },
 ];
 
 const serviceAreas = [
+  { name: "Free Home Sample Collection", href: "/services/home-sample-collection" },
   { name: "Blood Test in Garhshankar", href: "/locations/blood-test-in-garhshankar" },
   { name: "CBC Test in Garhshankar", href: "/locations/cbc-test-in-garhshankar" },
   { name: "ECG Test in Garhshankar", href: "/locations/ecg-test-in-garhshankar" },
@@ -75,9 +77,9 @@ const serviceAreas = [
 ];
 
 const badges = [
-  { icon: FiShield, text: "Certified Quality" },
+  { icon: FiShield, text: "12-Lead ECG at Centre" },
   { icon: FiHome, text: "Home Collection" },
-  { icon: FiClock, text: "Same-Day Reports" },
+  { icon: FiClock, text: "Reports Within 24 Hours" },
 ];
 
 export default function Footer() {
@@ -119,7 +121,7 @@ export default function Footer() {
             </h3>
 
             <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-600">
-              Bhangal Clinical Laboratories &amp; ECG provides high-accuracy automated blood testing, 12-lead ECG, comprehensive health checkup packages, and doorstep sample collection right opposite Civil Hospital, Garhshankar.
+              Bhangal Clinical Laboratories &amp; ECG provides in-house 12-lead ECG at our centre opposite Civil Hospital, Garhshankar, along with 200+ blood tests, free home collection across Garhshankar, and online reports.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2.5">
@@ -190,6 +192,16 @@ export default function Footer() {
                   <address className="not-italic text-xs leading-5 text-slate-700">
                     {SITE_CONFIG.address.formatted}
                   </address>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <FiClock className="mt-1 shrink-0 text-blue-600" />
+                <div>
+                  <p className="text-xs text-slate-500">Working Hours</p>
+                  <p className="text-xs leading-5 text-slate-700">
+                    {SITE_CONFIG.hoursDisplay.inline}
+                  </p>
                 </div>
               </div>
             </div>
@@ -314,7 +326,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
               >
-                <span>Rate on Google</span>
+                <span>Write a review</span>
                 <FiExternalLink />
               </a>
             </div>

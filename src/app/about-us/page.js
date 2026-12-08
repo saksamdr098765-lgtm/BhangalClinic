@@ -12,7 +12,7 @@ title: "About Us | Diagnostic Lab & ECG in Garhshankar",
 // 48 chars
 
 description:
-  "Bhangal Clinical Laboratories offers accurate diagnostics in Garhshankar with certified quality testing, experienced staff, and home sample collection.",
+  "Bhangal Clinical Laboratories & ECG Center offers in-house ECG in Garhshankar, 200+ blood tests, free home collection across Garhshankar, and online reports.",
 // 151 chars
  alternates: {
     canonical: `${SITE_CONFIG.url}/about-us`,

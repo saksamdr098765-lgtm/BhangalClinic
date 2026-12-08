@@ -80,7 +80,7 @@ export default function WhyGetThisTest({ testTitle, whyGetTest, slug }) {
                 Have Doctor Guidance or Prescription?
               </h3>
               <p className="mt-0.5 text-xs text-sky-100 sm:text-sm">
-                Share your doctor prescription on WhatsApp and our healthcare experts will guide you.
+                Share your doctor prescription on WhatsApp and our team will guide you.
               </p>
             </div>
 

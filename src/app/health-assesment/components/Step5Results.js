@@ -44,9 +44,9 @@ Thank you.`;
               Assessment Complete
             </p>
 
-            <h1 className="text-2xl font-black sm:text-3xl">
+            <h2 className="text-2xl font-black sm:text-3xl">
               Your Recommended Tests
-            </h1>
+            </h2>
           </div>
         </div>
 
@@ -160,9 +160,16 @@ Thank you.`;
                       </p>
                     </div>
 
-                    <span className="rounded-xl bg-blue-50 px-3 py-2 text-lg font-bold text-blue-700">
-                      ₹{test.price}
-                    </span>
+                    <div className="flex items-baseline gap-2 rounded-xl bg-blue-50 px-3 py-2">
+                      {(test.originalPrice || test.actualPrice) && (
+                        <span className="text-sm text-slate-400 line-through">
+                          ₹{test.originalPrice || test.actualPrice}
+                        </span>
+                      )}
+                      <span className="text-lg font-bold text-blue-700">
+                        ₹{test.price}
+                      </span>
+                    </div>
                   </div>
                 </button>
               );

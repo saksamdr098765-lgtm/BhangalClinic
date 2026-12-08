@@ -27,14 +27,14 @@ export default function CTA({ cta, slug, testTitle }) {
               </h2>
 
               <p className="mt-2 text-xs leading-5 text-sky-100 sm:text-base sm:leading-7">
-                {cta.description || `Fast, reliable diagnostic testing with same-day reports & doorstep sample pickup.`}
+                {cta.description || `Reliable diagnostic testing with reports within 24 hours & doorstep sample pickup.`}
               </p>
 
               <div className="mt-4 grid grid-cols-2 gap-2 text-xs">
                 {(cta.highlights || [
                   "Home Sample Collection",
                   "Digital Reports",
-                  "Certified Standards",
+                  "200+ Tests Available",
                   "Doctor Support",
                 ]).map((item) => (
                   <div key={item} className="flex items-center gap-1.5 text-white">
@@ -87,7 +87,7 @@ export default function CTA({ cta, slug, testTitle }) {
               </div>
 
               {/* Links */}
-              <div className="mt-4 border-t border-slate-100 pt-3 flex items-center justify-between text-xs font-semibold text-sky-600">
+              <div className="mt-4 border-t border-slate-100 pt-3 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-sky-600">
                 <TrackingLink
                   href="/packages"
                   tracking={`prices-cta-packages-link-${slug}`}
@@ -97,7 +97,16 @@ export default function CTA({ cta, slug, testTitle }) {
                   <FiArrowRight className="text-[10px]" />
                 </TrackingLink>
 
-              
+                <TrackingLink
+                  href="/services/home-sample-collection"
+                  tracking={`prices-cta-home-collection-link-${slug}`}
+                  className="hover:underline flex items-center gap-1"
+                >
+                  {slug === "ecg-test-price-garhshankar"
+                    ? "Free Home Collection (Blood Tests)"
+                    : "Free Home Sample Collection"}
+                  <FiArrowRight className="text-[10px]" />
+                </TrackingLink>
               </div>
             </div>
           </div>

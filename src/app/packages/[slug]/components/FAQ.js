@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "Are the reports accepted by doctors?",
     answer:
-      "Yes. Reports are generated using standardized laboratory procedures and can be shared with your consulting physician.",
+      "Yes. Reports follow clinical lab formats and can be shared with your consulting physician.",
   },
   {
     question: "Can I book this package for my parents?",
@@ -43,6 +43,11 @@ const faqs = [
     question: "Can I download my reports online?",
     answer:
       "Yes. Digital reports are securely shared and can be accessed or downloaded after they are released.",
+  },
+  {
+    question: "How are samples collected and processed?",
+    answer:
+      "Samples are collected at our Garhshankar centre or at your home, and tests are processed by a partner laboratory. Reports within 24 hours.",
   },
 ];
 
@@ -110,6 +115,10 @@ export default function FAQ() {
             );
           })}
         </div>
+
+        <p className="mt-8 text-center text-sm text-slate-600">
+          Samples are collected at our Garhshankar centre or at your home, and tests are processed by a partner laboratory. Reports within 24 hours.
+        </p>
       </div>
     </section>
   );

@@ -57,7 +57,7 @@ export default function QuickInfo({ pkg }) {
     {
       icon: FiClock,
       title: "Reports",
-      value: "24–48 Hours",
+      value: "Within 24 Hours",
       color: "violet",
     },
     {

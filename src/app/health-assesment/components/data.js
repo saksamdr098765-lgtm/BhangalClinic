@@ -2339,7 +2339,8 @@ export const tests = {
   "thyroid-profile": {
     name: "Thyroid Profile (T3, T4, TSH)",
     slug: "thyroid-profile",
-    price: 360,
+    price: 300,
+    originalPrice: 500,
   },
 
   "blood-sugar-test": {

@@ -33,7 +33,7 @@ export default function Packages() {
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
             Comprehensive health packages with transparent pricing,
-            home sample collection, certified testing and quick digital reports.
+            free home sample collection across Garhshankar and online reports.
           </p>
 
           {/* Quick Benefits */}
@@ -48,7 +48,7 @@ export default function Packages() {
             <div className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2">
               <FiClock className="text-emerald-600" />
               <span className="text-sm font-medium text-slate-700">
-                Fast Reports
+                Reports Within 24 Hours
               </span>
             </div>
 

@@ -15,32 +15,30 @@ export default function MapSection({ location }) {
     {
       icon: FiMapPin,
       label: "Address",
-      value:`${SITE_CONFIG.address.line1}
-${SITE_CONFIG.address.street}
-${SITE_CONFIG.address.state}`,
+      value: SITE_CONFIG.address.formatted,
     },
     {
       icon: FiPhone,
       label: "Phone",
-      value: location.phone || SITE_CONFIG.phone,
+      value: SITE_CONFIG.phone,
       href: `tel:${SITE_CONFIG.phone}`,
       isPhone: true,
     },
     {
       icon: FiMail,
       label: "Email",
-      value: location.email || SITE_CONFIG.email,
+      value: SITE_CONFIG.email,
       href: `mailto:${SITE_CONFIG.email}`,
     },
     {
       icon: FiClock,
       label: "Working Hours",
-      value: location.hours,
+      value: SITE_CONFIG.hoursDisplay.inline,
     },
     {
       icon: FiClock,
       label: "Hours for the Elderly",
-      value: location.elderlyHours || "Monday – Sunday: 9:00 AM – 5:00 PM",
+      value: SITE_CONFIG.hoursDisplay.elderlyLine,
     },
   ];
 

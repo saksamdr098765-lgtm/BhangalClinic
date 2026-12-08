@@ -13,6 +13,7 @@ import {
   FiHome,
   FiBookOpen
 } from "react-icons/fi";
+import { FaHouseMedical } from "react-icons/fa6";
 
 import SITE_CONFIG from "../SITE_CONFIG";
 
@@ -26,6 +27,11 @@ const navLinks = [
     name: "Health Packages",
     href: "/packages",
     icon: FiHeart,
+  },
+  {
+    name: "Free Home Collection",
+    href: "/services/home-sample-collection",
+    icon: FaHouseMedical,
   },
   {
     name: "Blog",
@@ -52,9 +58,9 @@ export default function Navbar() {
         <TrackedLink
           href="/"
           tracking="navbar-logo"
-          className="flex items-center gap-3"
+          className="flex shrink-0 items-center gap-3 whitespace-nowrap"
         >
-          <div className="relative h-12 w-12 overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm">
+          <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm">
             <Image
               src={SITE_CONFIG.logo}
               fill
@@ -77,7 +83,7 @@ export default function Navbar() {
         </TrackedLink>
 
         {/* DESKTOP NAV */}
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Main Navigation">
+        <nav className="hidden items-center gap-3.5 lg:flex xl:gap-6" aria-label="Main Navigation">
           {navLinks.map((item) => {
             const Icon = item.icon;
             return (
@@ -85,9 +91,9 @@ export default function Navbar() {
                 key={item.name}
                 href={item.href}
                 tracking={`navbar-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
-                className="group flex items-center gap-2 text-sm font-semibold text-slate-600 transition hover:text-blue-700"
+                className="group flex items-center gap-1.5 whitespace-nowrap text-[13px] font-semibold text-slate-600 transition hover:text-blue-700 xl:text-sm"
               >
-                <Icon className="text-blue-600 transition duration-300 group-hover:scale-110" />
+                <Icon className="hidden text-blue-600 transition duration-300 group-hover:scale-110 xl:block" />
                 {item.name}
               </TrackedLink>
             );
@@ -95,11 +101,11 @@ export default function Navbar() {
         </nav>
 
         {/* ACTIONS */}
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden shrink-0 items-center gap-2 lg:flex xl:gap-3">
           <TrackedPhoneLink
             phone={SITE_CONFIG.phone}
             tracking="navbar-call-now"
-            className="flex items-center gap-2 rounded-full border border-blue-100 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-blue-300"
+            className="flex items-center gap-2 whitespace-nowrap rounded-full border border-blue-100 bg-white px-4 py-2.5 text-[13px] font-semibold text-slate-700 transition hover:border-blue-300 xl:px-5 xl:py-3 xl:text-sm"
           >
             <FiPhone className="text-blue-600" />
             Call Now
@@ -108,7 +114,7 @@ export default function Navbar() {
           <TrackedLink
             href="/contact"
             tracking="navbar-booktest"
-            className="flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
+            className="flex items-center gap-2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-2.5 text-[13px] font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700 xl:px-6 xl:py-3 xl:text-sm"
           >
             <FiCalendar />
             Book Test

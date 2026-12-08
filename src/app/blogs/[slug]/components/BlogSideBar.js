@@ -82,8 +82,8 @@ export default function BlogSidebar({
         </h3>
 
         <p className="mt-3 text-sm leading-7 text-sky-100">
-          Get accurate laboratory testing with modern technology,
-          trusted professionals, and quick report delivery.
+          Get convenient diagnostic testing with free home collection,
+          trusted professionals, and reports within 24 hours.
         </p>
 
         <TrackingLink

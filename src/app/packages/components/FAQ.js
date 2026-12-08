@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "How long does it take to receive reports?",
     answer:
-      "Most reports are delivered digitally within 24 to 48 hours. Some specialized tests may require additional processing time.",
+      "Reports are delivered digitally within 24 hours.",
   },
   {
-    question: "What quality standards do your laboratories follow?",
+    question: "How are package tests processed and reported?",
     answer:
-      "All tests are processed using fully automated, calibrated diagnostic analyzers following stringent clinical quality control protocols to ensure reliable and accurate results.",
+      "Samples are collected at our Garhshankar centre or through free home sample collection across Garhshankar. All blood tests and health packages are processed by our partner laboratories, and reports are delivered online.",
   },
   {
     question: "Do I need to fast before the test?",

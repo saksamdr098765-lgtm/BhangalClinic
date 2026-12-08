@@ -12,9 +12,9 @@ export default function DiagnosticServices({ location }) {
   );
 
   const features = [
-    "Modern Lab Equipment",
+    "In-House 12-Lead ECG",
     "Experienced Professionals",
-    "Quality-Controlled Testing",
+    "Online Digital Reports",
     "Fast & Accurate Reports",
     "Affordable Healthcare",
     "Patient-Focused Care",

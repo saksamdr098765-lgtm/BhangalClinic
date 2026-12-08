@@ -28,7 +28,7 @@ const points = [
     icon: FiCheckCircle,
     title: "Reliable Results",
     description:
-      "Every sample is processed using modern diagnostic equipment and quality standards.",
+      "Blood samples are processed by our partner laboratories, and reports are delivered online.",
   },
 ];
 

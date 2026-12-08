@@ -22,7 +22,7 @@ export default function RelatedPosts({ blogs = [] }) {
         </h2>
 
         <p className="mx-auto mt-2 max-w-xl text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-          Explore more health articles, wellness tips, and expert insights from DK Bhangal Lab.
+          Explore more health guides, wellness tips, and diagnostic insights from DK Bhangal Lab.
         </p>
       </div>
 

@@ -28,7 +28,7 @@ const steps = [
     icon: FiFileText,
     title: "Digital Reports",
     description:
-      "Your samples are processed in our laboratory and reports are securely delivered online.",
+      "Your samples are processed by partner laboratories and reports are delivered online.",
   },
 ];
 

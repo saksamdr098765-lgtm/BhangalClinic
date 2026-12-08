@@ -28,8 +28,8 @@ export function getBlogSchema(blog) {
       inLanguage: "en-IN",
 
       author: {
-        "@type": "Person",
-        name: blog.author.name,
+        "@type": "Organization",
+        name: blog.author?.name || "Bhangal Lab",
       },
 
       publisher: {
@@ -69,7 +69,9 @@ export function getBlogSchema(blog) {
 
       name: blog.title,
 
-      description: blog.excerpt,
+      description: blog.seo?.description || blog.excerpt,
+
+      dateModified: blog.updatedAt || blog.publishedAt,
 
       isPartOf: {
         "@id": `${SITE_CONFIG.url}/#website`,

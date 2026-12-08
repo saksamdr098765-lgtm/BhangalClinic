@@ -14,7 +14,7 @@ const faqs = [
   {
     question: "When will I receive my reports?",
     answer:
-      "Most routine diagnostic reports are delivered digitally on the same day, while specialized tests may take longer.",
+      "Diagnostic reports are delivered digitally within 24 hours.",
   },
   {
     question: "Can I download my reports online?",

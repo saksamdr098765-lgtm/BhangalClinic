@@ -7,10 +7,10 @@ export const  services=[
   title: "Home Sample Collection",
 
   shortDescription:
-    "Convenient home blood sample collection by trained professionals with safe handling, accurate laboratory testing, and timely report delivery.",
+    "Free home blood sample collection across all of Garhshankar by trained professionals with safe handling, laboratory testing, and timely report delivery.",
 
   description:
-    "Book reliable home sample collection from DK Bhangal Laboratory & ECG. Our trained phlebotomists collect blood samples from your home using strict hygiene protocols, ensuring safe collection, accurate laboratory analysis, and timely report delivery.",
+    "Book free home blood sample collection across all of Garhshankar from DK Bhangal Laboratory & ECG. Our trained phlebotomists collect samples from your home in Garhshankar and nearby villages using hygiene protocols, ensuring safe collection and timely report delivery.",
 
   category: "Diagnostic Services",
 
@@ -143,7 +143,7 @@ includes: {
     {
       title: "Advanced Laboratory Testing",
       description:
-        "Your samples are processed using modern diagnostic equipment to deliver reliable results.",
+        "Collected samples are processed by our partner laboratories with online report delivery.",
     },
 
     {
@@ -158,7 +158,7 @@ includes: {
   heading: "How Our Home Sample Collection Works",
 
   description:
-    "Booking a home sample collection is simple and convenient. Our streamlined process ensures safe collection, accurate laboratory testing, and timely report delivery while maintaining the highest quality standards.",
+    "Booking a home sample collection is simple and convenient. Our streamlined process ensures safe collection and timely online report delivery.",
 
   steps: [
     {
@@ -197,21 +197,21 @@ whyChoose: {
       icon: "award",
       title: "Experienced Professionals",
       description:
-        "Our qualified laboratory staff follows standardized procedures to ensure dependable diagnostic testing and patient safety.",
+        "Our sample collection team handles doorstep blood draws with care and clear labelling.",
     },
 
     {
       icon: "activity",
       title: "Advanced Technology",
       description:
-        "Modern laboratory equipment helps deliver precise and consistent diagnostic results for a wide range of tests.",
+        "Blood samples collected at home are processed by partner laboratories and delivered digitally.",
     },
 
     {
       icon: "shield",
       title: "Quality Assurance",
       description:
-        "Strict quality control measures are followed throughout every stage of sample collection and laboratory analysis.",
+        "Careful sample handling and labelling at every stage from doorstep collection to online reporting.",
     },
 
     {
@@ -259,7 +259,7 @@ faq: [
   {
     question: "What is Home Sample Collection?",
     answer:
-      "Home Sample Collection is a convenient diagnostic service where a trained phlebotomist visits your home to collect blood or other laboratory samples. The collected samples are transported safely to our laboratory for testing, providing accurate results without requiring you to visit the lab.",
+      "Home Sample Collection lets you have blood or other samples collected at home across Garhshankar at no extra cost. Collected samples are forwarded to partner laboratories for processing, and reports are delivered online.",
   },
 
   {
@@ -290,21 +290,17 @@ faq: [
     answer:
       "Yes. During a single home visit, our team can collect samples for multiple laboratory tests or preventive health packages, making the process convenient and efficient.",
   },
+  {
+    question: "Which areas are covered for free home sample collection?",
+    answer:
+      "Free home sample collection is available across all of Garhshankar and nearby villages within our Garhshankar service area. For addresses outside Garhshankar, please call us before booking to confirm coverage.",
+  },
 ],
   serviceAreas: {
     heading: "Areas We Serve for Home Sample Collection",
-    description: "Our trained phlebotomists provide safe, doorstep blood sample collection across Garhshankar, Nawanshahr, Hoshiarpur, and surrounding locations.",
+    description: "Free home blood sample collection is available across all of Garhshankar and nearby villages within our Garhshankar service area.",
     cities: [
-      { name: "Garhshankar", area: "City & Nearby Villages" },
-      { name: "Nawanshahr", area: "City & Outer Areas" },
-      { name: "Hoshiarpur", area: "City & Surrounding Regions" },
-      { name: "Banga", area: "Town & Nearby Belts" },
-      // { name: "Mahilpur", area: "Town & Rural Belts" },
-      // { name: "Saila Khurd", area: "Local & Village Area" },
-      // { name: "Binewal", area: "Local & Surrounding Area" },
-      // { name: "Pojewal", area: "Village & Surrounding Belts" },
-      // { name: "Balachaur", area: "Town & Nearby Regions" },
-      // { name: "Denowal Kalan", area: "Local Area & Villages" },
+      { name: "Garhshankar", area: "Free across all of Garhshankar & nearby villages" },
     ],
   },
 },
@@ -316,10 +312,10 @@ faq: [
   title: "Blood Tests",
 
   shortDescription:
-    "Comprehensive blood testing services covering hematology, diabetes, thyroid, liver, kidney, vitamins, hormones, and more — with accurate results and fast reporting.",
+    "Comprehensive blood testing services covering hematology, diabetes, thyroid, liver, kidney, vitamins, hormones, and more — with accurate results and reports within 24 hours.",
 
   description:
-    "Bhangal Clinical Laboratories & ECG Center offers a complete range of blood tests, from routine screenings to specialized diagnostic panels. Using advanced laboratory equipment and strict quality protocols, we deliver accurate, timely results to support early detection, diagnosis, and ongoing health monitoring.",
+    "Bhangal Clinical Laboratories & ECG Center offers a complete range of blood tests, from routine screenings to specialized diagnostic panels, with free home sample collection across Garhshankar and timely online reports.",
 
   category: "Diagnostic Services",
 
@@ -380,7 +376,7 @@ relatedTests: [
     benefits: [
       "Wide range of individual tests and packages",
       "Accurate results using advanced lab equipment",
-      "Fast report turnaround time",
+      "Reports within 24 hours",
       "Home sample collection available",
       "Affordable and transparent pricing",
       "Suitable for routine screening and specific diagnosis",
@@ -508,7 +504,7 @@ relatedTests: [
     heading: "What's Included in Our Blood Testing Service?",
 
     description:
-      "Every blood test at Bhangal Clinical Laboratories & ECG Center follows strict quality and safety protocols, from sample collection to final report delivery.",
+      "Every blood test booked through our centre includes careful sample handling from collection to final online report delivery.",
 
     items: [
       {
@@ -524,7 +520,7 @@ relatedTests: [
       {
         title: "Accurate Sample Processing",
         description:
-          "Samples are analyzed using advanced, calibrated diagnostic equipment.",
+          "Collected blood samples are processed by partner laboratories and delivered online.",
       },
       {
         title: "Quality-Checked Results",
@@ -573,7 +569,7 @@ relatedTests: [
         icon: "report",
         title: "Receive Your Report",
         description:
-          "Get accurate results delivered digitally or in print, within the promised turnaround time.",
+          "Get accurate results delivered digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -584,25 +580,25 @@ relatedTests: [
         icon: "award",
         title: "Experienced Professionals",
         description:
-          "Qualified lab staff ensure accurate sample collection and consistent testing standards.",
+          "Our sample collection team handles blood draws and labelling carefully.",
       },
       {
         icon: "activity",
         title: "Advanced Technology",
         description:
-          "Modern diagnostic equipment delivers precise, dependable results across all test categories.",
+          "Comprehensive blood testing across hematology, thyroid, diabetes, vitamins, and organ panels.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
         description:
-          "Rigorous quality control at every stage, from collection to reporting.",
+          "Careful sample tracking from collection through online report delivery.",
       },
       {
         icon: "clock",
-        title: "Fast Turnaround",
+        title: "Reports Within 24 Hours",
         description:
-          "Most reports are ready within hours, with urgent testing options available.",
+          "Reports are available within 24 hours.",
       },
       {
         icon: "home",
@@ -669,7 +665,7 @@ relatedTests: [
     {
       question: "How soon will I get my report?",
       answer:
-        "Most routine blood test reports are available within a few hours to 24 hours, depending on the test. Specialized tests may take slightly longer.",
+        "Blood test reports are delivered digitally within 24 hours.",
     },
     {
       question: "Can I get my blood sample collected at home?",
@@ -684,7 +680,7 @@ relatedTests: [
     {
       question: "Are your blood tests accurate and reliable?",
       answer:
-        "Yes, all samples are processed using advanced, calibrated laboratory equipment with strict quality control checks at every stage, ensuring accurate and dependable results.",
+        "Yes, collected blood samples are processed by our partner laboratories, and digital reports are delivered online via WhatsApp and email.",
     },
   ],
   serviceAreas: {
@@ -712,10 +708,10 @@ relatedTests: [
   title: "ECG Test",
 
   shortDescription:
-    "Accurate ECG (Electrocardiogram) testing to record your heart's electrical activity — helping detect arrhythmias, blockages, and heart attacks with fast reporting.",
+    "Accurate ECG (Electrocardiogram) testing to record your heart's electrical activity — helping detect arrhythmias, blockages, and heart attacks with reports within 24 hours.",
 
   description:
-    "Bhangal Clinical Laboratories & ECG Center offers reliable 12-lead ECG (Electrocardiogram) testing to assess heart rhythm and function. Using calibrated ECG machines and trained technicians, we deliver accurate, easy-to-understand reports to support timely diagnosis and cardiac care.",
+    "Bhangal Clinical Laboratories & ECG Center offers 12-lead ECG (Electrocardiogram) testing at our Garhshankar centre to assess heart rhythm and function. Performed by trained technicians, we deliver timely reports to support diagnosis and cardiac care.",
 
   category: "Diagnostic Services",
 
@@ -764,14 +760,14 @@ relatedTests: [
     paragraphs: [
       "An ECG (Electrocardiogram), sometimes referred to as EKG, is a simple, painless test that records the electrical activity of your heart using small electrodes placed on the chest, arms, and legs. It captures the heart's rhythm and electrical patterns as waveforms, helping doctors assess how well the heart is functioning.",
 
-      "At Bhangal Clinical Laboratories & ECG Center, we perform 12-lead ECG tests using calibrated, well-maintained machines operated by trained technicians. The test typically takes just a few minutes and is conducted at our diagnostic centre opposite Civil Hospital, Garhshankar.",
+      "At Bhangal Clinical Laboratories & ECG Center, we perform in-house 12-lead ECG tests operated by trained technicians. The test typically takes just a few minutes and is conducted at our diagnostic centre opposite Civil Hospital, Garhshankar.",
     ],
 
     benefits: [
       "Quick, painless, and non-invasive procedure",
       "Detects irregular heart rhythms and blockages",
       "Accurate 12-lead ECG readings",
-      "Fast report turnaround time",
+      "Reports within 24 hours",
       "Affordable and transparent pricing",
     ],
   },
@@ -874,13 +870,13 @@ relatedTests: [
     heading: "What's Included in Our ECG Testing Service?",
 
     description:
-      "Every ECG test at Bhangal Clinical Laboratories & ECG Center follows strict quality and safety protocols, from electrode placement to final report delivery.",
+      "Every ECG test at our Garhshankar centre is recorded cleanly from electrode placement to final report delivery.",
 
     items: [
       {
-        title: "Calibrated ECG Machines",
+        title: "12-Lead ECG at Centre",
         description:
-          "Well-maintained, regularly calibrated equipment ensures accurate waveform readings.",
+          "Well-maintained 12-lead ECG machine at our Garhshankar centre records clear heart waveforms.",
       },
       {
         title: "Trained Technicians",
@@ -890,7 +886,7 @@ relatedTests: [
       {
         title: "Accurate Recording",
         description:
-          "Clear 12-lead waveform capture to support precise diagnosis.",
+          "Clear 12-lead waveform capture to help doctors review heart rhythm.",
       },
       {
         title: "Quality-Checked Reports",
@@ -939,7 +935,7 @@ relatedTests: [
         icon: "report",
         title: "Receive Your Report",
         description:
-          "Get your ECG report delivered digitally or in print, usually within minutes to a few hours.",
+          "Get your ECG report delivered digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -956,7 +952,7 @@ relatedTests: [
         icon: "activity",
         title: "Advanced ECG Machines",
         description:
-          "Modern, calibrated equipment delivers precise 12-lead readings.",
+          "12-lead ECG testing done at our centre with reports within 24 hours.",
       },
       {
         icon: "shield",
@@ -966,9 +962,9 @@ relatedTests: [
       },
       {
         icon: "clock",
-        title: "Fast Turnaround",
+        title: "Reports Within 24 Hours",
         description:
-          "Most ECG reports are ready within minutes to a few hours.",
+          "ECG reports are available within 24 hours.",
       },
     
       {
@@ -1058,7 +1054,7 @@ relatedTests: [
     {
       question: "Can I get an ECG done at home?",
       answer:
-        "No, ECG tests must be performed at our diagnostic centre opposite Civil Hospital, Garhshankar. Accurate 12-lead electrocardiography requires precision calibrated equipment and an electrically stable, grounded resting environment. While blood samples can be collected from your home, ECG testing is strictly conducted in-lab.",
+        "No, ECG tests must be performed at our diagnostic centre opposite Civil Hospital, Garhshankar. A 12-lead ECG requires proper electrical grounding and a quiet resting environment. While blood samples can be collected from your home, ECG testing requires a visit to our centre.",
     },
     {
       question: "Why are 12 leads used in an ECG?",
@@ -1073,7 +1069,7 @@ relatedTests: [
     {
       question: "How soon will I get my ECG report?",
       answer:
-        "ECG reports are typically generated immediately after the test, with a reviewed report available within a few hours.",
+        "ECG reports are available digitally within 24 hours.",
     },
   ],
 

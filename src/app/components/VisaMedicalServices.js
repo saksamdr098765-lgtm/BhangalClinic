@@ -25,8 +25,8 @@ const highlights = [
   },
   {
     icon: FiShield,
-    title: "Trusted Laboratory",
-    desc: "Professional medical examinations with quality standards.",
+    title: "Trusted Diagnostic Centre",
+    desc: "Thorough medical examinations following embassy requirements.",
   },
   {
     icon: FiGlobe,
@@ -72,8 +72,8 @@ export default function VisaMedicalSection() {
             {/* Description */}
             <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
               Get comprehensive medical examinations required for employment,
-              student, immigration and travel visas with modern diagnostics,
-              experienced professionals and fast digital reports.
+              student, immigration and travel visas with clear reporting,
+              experienced professionals and reports within 24 hours.
             </p>
 
             {/* Feature Cards */}
@@ -202,7 +202,7 @@ export default function VisaMedicalSection() {
                       </h3>
                       <p className="mt-2 text-blue-100">
                         Schedule your appointment today and receive professional
-                        medical examination with quick reporting.
+                        medical examination with reports within 24 hours.
                       </p>
                     </div>
 

@@ -15,7 +15,7 @@ export default function HomeCollection({ location }) {
     "Convenient Home Visits",
     "Trained Phlebotomists",
     "Sterile Collection",
-    "Fast Digital Reports",
+    "Reports Within 24 Hours",
     "Affordable Pricing",
     "Safe Transportation",
   ];

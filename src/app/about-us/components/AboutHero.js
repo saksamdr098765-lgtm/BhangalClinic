@@ -6,8 +6,8 @@ import HeroButtons from "./HeroButtons";
 
 const features = [
   {
-    title: "Advanced Laboratory Equipment",
-    desc: "Fully automated biochemistry and hematology analyzers with daily calibration.",
+    title: "Partner Lab Network",
+    desc: "Blood tests and health packages processed by partner laboratories with online reports.",
     color: "bg-blue-100",
     icon: "🔬",
   },
@@ -24,8 +24,8 @@ const features = [
     icon: "🏠",
   },
   {
-    title: "Fast Digital Reports",
-    desc: "Same-day verified test results delivered directly to your WhatsApp and email.",
+    title: "Reports Within 24 Hours",
+    desc: "Digital test results delivered within 24 hours directly to your WhatsApp and email.",
     color: "bg-violet-100",
     icon: "📄",
   },

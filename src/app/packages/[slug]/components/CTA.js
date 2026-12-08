@@ -15,7 +15,7 @@ const features = [
   },
   {
     icon: FiClock,
-    title: "Reports in 24-48 Hours",
+    title: "Reports Within 24 Hours",
   },
   {
     icon: FiShield,

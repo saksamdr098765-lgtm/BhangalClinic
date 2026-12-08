@@ -31,7 +31,7 @@ tags: [
 
   discount: "21% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -197,7 +197,7 @@ tags: [
       "This package provides comprehensive preventive healthcare by combining essential blood investigations with diabetes and iron deficiency screening for complete wellness monitoring.",
 
     homeCollection:
-      "Enjoy convenient doorstep blood sample collection by trained professionals with secure online report delivery within 24–48 hours.",
+      "Enjoy convenient doorstep blood sample collection by trained professionals with secure online report delivery within 24 hours.",
 
     conclusion:
       "The Bhangal Basic Profile Plus is an ideal annual health package for adults seeking comprehensive preventive healthcare and early disease detection.",
@@ -217,7 +217,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours after sample collection.",
+        "Most reports are available digitally within 24 hours after sample collection.",
     },
     {
       question: "Is home sample collection available?",
@@ -260,7 +260,7 @@ tags: [
 
   discount: "22% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -440,7 +440,7 @@ tags: [
       "This package offers complete preventive healthcare by evaluating major organs, nutritional health, metabolic status, and inflammatory markers through advanced laboratory investigations.",
 
     homeCollection:
-      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24–48 hours.",
+      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24 hours.",
 
     conclusion:
       "The Bhangal Advance Full Body Checkup is an ideal annual health package for individuals seeking complete preventive healthcare, early diagnosis, and long-term wellness monitoring.",
@@ -460,7 +460,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours after sample collection.",
+        "Most reports are available digitally within 24 hours after sample collection.",
     },
     {
       question: "Is home sample collection available?",
@@ -499,7 +499,7 @@ tags: [
 
   discount: "19% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -664,7 +664,7 @@ tags: [
       "This package provides essential preventive healthcare by evaluating major organs and important blood investigations required for annual health monitoring.",
 
     homeCollection:
-      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24–48 hours.",
+      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24 hours.",
 
     conclusion:
       "The Bhangal Basic Profile is an ideal entry-level preventive health package for adults looking to maintain good health through regular screening.",
@@ -684,7 +684,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours after sample collection.",
+        "Most reports are available digitally within 24 hours after sample collection.",
     },
     {
       question: "Is home sample collection available?",
@@ -712,7 +712,7 @@ tags: [
 
   discount: "40% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -780,7 +780,7 @@ recommendedFor: [
     "Breast Cancer Marker Included",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -910,7 +910,7 @@ recommendedFor: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours.",
+        "Most reports are available digitally within 24 hours.",
     },
     {
       question: "Is home sample collection available?",
@@ -958,7 +958,7 @@ tags: [
 
   discount: "25% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -1142,7 +1142,7 @@ tags: [
       "This package offers comprehensive preventive healthcare by evaluating over 80 health parameters essential for healthy aging and early disease detection.",
 
     homeCollection:
-      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24–48 hours.",
+      "Enjoy convenient home sample collection by trained phlebotomists with secure online report delivery within 24 hours.",
 
     conclusion:
       "The Bhangal Senior Citizen Profile is an ideal annual health package for elderly individuals who want complete preventive healthcare and peace of mind through early diagnosis.",
@@ -1162,7 +1162,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours after sample collection.",
+        "Most reports are available digitally within 24 hours after sample collection.",
     },
     {
       question: "Is home sample collection available?",
@@ -1202,7 +1202,7 @@ tags: [
 
   discount: "30% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -1257,7 +1257,7 @@ tags: [
     "Home Sample Collection",
     "Digital Reports",
     "Advanced Laboratory Testing",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -1381,7 +1381,7 @@ tags: [
     {
       question: "When will I receive my reports?",
       answer:
-        "Most reports are available within 24–48 hours.",
+        "Most reports are available within 24 hours.",
     },
     {
       question: "Is home sample collection available?",
@@ -1425,7 +1425,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
 
     fasting: "10-12 Hours",
 
@@ -1569,7 +1569,7 @@ tags: [
         "This package provides comprehensive monitoring of diabetes-related complications while evaluating major organs and nutritional health.",
 
       homeCollection:
-        "Convenient home sample collection is available with secure digital reports delivered within 24–48 hours.",
+        "Convenient home sample collection is available with secure digital reports delivered within 24 hours.",
 
       conclusion:
         "The Bhangal Diabetic Profile is an ideal preventive and monitoring package for diabetic and prediabetic individuals.",
@@ -1589,7 +1589,7 @@ tags: [
       {
         question: "How long will reports take?",
         answer:
-          "Reports are generally available within 24–48 hours.",
+          "Reports are generally available within 24 hours.",
       },
       {
         question: "Is home collection available?",
@@ -1630,7 +1630,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
 
     fasting: "10-12 Hours",
 
@@ -1769,7 +1769,7 @@ tags: [
         "The package provides a holistic overview of overall health by combining vitamin assessment, hormone testing, and organ function analysis.",
 
       homeCollection:
-        "Convenient home sample collection with secure digital reports available within 24–48 hours.",
+        "Convenient home sample collection with secure digital reports available within 24 hours.",
 
       conclusion:
         "The Bhangal Ayush Profile 3 is an excellent annual wellness package for adults seeking complete preventive healthcare.",
@@ -1789,7 +1789,7 @@ tags: [
       {
         question: "How soon are reports available?",
         answer:
-          "Reports are generally available within 24–48 hours.",
+          "Reports are generally available within 24 hours.",
       },
       {
         question: "Is home sample collection available?",
@@ -1828,7 +1828,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
 
     fasting: "10-12 Hours",
 
@@ -1966,7 +1966,7 @@ tags: [
         "This package provides a comprehensive assessment of overall wellness and lifestyle-related health risks.",
 
       homeCollection:
-        "Convenient home sample collection with digital reports available within 24–48 hours.",
+        "Convenient home sample collection with digital reports available within 24 hours.",
 
       conclusion:
         "The Bhangal Ayush Profile 2 is an ideal annual health checkup package for preventive healthcare.",
@@ -1986,7 +1986,7 @@ tags: [
       {
         question: "How soon are reports available?",
         answer:
-          "Reports are generally available within 24–48 hours.",
+          "Reports are generally available within 24 hours.",
       },
       {
         question: "Is home collection available?",
@@ -2026,7 +2026,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
 
     fasting: "10-12 Hours",
 
@@ -2172,7 +2172,7 @@ tags: [
         "The package offers comprehensive monitoring of organ function, diabetes, thyroid health, and essential minerals.",
 
       homeCollection:
-        "Convenient home sample collection with secure digital reports available within 24–48 hours.",
+        "Convenient home sample collection with secure digital reports available within 24 hours.",
 
       conclusion:
         "The Bhangal Ayush Profile 2.1 is ideal for individuals seeking a more detailed preventive health assessment.",
@@ -2192,7 +2192,7 @@ tags: [
       {
         question: "How soon are reports available?",
         answer:
-          "Reports are generally available within 24–48 hours.",
+          "Reports are generally available within 24 hours.",
       },
       {
         question: "Is home sample collection available?",
@@ -2233,7 +2233,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
 
     fasting: "10-12 Hours",
 
@@ -2395,7 +2395,7 @@ tags: [
         "This package provides an extensive evaluation of overall health through advanced biochemical, hormonal, and nutritional investigations.",
 
       homeCollection:
-        "Convenient home sample collection with secure digital reports delivered within 24–48 hours.",
+        "Convenient home sample collection with secure digital reports delivered within 24 hours.",
 
       conclusion:
         "The Bhangal Ayush Profile 3.1 is an excellent annual preventive health package for complete wellness monitoring.",
@@ -2415,7 +2415,7 @@ tags: [
       {
         question: "How soon are reports available?",
         answer:
-          "Reports are generally available within 24–48 hours.",
+          "Reports are generally available within 24 hours.",
       },
       {
         question: "Is home sample collection available?",
@@ -2451,7 +2451,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
 
     fasting: "Not Required",
 
@@ -2623,7 +2623,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
 
     fasting: "Not Required",
 
@@ -2791,7 +2791,7 @@ tags: [
 
     discount: "25% OFF",
 
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
 
     fasting: "Not Required",
 
@@ -2957,7 +2957,7 @@ tags: [
 
   discount: "50% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -3029,7 +3029,7 @@ tags: [
     "Iron Deficiency Screening",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -3147,7 +3147,7 @@ tags: [
     {
       question: "When will I receive my reports?",
       answer:
-        "Reports are generally available within 24–48 hours through digital delivery.",
+        "Reports are generally available within 24 hours through digital delivery.",
     },
     {
       question: "Is home sample collection available?",
@@ -3180,7 +3180,7 @@ tags: [
 
   discount: "36% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -3251,7 +3251,7 @@ tags: [
     "Heart Health Evaluation",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -3358,7 +3358,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours.",
+        "Most reports are available digitally within 24 hours.",
     },
     {
       question: "Is home sample collection available?",
@@ -3391,7 +3391,7 @@ tags: [
 
   discount: "20% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -3460,7 +3460,7 @@ tags: [
     "Heart Health Screening",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -3553,7 +3553,7 @@ tags: [
     {
       question: "How long does it take to receive reports?",
       answer:
-        "Most reports are available digitally within 24–48 hours.",
+        "Most reports are available digitally within 24 hours.",
     },
     {
       question: "Is home sample collection available?",
@@ -3586,7 +3586,7 @@ tags: [
 
   discount: "50% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -3656,7 +3656,7 @@ tags: [
     "Diabetes & Thyroid Screening",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -3738,7 +3738,7 @@ tags: [
   {
     question: "How long does it take to receive the reports?",
     answer:
-      "Most reports are available digitally within 24–48 hours. Vitamin D testing may take slightly longer in some cases.",
+      "Most reports are available digitally within 24 hours.",
   },
   {
     question: "Is home sample collection available?",
@@ -3776,7 +3776,7 @@ tags: [
 
   discount: "50% OFF",
 
-  reportTime: "24-48 Hours",
+  reportTime: "24 hours",
 
   fasting: "10-12 Hours",
 
@@ -3848,7 +3848,7 @@ tags: [
     "Thyroid Assessment",
     "Home Sample Collection",
     "Digital Reports",
-    "Fast Report Delivery",
+    "Reports Within 24 Hours",
   ],
 
   benefits: [
@@ -3948,7 +3948,7 @@ tags: [
   {
     question: "What is the report delivery time?",
     answer:
-      "Most reports are available digitally within 24–48 hours. Some specialized tests may require additional processing time.",
+      "Most reports are available digitally within 24 hours.",
   },
   {
     question: "Is home sample collection available?",

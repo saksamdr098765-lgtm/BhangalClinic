@@ -135,7 +135,7 @@ export default function FeverInfectionSection() {
 
                 <div className="mt-8 grid grid-cols-2 gap-3">
                   <div className="rounded-2xl bg-white/80 p-4 shadow-sm">
-                    <p className="text-2xl font-bold text-slate-900">24 hrs</p>
+                    <p className="text-2xl font-bold text-slate-900">Within 24 hrs</p>
                     <p className="mt-1 text-sm text-slate-500">Report Time</p>
                   </div>
 

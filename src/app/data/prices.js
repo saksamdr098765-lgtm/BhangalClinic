@@ -1,4 +1,4 @@
-import { getTestPrice, tests } from "./tests";
+import { ECG_PRICE, getTestPrice, tests } from "./tests";
 
 export const prices = [
 
@@ -20,7 +20,7 @@ export const prices = [
    
       title: "Blood Test Price in Garhshankar",
       subtitle:
-        "Compare prices on 200+ blood tests in Garhshankar with high-accuracy automated testing and doorstep home sample collection.",
+        "Compare prices on 200+ blood tests in Garhshankar with free home sample collection across Garhshankar and online reports.",
       image: "/prices/blood-test.webp",
    
     },
@@ -28,7 +28,7 @@ export const prices = [
       actualPrice: 400,
       offerPrice: 300,
       offerText: "Starting Price",
-      reportTime: "Same Day (12-24 Hrs)",
+      reportTime: "24 hours",
       fasting: "Varies by Test",
       sampleType: "Blood",
       homeCollection: true,
@@ -82,7 +82,7 @@ export const prices = [
     },
     {
       question: "How fast do I get my digital report?",
-      answer: "Most routine blood test reports are delivered digitally on WhatsApp & Email within 12 to 24 hours.",
+      answer: "Most routine blood test reports are delivered digitally on WhatsApp & Email within 24 hours.",
     },
   ],
     relatedTests: [
@@ -98,7 +98,7 @@ export const prices = [
         {
           title: "What's Included in This Price?",
           subtitle: "Blood Test Service Details",
-          description: "Understand everything included in our blood testing service — from sterile sample collection to automated laboratory analysis",
+          description: "Understand everything included in our blood testing service — from sterile sample collection to online report delivery",
           href: "/services/blood-tests",
           icon: "FiActivity",
           badge: "Service Details",
@@ -130,7 +130,7 @@ export const prices = [
     },
     cta: {
       title: "Book Your Blood Test in Garhshankar Today",
-      description: "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+      description: "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
       offerPrice: 300,
       actualPrice: 400,
       buttonText: "Book a Test",
@@ -139,7 +139,7 @@ export const prices = [
       serviceUrl: "/services/blood-tests",
       locationUrl: "/locations/blood-test-in-garhshankar",
       packageUrl: "/packages",
-      highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+      highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
     },
     packageComparison: {
       type: "option",
@@ -172,7 +172,7 @@ export const prices = [
   seo: {
     title: "ECG Test Price in Garhshankar | Full Price List",
     description:
-      "Check ECG test prices in Garhshankar — 12-lead ECG, starting from ₹199, with certified in-lab testing and same-day digital reports.",
+      `Check ECG test prices in Garhshankar — in-house 12-lead ECG starting from ₹${ECG_PRICE} at our Garhshankar centre, with reports delivered online.`,
     keywords: [
       "ecg test price garhshankar",
       "ecg cost garhshankar",
@@ -186,14 +186,14 @@ export const prices = [
     badge: "",
     title: "ECG Test Price in Garhshankar",
     subtitle:
-      "Compare pricing on 12-lead ECG testing in Garhshankar with calibrated equipment and comfortable in-lab testing.",
+      "Compare pricing on 12-lead ECG testing in Garhshankar with convenient walk-in testing at our centre.",
     image: "/prices/ecg-test.webp",
   },
   priceCard: {
     actualPrice: 300,
-    offerPrice: 199,
+    offerPrice: ECG_PRICE,
     offerText: "Starting Price",
-    reportTime: "Same Day (Within Hours)",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "ECG Recording",
     homeCollection: false,
@@ -222,26 +222,26 @@ export const prices = [
       },
       {
         title: "Convenient & Affordable",
-        description: "Certified 12-lead ECG testing and transparent pricing make cardiac screening accessible for every family.",
+        description: "In-house 12-lead ECG testing at our Garhshankar centre and transparent pricing make cardiac screening accessible for local families.",
       },
     ],
   },
   faqs: [
     {
       question: "How much does an ECG test cost in Garhshankar?",
-      answer: "ECG testing in Garhshankar starts from ₹199 at Bhangal Clinical Laboratories & ECG Center, conducted at our diagnostic centre opposite Civil Hospital.",
+      answer: `ECG testing in Garhshankar starts from ₹${ECG_PRICE} at Bhangal Clinical Laboratories & ECG Center, conducted at our diagnostic centre opposite Civil Hospital.`,
     },
     {
       question: "What is the ECG cost compared to private hospitals?",
-      answer: "ECG testing at our lab is significantly more affordable than most private hospitals in the region, while using the same calibrated 12-lead equipment and trained technicians.",
+      answer: "ECG testing at our centre features transparent pricing, 12-lead recording, and trained technicians.",
     },
     {
       question: "Is home ECG collection available in Garhshankar?",
-      answer: "No, ECG testing is conducted exclusively at our diagnostic laboratory opposite Civil Hospital, Garhshankar. An accurate 12-lead ECG requires precision calibrated equipment and an electrically grounded, stable resting environment. Blood tests are available for home sample collection, but ECG requires an in-lab visit.",
+      answer: "No, ECG testing is conducted exclusively at our diagnostic centre opposite Civil Hospital, Garhshankar, as 12-lead ECG requires proper electrical grounding and a quiet resting environment. Blood tests are available for home sample collection, while ECG requires a centre visit.",
     },
     {
       question: "How fast do I get my ECG report?",
-      answer: "ECG reports are generated immediately after the test, with a digital copy delivered on WhatsApp & Email usually within a few hours.",
+      answer: "ECG reports are delivered digitally on WhatsApp & Email within 24 hours.",
     },
     {
       question: "Does the ECG price vary by test type?",
@@ -299,8 +299,8 @@ export const prices = [
   },
   cta: {
     title: "Book Your ECG Test in Garhshankar Today",
-    description: "Affordable pricing, fast digital reports, and professional in-lab 12-lead ECG testing in Garhshankar.",
-    offerPrice: 199,
+    description: "Affordable pricing, reports within 24 hours, and professional in-lab 12-lead ECG testing in Garhshankar.",
+    offerPrice: ECG_PRICE,
     actualPrice: 300,
     buttonText: "Book a Test",
     testName: "ECG Test",
@@ -308,7 +308,7 @@ export const prices = [
     serviceUrl: "/services/ecg-test",
     locationUrl: "/locations/ecg-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["12-Lead ECG", "Digital Report", "Affordable Rate", "Immediate Results"],
+    highlights: ["12-Lead ECG", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "option",
@@ -318,8 +318,8 @@ export const prices = [
     optionA: {
       title: "Just 12-Lead ECG Test",
       highlights: [
-        "Calibrated 12-Lead ECG cardiac rhythm recording",
-        "Fast digital report delivery",
+        "12-Lead ECG cardiac rhythm recording at our Garhshankar centre",
+        "Reports within 24 hours",
         "Does not include blood health, lipid profile, or organ screening",
       ],
     },
@@ -341,7 +341,7 @@ export const prices = [
   seo: {
     title: "CBC Test Price in Garhshankar | Complete Blood Count Price List",
     description:
-      "Check CBC test price in Garhshankar — Complete Blood Count, starting from ₹300, with doorstep home sample collection and same-day digital reports.",
+      `Check CBC test price in Garhshankar — Complete Blood Count, starting from ₹${getTestPrice("cbc-test")}, with doorstep home sample collection and reports within 24 hours.`,
     keywords: [
       "cbc test price garhshankar",
       "cbc test cost garhshankar",
@@ -363,7 +363,7 @@ export const prices = [
     actualPrice: 350,
     offerPrice: getTestPrice("cbc-test"),
     offerText: "Starting Price",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -404,7 +404,7 @@ export const prices = [
     },
     {
       question: "What is the CBC test cost compared to private hospitals?",
-      answer: "CBC testing at our lab is significantly more affordable than most private hospitals in the region, while using the same standardized testing procedures and trained technicians.",
+      answer: `CBC testing starts at ₹${getTestPrice("cbc-test")} with free home sample collection across Garhshankar, partner laboratory processing, and online reports.`,
     },
     {
       question: "Is home sample collection available for CBC test in Garhshankar?",
@@ -412,7 +412,7 @@ export const prices = [
     },
     {
       question: "How fast do I get my CBC test report?",
-      answer: "CBC test reports are usually ready the same day, with a digital copy delivered on WhatsApp & Email within 24 hours of sample collection.",
+      answer: "CBC test reports are delivered digitally on WhatsApp & Email within 24 hours of sample collection.",
     },
     {
       question: "Does the CBC test price vary by package?",
@@ -473,7 +473,7 @@ export const prices = [
   },
   cta: {
     title: "Book Your CBC Test in Garhshankar Today",
-    description: "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+    description: "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
     offerPrice: getTestPrice("cbc-test"),
     actualPrice: 350,
     buttonText: "Book a Test",
@@ -482,7 +482,7 @@ export const prices = [
     serviceUrl: "/tests/cbc-test",
     locationUrl: "/locations/cbc-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "option",
@@ -516,7 +516,7 @@ export const prices = [
   seo: {
     title: "Blood Sugar & HbA1c Test Price in Garhshankar | Full Price List",
     description:
-      "Check Blood Sugar and HbA1c test prices in Garhshankar — starting from ₹30, with doorstep home sample collection and same-day digital reports.",
+      `Check Blood Sugar and HbA1c test prices in Garhshankar — starting from ₹${getTestPrice("blood-sugar-test")}, with doorstep home sample collection and reports within 24 hours.`,
     keywords: [
       "blood sugar test price garhshankar",
       "hba1c test price garhshankar",
@@ -541,7 +541,7 @@ export const prices = [
     actualPrice: 99,
     offerPrice: getTestPrice("blood-sugar-test"),
     offerText: "Blood Sugar Starting Price",
-    reportTime: "Same Day (Within Hours)",
+    reportTime: "24 hours",
     fasting: "Required for Fasting Sugar Only",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -589,7 +589,7 @@ export const prices = [
     // {
     //   question: "How much does an HbA1c test cost?",
     //   answer:
-    //     "HbA1c testing is priced separately from a same-day sugar test due to specialized processing, typically starting from ₹399. Contact us for the current exact rate.",
+    //     "HbA1c testing is priced separately from a single-day sugar test due to specialized processing, typically starting from ₹399. Contact us for the current exact rate.",
     // },
     {
       question: "Is home sample collection available for sugar tests in Garhshankar?",
@@ -604,7 +604,7 @@ export const prices = [
     {
       question: "How fast do I get my report?",
       answer:
-        "Both Blood Sugar and HbA1c reports are typically delivered digitally on WhatsApp & Email within a few hours of sample collection.",
+        "Both Blood Sugar and HbA1c reports are delivered digitally on WhatsApp & Email within 24 hours of sample collection.",
     },
     {
       question: "Does the price vary if I book both tests together?",
@@ -670,7 +670,7 @@ export const prices = [
   cta: {
     title: "Book Your Blood Sugar or HbA1c Test in Garhshankar Today",
     description:
-      "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+      "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
     actualPrice: 99,
     offerPrice: getTestPrice("blood-sugar-test"),
     buttonText: "Book a Test",
@@ -683,7 +683,7 @@ export const prices = [
       "Home Sample Collection",
       "Digital Report",
       "Affordable Rate",
-      "Fast Turnaround",
+      "Reports Within 24 Hours",
     ],
   },
   packageComparison: {
@@ -715,13 +715,13 @@ export const prices = [
 {
   slug: "full-body-checkup-price-garhshankar",
   seo: {
-    title: "Full Body Checkup Price in Garhshankar | From ₹800",
+    title: "Full Body Checkup Price in Garhshankar | Health Packages",
     // 53 chars
 
 
 
     description:
-      "Compare full body checkup prices in Garhshankar — packages from ₹800 to ₹3500, with home sample collection and fast digital reports.",
+      "Compare full body checkup package prices in Garhshankar — from basic to advance panels, with home sample collection and reports within 24 hours.",
     // 141 chars
     keywords: [
       "full body checkup price garhshankar",
@@ -735,14 +735,14 @@ export const prices = [
   hero: {
     title: "Full Body Checkup Price in Garhshankar",
     subtitle:
-      "Compare full body checkup packages in Garhshankar — from basic to advance panels — with home sample collection and same-day digital reports.",
+      "Compare full body checkup packages in Garhshankar — from basic to advance panels — with home sample collection and reports within 24 hours.",
     image: "/prices/full-body-checkup.webp",
   },
   priceCard: {
     actualPrice: 3200,
     offerPrice: 2499,
     offerText: "Advance Package Starting Price",
-    reportTime: "24-48 Hours",
+    reportTime: "24 hours",
     fasting: "10-12 Hours Required",
     sampleType: "Blood & Urine",
     homeCollection: true,
@@ -807,7 +807,7 @@ export const prices = [
     {
       question: "What is included in the full body checkup price?",
       answer:
-        "The price includes all listed lab tests, home sample collection, and a digital report delivered on WhatsApp and Email within 24-48 hours.",
+        "The price includes all listed lab tests, home sample collection, and a digital report delivered on WhatsApp and Email within 24 hours.",
     },
     {
       question: "Is home sample collection available for full body checkups in Garhshankar?",
@@ -867,7 +867,7 @@ export const prices = [
   },
   cta: {
     title: "Book Your Full Body Checkup in Garhshankar Today",
-    description: "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+    description: "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
     offerPrice: 2499,
     actualPrice: 3200,
     buttonText: "Book a Test",
@@ -876,13 +876,13 @@ export const prices = [
     serviceUrl: "/packages/bhangal-advance-full-body-checkup",
     locationUrl: "/locations/full-body-checkup-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
   },
 },
 {
   slug: "widal-test-price-garhshankar",
  seo: {
-  title: `Widal Test Price in Garhshankar – ₹${getTestPrice("widal-test")} | Same-Day Report`,
+  title: `Widal Test Price in Garhshankar – ₹${getTestPrice("widal-test")} | Reports Within 24 Hours`,
   description:
     `Widal test cost in Garhshankar: ₹${getTestPrice("widal-test")} at Bhangal Lab. Home sample collection, no fasting, digital report on WhatsApp. Call or book now.`,
   keywords: [
@@ -925,7 +925,7 @@ priceList: {
     actualPrice: 100,
     offerPrice: getTestPrice("widal-test"),
     offerText: "Starting Price",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -968,7 +968,7 @@ priceList: {
     },
     {
       question: "How fast do I get my Widal test report?",
-      answer: "Widal test reports are usually ready the same day, with a digital copy delivered on WhatsApp & Email within a few hours.",
+      answer: "Widal test reports are delivered digitally on WhatsApp & Email within 24 hours.",
     },
     {
       question: "Is fasting required before a Widal test?",
@@ -1022,11 +1022,22 @@ priceList: {
           icon: "FiBookOpen",
           badge: "Health Guide",
           btnText: "Read Widal Guide",
+        },
+        {
+          title: "Typhoid test price",
+          subtitle: "Typhoid Fever Screening",
+          description: "Compare standalone typhoid screening rates and fever panel packages in Garhshankar.",
+          href: "/prices/typhoid-test-price-garhshankar",
+          icon: "FiTag",
+          badge: "Compare Pricing",
+          badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
+          btnText: "Typhoid test price",
+          tracking: "price-interlink-typhoid-price",
         }],
   },
   cta: {
     title: "Book Your Widal Test in Garhshankar Today",
-    description: "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+    description: "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
     offerPrice: getTestPrice("widal-test"),
     actualPrice: 100,
     buttonText: "Book a Test",
@@ -1036,7 +1047,7 @@ priceList: {
     serviceUrl: "/tests/widal-test",
     locationUrl: "/locations/widal-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "option",
@@ -1067,11 +1078,9 @@ priceList: {
 {
   slug: "typhoid-test-price-garhshankar",
   seo: {
-    title: "Typhoid Test Price in Garhshankar | Widal Test",
-    // 51 chars
+    title: "Typhoid Test Price in Garhshankar | Blood Test Cost",
     description:
-      "Check typhoid test (Widal) price in Garhshankar — starting from ₹50, with doorstep home sample collection and same-day digital reports.",
-    // 139 chars
+      `Check typhoid test (Widal) price in Garhshankar — starting from ₹${getTestPrice("widal-test")}, with doorstep home sample collection and reports within 24 hours.`,
     keywords: [
       "typhoid test price garhshankar",
       "typhoid test cost garhshankar",
@@ -1093,7 +1102,7 @@ priceList: {
     actualPrice: 100,
     offerPrice: getTestPrice("widal-test"),
     offerText: "Starting Price (Widal Test)",
-    reportTime: "Same Day (Within Hours)",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -1128,11 +1137,11 @@ priceList: {
   faqs: [
     {
       question: "How much does a typhoid test cost in Garhshankar?",
-      answer: `Typhoid fever is screened using the Widal Test at our lab, starting from ₹${getTestPrice("widal-test")} at Bhangal Clinical Laboratories & ECG Center, with home sample collection available at no extra charge.`,
+      answer: `Typhoid screening via the Widal Test starts from ₹${getTestPrice("widal-test")} when booked through our centre, with free home sample collection across Garhshankar and partner laboratory processing.`,
     },
     {
       question: "Which test is used to diagnose typhoid?",
-      answer: "We diagnose typhoid using the Widal test, which checks antibody titres against Salmonella Typhi and Paratyphi. It's the standard first-line test for typhoid screening at our lab.",
+      answer: "Widal testing for typhoid checks antibody titres against Salmonella Typhi and Paratyphi. Samples are collected at our Garhshankar centre or at your home and processed by a partner laboratory.",
     },
     {
       question: "Is home sample collection available for typhoid test in Garhshankar?",
@@ -1140,7 +1149,7 @@ priceList: {
     },
     {
       question: "How fast do I get my typhoid test report?",
-      answer: "Typhoid test (Widal) reports are usually ready the same day, with a digital copy delivered on WhatsApp & Email within a few hours.",
+      answer: "Typhoid test (Widal) reports are delivered digitally on WhatsApp & Email within 24 hours.",
     },
     {
       question: "Is fasting required before a typhoid test?",
@@ -1188,11 +1197,22 @@ priceList: {
           icon: "FiBookOpen",
           badge: "Health Guide",
           btnText: "Read Typhoid Guide",
+        },
+        {
+          title: "Widal test price",
+          subtitle: "Widal Agglutination Test",
+          description: "Check dedicated Widal antibody titre pricing and fever panel packages in Garhshankar.",
+          href: "/prices/widal-test-price-garhshankar",
+          icon: "FiTag",
+          badge: "Compare Pricing",
+          badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
+          btnText: "Widal test price",
+          tracking: "price-interlink-widal-price",
         }],
   },
   cta: {
     title: "Book Your Typhoid Test in Garhshankar Today",
-    description: "Affordable pricing, fast digital reports, and doorstep home sample collection across Garhshankar.",
+    description: "Affordable pricing, reports within 24 hours, and doorstep home sample collection across Garhshankar.",
     offerPrice: getTestPrice("widal-test"),
     actualPrice: 100,
     buttonText: "Book a Test",
@@ -1201,7 +1221,7 @@ priceList: {
     serviceUrl: "/tests/widal-test",
     locationUrl: "/locations/typhoid-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "option",
@@ -1235,7 +1255,7 @@ priceList: {
     title: "Dengue Test Price in Garhshankar | NS1, IgG IgM",
     // 47 chars
     description:
-      "Dengue test price in Garhshankar starts at ₹600. See the price list for dengue test, CBC and platelet count, with home sample collection.",
+      `Dengue test price in Garhshankar starts at ₹${getTestPrice("dengue-test")}. See the price list for dengue test, CBC and platelet count, with home sample collection and reports within 24 hours.`,
     // 137 chars
     keywords: [
       "dengue test price garhshankar",
@@ -1260,7 +1280,7 @@ priceList: {
     actualPrice: 800,
     offerPrice: getTestPrice("dengue-test"),
     offerText: "Dengue Test Price",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -1376,7 +1396,7 @@ priceList: {
     serviceUrl: "/tests/dengue-test",
     locationUrl: "/locations/dengue-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "table",
@@ -1397,10 +1417,10 @@ priceList: {
 {
   slug: "vitamin-d-test-price-garhshankar",
   seo: {
-    title: "Vitamin D Test (D3) Price in Garhshankar | ₹1000",
+    title: `Vitamin D Test (D3) Price in Garhshankar | ₹${getTestPrice("vitamin-d-test")}`,
     // 48 chars
     description:
-      "Vitamin D3 test price in Garhshankar: ₹1000 (MRP ₹1200). Home sample collection, digital reports and no fasting needed.",
+      `Vitamin D3 test price in Garhshankar: ₹${getTestPrice("vitamin-d-test")}. Home sample collection, reports within 24 hours and no fasting needed.`,
     // 120 chars
     keywords: [
       "vitamin d test price garhshankar",
@@ -1425,7 +1445,7 @@ priceList: {
     actualPrice: 1200,
     offerPrice: getTestPrice("vitamin-d-test"),
     offerText: "Vitamin D3 Test Offer Price",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -1532,7 +1552,7 @@ priceList: {
     serviceUrl: "/tests/vitamin-d-test",
     locationUrl: "/locations/vitamin-d-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "table",
@@ -1552,10 +1572,10 @@ priceList: {
 {
   slug: "vitamin-b12-test-price-garhshankar",
   seo: {
-    title: "Vitamin B12 Test Price in Garhshankar | ₹800",
+    title: `Vitamin B12 Test Price in Garhshankar | ₹${getTestPrice("vitamin-b12-test")}`,
     // 44 chars
     description:
-      "Vitamin B12 test price in Garhshankar: ₹800 (MRP ₹1000). Combo with Vitamin D3 at ₹1500. Home sample collection and digital reports.",
+      `Vitamin B12 test price in Garhshankar: ₹${getTestPrice("vitamin-b12-test")}. Combo with Vitamin D3 at ₹${getTestPrice("vitamin-d3-b12-combo")}. Home sample collection and reports within 24 hours.`,
     // 133 chars
     keywords: [
       "vitamin b12 test price garhshankar",
@@ -1581,7 +1601,7 @@ priceList: {
     actualPrice: 1000,
     offerPrice: getTestPrice("vitamin-b12-test"),
     offerText: "Vitamin B12 Test Offer Price",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Not Required",
     sampleType: "Blood Sample",
     homeCollection: true,
@@ -1687,7 +1707,7 @@ priceList: {
     serviceUrl: "/tests/vitamin-b12-test",
     locationUrl: "/locations/vitamin-b12-test-in-garhshankar",
     packageUrl: "/packages",
-    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Fast Turnaround"],
+    highlights: ["Home Sample Collection", "Digital Report", "Clear Pricing", "Reports Within 24 Hours"],
   },
   packageComparison: {
     type: "table",

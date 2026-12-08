@@ -78,6 +78,11 @@ export default function BookingProcess({ bookingProcess }) {
         </div>
 
 
+        <p className="mt-8 text-center text-sm text-slate-600">
+          Samples are collected at our Garhshankar centre or at your home, and tests are processed by a partner laboratory. Reports within 24 hours.
+        </p>
+
+
       </div>
 
     </section>

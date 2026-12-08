@@ -42,10 +42,10 @@ description:
 
   openGraph: {
     title:
-      "Health Blog | Expert Health Tips & Diagnostic Guides",
+      "Health Blog | Health Tips & Diagnostic Guides",
 
     description:
-      "Explore expert-written articles on preventive healthcare, diagnostic tests, nutrition, wellness, and disease awareness from Bhangal Clinical Laboratories.",
+      "Explore practical health guides on preventive healthcare, diagnostic tests, nutrition, wellness, and disease awareness from Bhangal Lab.",
 
     url: `${SITE_CONFIG.url}/blogs`,
 
@@ -69,7 +69,7 @@ description:
     card: "summary_large_image",
 
     title:
-      "Health Blog | Expert Health Tips & Diagnostic Guides",
+      "Health Blog | Health Tips & Diagnostic Guides",
 
     description:
       "Read trusted health articles, wellness tips, and diagnostic test guides from Bhangal Clinical Laboratories.",

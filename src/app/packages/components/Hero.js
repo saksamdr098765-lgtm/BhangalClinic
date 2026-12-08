@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import {
   FiSearch,
   FiArrowRight,
@@ -10,15 +11,15 @@ import {
   FaHouseMedical,
 } from "react-icons/fa6";
 import TrackedLink from "@/app/components/TrackedLink";
+import HeroFilterHandler from "./HeroFilterHandler";
 
-export default function PackagesHero({ searchParams = {} }) {
-  const search = searchParams?.search;
-  const tag = searchParams?.tag;
-
-  if (search || tag) return null;
-
+export default function PackagesHero() {
   return (
-    <section className="relative overflow-hidden bg-white">
+    <section id="packages-hero" className="relative overflow-hidden bg-white">
+      <Suspense fallback={null}>
+        <HeroFilterHandler />
+      </Suspense>
+
       {/* Healthcare Background */}
       <div className="absolute -left-40 -top-40 h-[550px] w-[550px] rounded-full bg-blue-100/50 blur-[150px]" />
       <div className="absolute -right-40 top-20 h-[450px] w-[450px] rounded-full bg-cyan-100/40 blur-[140px]" />
@@ -77,7 +78,7 @@ export default function PackagesHero({ searchParams = {} }) {
               {[
                 ["15K+", "Patients"],
                 ["100+", "Packages"],
-                ["24-48h", "Reports"],
+                ["Within 24h", "Reports"],
                 ["Home", "Collection"],
               ].map(([val, label]) => (
                 <div key={label}>

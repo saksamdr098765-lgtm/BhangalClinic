@@ -16,7 +16,7 @@ const packageBenefits = [
     icon: <FiHome className="text-emerald-600" />,
   },
   {
-    title: "Fast Digital Reports",
+    title: "Reports Within 24 Hours",
     color: "bg-sky-50",
     icon: <FiClock className="text-sky-600" />,
   },
@@ -79,7 +79,7 @@ Thank you.`;
               <div className="flex items-center gap-2 rounded-full bg-sky-50 px-4 py-2">
                 <FiClock className="text-sky-600" />
                 <span className="text-sm font-semibold text-slate-700">
-                  24 Hour Reports
+                  Reports Within 24 Hours
                 </span>
               </div>
 

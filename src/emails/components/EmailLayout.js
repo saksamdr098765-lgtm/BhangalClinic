@@ -147,7 +147,7 @@ export default function EmailLayout({
                 fontSize: "13px",
               }}
             >
-              Accurate Diagnostics • Home Sample Collection • Fast Reports
+              Accurate Diagnostics • Home Sample Collection • Reports Within 24 Hours
             </Text>
           </Section>
         </Container>

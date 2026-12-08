@@ -11,7 +11,7 @@ const benefits = [
   "Accurate & Reliable Reports",
   "Experienced Laboratory Team",
   "Affordable Health Packages",
-  "Fast Report Delivery",
+  "Reports Within 24 Hours",
 ];
 
 const reasons = [
@@ -22,7 +22,7 @@ const reasons = [
   },
   {
     icon: FiClock,
-    title: "Fast Report Delivery",
+    title: "Reports Within 24 Hours",
     text: "Receive your reports quickly with minimal waiting time.",
   },
   {

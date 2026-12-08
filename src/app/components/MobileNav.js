@@ -4,8 +4,10 @@ import { useState } from "react";
 import TrackedLink from "./TrackedLink";
 import TrackedPhoneLink from "./TrackedPhoneLink";
 import { HiOutlineMenuAlt3, HiOutlineX } from "react-icons/hi";
-import { FiCalendar, FiPhone, FiHeart, FiInfo, FiMail } from "react-icons/fi";
+import { FiCalendar, FiPhone, FiHeart, FiInfo, FiMail, FiNavigation } from "react-icons/fi";
+import SITE_CONFIG from "../SITE_CONFIG";
 import { FaHome } from "react-icons/fa";
+import { FaHouseMedical } from "react-icons/fa6";
 
 const navLinks = [
   {
@@ -17,6 +19,11 @@ const navLinks = [
     name: "Health Packages",
     href: "/packages",
     icon: FiHeart,
+  },
+  {
+    name: "Free Home Sample Collection",
+    href: "/services/home-sample-collection",
+    icon: FaHouseMedical,
   },
   {
     name: "About Us",
@@ -65,6 +72,17 @@ export default function MobileNav({ phone }) {
                 </TrackedLink>
               );
             })}
+
+            <a
+              href={SITE_CONFIG.googleMaps.direction}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileOpen(false)}
+              className="flex items-center justify-center gap-2 rounded-2xl border border-blue-100 py-4 font-semibold text-blue-700 transition hover:bg-blue-50"
+            >
+              <FiNavigation />
+              Get Directions
+            </a>
 
             <TrackedPhoneLink
               phone={phone}

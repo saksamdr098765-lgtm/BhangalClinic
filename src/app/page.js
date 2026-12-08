@@ -14,10 +14,10 @@ import ECGMonitor from "./components/ECGSection";
 import HomeBlogsSection from "./components/HomeBlogsSection";
 
 export const metadata = {
-  title: "Blood Test & ECG in Garhshankar | Home Collection from ₹399 – Bhangal Lab",
+  title: "Blood Test & ECG in Garhshankar | Free Home Collection – Bhangal Lab",
 
  description:
-  "Blood tests, ECG & full body checkups in Garhshankar. Free home sample collection, digital reports in 24 hrs. Open from 7:30 AM. Call or WhatsApp.",
+  "Blood tests, ECG & full body checkups in Garhshankar. Free home sample collection, reports within 24 hours. Open from 7:30 AM. Call or WhatsApp.",
   keywords: [
     "Blood Test Garhshankar",
     "ECG Center Garhshankar",
@@ -43,7 +43,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Blood Tests, ECG & Full Body Checkups in Garhshankar",
     description:
-      "Affordable pathology tests, ECG, and health packages with fast digital reports.",
+      "Affordable pathology tests, ECG, and health packages with reports within 24 hours.",
     images: [SITE_CONFIG.ogImage],
   },
 };

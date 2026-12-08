@@ -1,6 +1,11 @@
 import SITE_CONFIG from "@/app/SITE_CONFIG";
 
 
+const [monOpens, monCloses] = SITE_CONFIG.businessHours.monday.split("-");
+const [satOpens, satCloses] = SITE_CONFIG.businessHours.saturday.split("-");
+const [sunOpens, sunCloses] = SITE_CONFIG.businessHours.sunday.split("-");
+const [eldOpens, eldCloses] = SITE_CONFIG.elderlyHours.monday.split("-");
+
 export const layoutSchema = [
   {
     "@context": "https://schema.org",
@@ -48,20 +53,20 @@ export const layoutSchema = [
           "Thursday",
           "Friday",
         ],
-        opens: "07:30",
-        closes: "20:00",
+        opens: monOpens,
+        closes: monCloses,
       },
       {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: "Saturday",
-        opens: "08:30",
-        closes: "17:30",
+        opens: satOpens,
+        closes: satCloses,
       },
       {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: "Sunday",
-        opens: "09:00",
-        closes: "16:00",
+        opens: sunOpens,
+        closes: sunCloses,
       },
       {
         "@type": "OpeningHoursSpecification",
@@ -75,10 +80,12 @@ export const layoutSchema = [
           "Saturday",
           "Sunday",
         ],
-        opens: "09:00",
-        closes: "17:00",
+        opens: eldOpens,
+        closes: eldCloses,
       },
     ],
+
+    hasMap: SITE_CONFIG.googleMaps.mapsUrl,
 
     contactPoint: {
       "@type": "ContactPoint",
@@ -88,7 +95,10 @@ export const layoutSchema = [
       availableLanguage: ["English", "Hindi", "Punjabi"],
     },
 
-    sameAs: Object.values(SITE_CONFIG.social).filter(Boolean),
+    sameAs: [
+      ...Object.values(SITE_CONFIG.social),
+      SITE_CONFIG.googleMaps.place,
+    ].filter(Boolean),
   },
 
 {

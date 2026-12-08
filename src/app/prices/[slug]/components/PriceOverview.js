@@ -63,7 +63,7 @@ export default function PriceOverview({ priceCard, testTitle, slug }) {
                     <span className="block text-[10px] text-slate-400 font-medium">REPORT TIME</span>
                     <span className="font-bold text-slate-800 flex items-center gap-1 mt-0.5">
                       <FiClock className="text-sky-600" />
-                      {priceCard.reportTime || "24 Hours"}
+                      {priceCard.reportTime || "24 hours"}
                     </span>
                   </div>
 
@@ -100,8 +100,8 @@ export default function PriceOverview({ priceCard, testTitle, slug }) {
                   {(priceCard.includes?.items || [
                     "Sterile Single-Use Collection Equipment",
                     "Doorstep Sample Collection Available",
-                    "Automated Laboratory Analysis",
-                    "Same-Day Digital Report Delivery",
+                    "Processed & Reported Online",
+                    "Digital Report Delivery Within 24 Hours",
                     "Doctor Consultation Support",
                   ]).map((item) => (
                     <li key={item} className="flex items-center gap-2">
@@ -115,7 +115,7 @@ export default function PriceOverview({ priceCard, testTitle, slug }) {
               <div className="mt-5 rounded-xl bg-sky-50 border border-sky-200 p-3.5 text-xs text-sky-900">
                 <p className="font-bold">✨ Fast & Reliable Results</p>
                 <p className="mt-1 text-sky-700 leading-4">
-                  Samples are processed using modern automated equipment under strict clinical diagnostic protocols.
+                  Samples collected at home or at our centre are processed with online reports delivered on WhatsApp and email.
                 </p>
               </div>
             </div>

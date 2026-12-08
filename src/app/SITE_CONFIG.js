@@ -1,5 +1,49 @@
 // app/config/siteConfig.js
 
+const PLACE_ID = "ChIJS4Ashzq_GjkRi0MEg4mJeDw";
+const MAPS_QUERY = encodeURIComponent(
+  "Bhangal Clinical Laboratories & ECG Center, Opposite Civil Hospital, Sri Anandpur Sahib Road, Garhshankar, Punjab 144527"
+);
+
+const businessHours = {
+  monday: "07:30-20:00",
+  tuesday: "07:30-20:00",
+  wednesday: "07:30-20:00",
+  thursday: "07:30-20:00",
+  friday: "07:30-20:00",
+  saturday: "08:30-17:30",
+  sunday: "09:00-16:00",
+};
+
+const elderlyHours = {
+  monday: "09:00-17:00",
+  tuesday: "09:00-17:00",
+  wednesday: "09:00-17:00",
+  thursday: "09:00-17:00",
+  friday: "09:00-17:00",
+  saturday: "09:00-17:00",
+  sunday: "09:00-17:00",
+};
+
+const formatTime24to12 = (timeStr) => {
+  const [hStr, mStr] = timeStr.split(":");
+  let h = Number(hStr);
+  const suffix = h >= 12 ? "PM" : "AM";
+  if (h === 0) h = 12;
+  else if (h > 12) h -= 12;
+  return `${h}:${mStr} ${suffix}`;
+};
+
+const formatRange = (rangeStr) => {
+  const [opens, closes] = rangeStr.split("-");
+  return `${formatTime24to12(opens)} – ${formatTime24to12(closes)}`;
+};
+
+const monFriDisplay = formatRange(businessHours.monday);
+const satDisplay = formatRange(businessHours.saturday);
+const sunDisplay = formatRange(businessHours.sunday);
+const elderlyDisplay = formatRange(elderlyHours.monday);
+
 export const SITE_CONFIG = {
   /* -------------------------------------------------------------------------- */
   /*                                Basic Details                               */
@@ -11,7 +55,7 @@ export const SITE_CONFIG = {
 
   tagline: "Accurate Diagnostics. Trusted Care.",
   description:
-    "Book blood tests, full body checkups, ECG, and home sample collection with Bhangal Clinical Laboratories & ECG Center. Affordable prices, accurate reports, experienced pathologists, and convenient online booking.",
+    "Book blood tests, full body checkups, ECG, and free home sample collection in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Walk-in testing at our Garhshankar centre and online reports.",
 
   keywords: [
     "Bhangal Clinical Laboratories",
@@ -81,12 +125,13 @@ export const SITE_CONFIG = {
     shortFormatted: "Opposite Civil Hospital, Garhshankar, Punjab 144527",
   },
 
-  googleMaps:{
-    direction:"https://www.google.com/maps/dir//Bhangal+Clinical+Laboratories+%26+ECG+Garhshankar,+Shri,+Anandpur+Rd,+opposite+Civil+Hospital,+Garhshankar,+Punjab+144527/@31.2133209,76.1461101,17z/data=!4m16!1m7!3m6!1s0x391abf3a872c804b:0x3c7889898304438b!2sBhangal+Clinical+Laboratories+%26+ECG+Garhshankar!8m2!3d31.213321!4d76.150981!16s%2Fg%2F11h1bz3q8l!4m7!1m0!1m5!1m1!1s0x391abf3a872c804b:0x3c7889898304438b!2m2!1d76.150981!2d31.213321?entry=ttu&g_ep=EgoyMDI2MDcxNS4wIKXMDSoASAFQAw%3D%3D",
-    iframe:"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3412.2673743929913!2d76.1484061!3d31.213321!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391abf3a872c804b%3A0x3c7889898304438b!2sBhangal%20Clinical%20Laboratories%20%26%20ECG%20Garhshankar!5e0!3m2!1sen!2sin!4v1783939998979!5m2!1sen!2sin",
-    review: "https://search.google.com/local/writereview?placeid=ChIJS4Ashzq_GjkRi0MEg4mJeDw",
+  googleMaps: {
+    direction: `https://www.google.com/maps/dir/?api=1&destination=${MAPS_QUERY}&destination_place_id=${PLACE_ID}`,
+    mapsUrl: `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}&query_place_id=${PLACE_ID}`,
+    iframe: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3412.2673743929913!2d76.1484061!3d31.213321!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391abf3a872c804b%3A0x3c7889898304438b!2sBhangal%20Clinical%20Laboratories%20%26%20ECG%20Garhshankar!5e0!3m2!1sen!2sin!4v1783939998979!5m2!1sen!2sin",
+    review: `https://search.google.com/local/writereview?placeid=${PLACE_ID}`,
     place: "https://www.google.com/maps/place/?cid=4357383863182574475",
-    placeId: "ChIJS4Ashzq_GjkRi0MEg4mJeDw",
+    placeId: PLACE_ID,
     cid: "4357383863182574475",
   },
   latitude: "31.213029370127114",
@@ -108,24 +153,18 @@ export const SITE_CONFIG = {
 
   priceRange: "₹₹",
 
-  businessHours: {
-    monday: "07:30-20:00",
-    tuesday: "07:30-20:00",
-    wednesday: "07:30-20:00",
-    thursday: "07:30-20:00",
-    friday: "07:30-20:00",
-    saturday: "08:30-17:30",
-    sunday: "09:00-16:00",
-  },
+  businessHours,
 
-  elderlyHours: {
-    monday: "09:00-17:00",
-    tuesday: "09:00-17:00",
-    wednesday: "09:00-17:00",
-    thursday: "09:00-17:00",
-    friday: "09:00-17:00",
-    saturday: "09:00-17:00",
-    sunday: "09:00-17:00",
+  elderlyHours,
+
+  hoursDisplay: {
+    monFri: monFriDisplay,
+    saturday: satDisplay,
+    sunday: sunDisplay,
+    elderly: elderlyDisplay,
+    inline: `Mon – Fri: ${monFriDisplay} | Saturday: ${satDisplay} | Sunday: ${sunDisplay}`,
+    compact: `Mon–Fri: ${monFriDisplay}\nSat: ${satDisplay}\nSun: ${sunDisplay}`,
+    elderlyLine: `Monday – Sunday: ${elderlyDisplay}`,
   },
 
   /* -------------------------------------------------------------------------- */

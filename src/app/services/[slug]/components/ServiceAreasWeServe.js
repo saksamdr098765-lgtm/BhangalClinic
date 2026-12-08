@@ -44,7 +44,7 @@ export default function ServiceAreasWeServe({ service }) {
         </div>
 
         {/* Cities Grid */}
-        <div className="mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-3.5">
+        <div className={cities.length === 1 ? "mt-6 mx-auto max-w-md" : "mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-3.5"}>
           {cities.map((cityObj) => {
             const cityName = typeof cityObj === "string" ? cityObj : cityObj.name;
             const areaDesc = typeof cityObj === "string" ? "Doorstep Collection" : cityObj.area;

@@ -49,12 +49,12 @@ export default function ServiceHero({ service }) {
                 {
                   icon: FiClock,
                   color: "text-orange-500",
-                  text: "Fast Reports",
+                  text: "Reports Within 24 Hours",
                 },
                 {
                   icon: FiCheckCircle,
                   color: "text-sky-600",
-                  text: "Expert Team",
+                  text: "Our Team",
                 },
               ].map((item) => (
                 <div

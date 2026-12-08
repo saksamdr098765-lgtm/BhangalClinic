@@ -1,4 +1,4 @@
-import { tests } from "../data/tests";
+import { ECG_PRICE, tests } from "../data/tests";
 import TestCard from "./TestCard";
 import TrackedLink from "./TrackedLink";
 
@@ -14,7 +14,7 @@ const POPULAR_TESTS = [
     homeCollection: true,
     description: "Evaluates overall health and detects anemia, infections, leukemia, and platelet disorders.",
     price: 300,
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/cbc-test",
   },
@@ -29,7 +29,7 @@ const POPULAR_TESTS = [
     homeCollection: true,
     description: "Measures fasting and postprandial glucose levels to detect prediabetes and monitor diabetes.",
     price: 30,
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/blood-sugar-test",
   },
@@ -43,8 +43,9 @@ const POPULAR_TESTS = [
     fasting: false,
     homeCollection: true,
     description: "Gold standard test giving an accurate 3-month average of blood sugar levels.",
-    price: 350,
-    reportTime: "Same Day (12-24 Hrs)",
+    price: 500,
+    originalPrice: 700,
+    reportTime: "24 hours",
     href: "/prices/blood-sugar-hba1c-test-price-garhshankar",
   },
   {
@@ -57,8 +58,9 @@ const POPULAR_TESTS = [
     fasting: true,
     homeCollection: true,
     description: "Evaluates thyroid gland function, metabolism, and screens for hyper/hypothyroidism.",
-    price: 400,
-    reportTime: "Same Day (12-24 Hrs)",
+    price: 300,
+    originalPrice: 500,
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/thyroid-profile",
   },
@@ -73,7 +75,7 @@ const POPULAR_TESTS = [
     homeCollection: true,
     description: "Comprehensive cholesterol test (HDL, LDL, Triglycerides) to evaluate heart health.",
     price: 450,
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/lipid-profile",
   },
@@ -87,8 +89,8 @@ const POPULAR_TESTS = [
     fasting: false,
     homeCollection: false,
     description: "High-accuracy resting electrocardiogram for early detection of rhythm disorders and blockages.",
-    price: 199,
-    reportTime: "Same Day (Immediate)",
+    price: ECG_PRICE,
+    reportTime: "24 hours",
     href: "/prices/ecg-test-price-garhshankar",
   },
   {
@@ -102,7 +104,7 @@ const POPULAR_TESTS = [
     homeCollection: true,
     description: "Essential screening for bone density, fatigue, joint pain, and immune function.",
     price: 900,
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/vitamin-d-test",
   },
@@ -117,7 +119,7 @@ const POPULAR_TESTS = [
     homeCollection: true,
     description: "Assesses liver enzymes (SGOT, SGPT), bilirubin, and protein levels for liver health.",
     price: 500,
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     status: "published",
     href: "/tests/liver-function-test",
   },
@@ -228,7 +230,7 @@ export default function PopularTests() {
               sm:leading-8
             "
           >
-            Transparent pricing, fast reports, and convenient home sample
+            Transparent pricing, reports within 24 hours, and convenient home sample
             collection.
           </p>
         </div>

@@ -23,12 +23,12 @@ const whyUsItems = [
   {
     icon: FiShield,
     title: "Reliable Diagnostics",
-    text: "Modern lab equipment with strict quality control.",
+    text: "ECG at our centre and online reports for all tests.",
   },
   {
     icon: FiClock,
-    title: "Fast Report Delivery",
-    text: "Quick turnaround time with secure digital reporting.",
+    title: "Reports Within 24 Hours",
+    text: "Digital reports delivered within 24 hours.",
   },
   {
     icon: FiCheckCircle,
@@ -59,7 +59,7 @@ export default function CTA({ location }) {
               </h2>
 
               <p className="mt-3 text-xs leading-5 text-sky-100 sm:text-base sm:leading-7">
-                Whether you need routine blood tests, preventive health packages, or 12-lead ECG, our certified laboratory provides precise automated analysis and doorstep sample pickup.
+                Get in-house 12-lead ECG at our Garhshankar centre or book blood tests and health packages with free home sample collection across Garhshankar and online reports.
               </p>
 
               {/* Benefits (2-column compact grid) */}

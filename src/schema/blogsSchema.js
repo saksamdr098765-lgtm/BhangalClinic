@@ -13,7 +13,7 @@ export const blogsSchema = [
     name: "Health Blog",
 
     description:
-      "Read expert health articles, wellness tips, disease prevention guides, diagnostic test information, and preventive healthcare insights from Bhangal Clinical Laboratories & ECG Center.",
+      "Read practical health guides, wellness tips, disease prevention guides, diagnostic test information, and preventive healthcare insights from Bhangal Lab.",
 
     isPartOf: {
       "@id": `${SITE_CONFIG.url}/#website`,

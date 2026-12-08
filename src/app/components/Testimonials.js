@@ -57,7 +57,7 @@ const stats = [
   },
   {
     icon: FiClock,
-    value: "24-48h",
+    value: "≤24h",
     label: "Report Delivery",
   },
 ];

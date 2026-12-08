@@ -102,7 +102,7 @@ export default function SEOContent({ pkg }) {
             <p>
               At Bhangal Clinical Laboratory, we combine experienced
               professionals, quality-focused laboratory practices, and
-              modern diagnostic technology to deliver reliable reports
+              partner laboratory processing to deliver reliable reports
               with patient-focused care. Our goal is to make diagnostic
               services accessible, accurate, and convenient through
               digital reporting and home sample collection.

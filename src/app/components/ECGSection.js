@@ -39,8 +39,8 @@ export default function ECGMonitor() {
           </h3>
 
           <p className="mt-2 text-sm leading-7 text-slate-600 sm:text-base">
-            Fast and accurate cardiac rhythm assessment performed using
-            modern ECG equipment by trained professionals.
+            Fast cardiac rhythm assessment — 12-lead ECG done at our centre
+            in Garhshankar opposite Civil Hospital.
           </p>
         </div>
 

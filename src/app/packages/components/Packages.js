@@ -1,53 +1,11 @@
-import { FiArrowRight } from "react-icons/fi";
 import { packages } from "@/app/data/packages";
 import PackageCard from "@/app/components/PackageCard";
-import TrackingLink from "@/app/components/TrackingLink";
+import { Suspense } from "react";
+import PackagesClientController from "./PackagesClientController";
+import { FiArrowRight } from "react-icons/fi";
 
-export default function PackagesPage({ searchParams = {} }) {
-  const search = searchParams.search?.toLowerCase() || "";
-  const tag = searchParams.tag?.toLowerCase() || "";
-  const limit = parseInt(searchParams.limit || "6", 10);
-
-  const filteredPackages = packages.filter((pkg) => {
-    const matchesSearch =
-      !search ||
-      pkg.name.toLowerCase().includes(search) ||
-      pkg.shortDescription.toLowerCase().includes(search) ||
-      pkg.description.toLowerCase().includes(search) ||
-      pkg.includedTests.includes(search);
-
-    const matchesTag =
-      !tag ||
-      pkg.tags?.some(
-        (t) => t.toLowerCase() === tag
-      );
-
-    return matchesSearch && matchesTag;
-  });
-
-  const displayedPackages = filteredPackages.length > 0
-    ? filteredPackages
-    : packages.slice(0, 6);
-
-  const visiblePackages = displayedPackages.slice(0, limit);
-  const hasMore = limit < displayedPackages.length;
-
-  const pageTitle =
-    tag
-      ? `${tag.charAt(0).toUpperCase() + tag.slice(1)} Packages`
-      : search
-      ? `${search.charAt(0).toUpperCase() + search.slice(1)} Packages`
-      : "Health Packages";
-
-  // Build query string for Load More link
-  const buildLoadMoreUrl = () => {
-    const params = new URLSearchParams();
-    if (search) params.set("search", search);
-    if (tag) params.set("tag", tag);
-    params.set("limit", (limit + 6).toString());
-    if (searchParams.category) params.set("category", searchParams.category);
-    return `/packages?${params.toString()}#packages-list`;
-  };
+export default function PackagesPage() {
+  const defaultPackages = packages.slice(0, 6);
 
   return (
     <section
@@ -65,8 +23,8 @@ export default function PackagesPage({ searchParams = {} }) {
             Preventive Healthcare
           </span>
 
-          <h2 className="mt-7 text-5xl font-black tracking-tight text-nowrap text-blue-500 lg:text-7xl">
-            {pageTitle}
+          <h2 id="packages-title" className="mt-7 text-5xl font-black tracking-tight text-nowrap text-blue-500 lg:text-7xl">
+            Health Packages
           </h2>
 
           <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-slate-600">
@@ -83,18 +41,19 @@ export default function PackagesPage({ searchParams = {} }) {
               Available Packages
             </p>
 
-            <h2 className="mt-3 text-4xl font-black text-slate-900">
-              Choose Your {pageTitle}
+            <h2 id="packages-subheading" className="mt-3 text-4xl font-black text-slate-900">
+              Choose Your Health Packages
             </h2>
           </div>
 
-          <p className="hidden text-slate-500 lg:block">
-            {displayedPackages.length} Packages Available
+          <p id="packages-count" className="hidden text-slate-500 lg:block">
+            {packages.length} Packages Available
           </p>
         </div>
 
-        <div className="mt-10 grid gap-10 sm:gap-14 md:grid-cols-2 xl:grid-cols-3">
-          {visiblePackages.map((pkg, index) => (
+        {/* Server-rendered default package cards (always in static HTML) */}
+        <div id="default-packages-grid" className="mt-10 grid gap-10 sm:gap-14 md:grid-cols-2 xl:grid-cols-3">
+          {defaultPackages.map((pkg, index) => (
             <PackageCard
               key={pkg.id}
               location="packagesPage"
@@ -104,19 +63,17 @@ export default function PackagesPage({ searchParams = {} }) {
           ))}
         </div>
 
-        {hasMore && (
+        {/* Interactive client load more & search filter */}
+        <Suspense fallback={
           <div className="mt-14 flex justify-center">
-            <TrackingLink
-              href={buildLoadMoreUrl()}
-              tracking="packages-load-more"
-              scroll={false}
-              className="group inline-flex items-center gap-3 rounded-2xl border border-blue-200 bg-white px-7 py-3 text-sm font-semibold text-blue-600 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-600 hover:bg-blue-600 hover:text-white"
-            >
+            <span className="group inline-flex items-center gap-3 rounded-2xl border border-blue-200 bg-white px-7 py-3 text-sm font-semibold text-blue-600 shadow-sm">
               Load More
               <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
-            </TrackingLink>
+            </span>
           </div>
-        )}
+        }>
+          <PackagesClientController allPackages={packages} />
+        </Suspense>
       </div>
     </section>
   );

@@ -23,7 +23,7 @@ const reasons = [
     icon: FiClock,
     title: "Fast & Secure Reports",
     description:
-      "Receive digitally accessible reports within the committed turnaround time.",
+      "Receive digitally accessible reports within 24 hours.",
   },
 ];
 
@@ -42,7 +42,7 @@ export default function WhyChooseUs() {
           {/* Left Content */}
           <div>
             <span className="inline-flex rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-medium text-blue-700 shadow-sm">
-              Why Choose Our Laboratory
+              Why Choose Our Diagnostic Centre
             </span>
 
             <h2 className="mt-6 text-4xl font-black leading-tight tracking-tight text-slate-900 lg:text-5xl">
@@ -54,7 +54,7 @@ export default function WhyChooseUs() {
             <p className="mt-8 text-lg leading-8 text-slate-600">
               Bhangal Clinical Laboratory provides accurate diagnostic
               testing with a strong focus on quality, technology, and
-              patient care. Our standardized processes help deliver
+              patient care. Our clear processes help deliver
               reliable health insights for individuals, families, and
               healthcare providers.
             </p>

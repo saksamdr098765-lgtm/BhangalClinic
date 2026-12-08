@@ -19,9 +19,9 @@ const features = [
   },
   {
     icon: FiClock,
-    title: "Same Day Reports",
+    title: "Reports Within 24 Hours",
     description:
-      "Most routine pathology reports are delivered digitally within the same day.",
+      "All pathology and ECG reports are delivered digitally within 24 hours.",
     color: "bg-emerald-50",
     iconColor: "text-emerald-600",
   },
@@ -29,7 +29,7 @@ const features = [
     icon: FiShield,
     title: "Reliable Diagnostics",
     description:
-      "Modern laboratory equipment with strict quality control for dependable results.",
+      "Free home blood sample collection across Garhshankar, ECG at our centre, and timely digital reports.",
     color: "bg-violet-50",
     iconColor: "text-violet-600",
   },
@@ -86,8 +86,8 @@ export default function WhyChooseUs() {
                   <FiClock className="text-2xl text-emerald-600" />
                 </div>
                 <div>
-                  <p className="text-sm text-slate-500">Fast Reports</p>
-                  <p className="font-bold text-slate-900">Same Day Delivery</p>
+                  <p className="text-sm text-slate-500">Report Time</p>
+                  <p className="font-bold text-slate-900">Within 24 Hours</p>
                 </div>
               </div>
             </div>

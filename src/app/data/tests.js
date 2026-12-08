@@ -37,7 +37,7 @@ export const tests = [
     description:
       "Detects malaria parasite antigen for early diagnosis of malaria infection.",
     price: 200,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     status:"draft"
   },
 
@@ -55,7 +55,7 @@ export const tests = [
     description:
       "Measures platelet count to evaluate blood clotting disorders and dengue-related thrombocytopenia.",
     price: 150,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
   },
 
   {
@@ -72,7 +72,7 @@ export const tests = [
     description:
       "Measures eosinophil levels to help diagnose allergies, asthma and parasitic infections.",
     price: 150,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
      status:"draft"
   },
 
@@ -90,7 +90,7 @@ export const tests = [
     description:
       "Measures inflammation in the body associated with infections and autoimmune diseases.",
     price: 100,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
        status:"draft"
   },
 
@@ -108,13 +108,13 @@ export const tests = [
     description:
       "CBC (Complete Blood Count) test checks red blood cells, white blood cells, platelets and hemoglobin levels to evaluate your overall blood health.",
     price: 300,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     status: "published",
 
     seo: {
       title: "CBC Test - Full Form, Price & Normal Range | Book CBC Blood Test",
       description:
-        "Book a CBC test (Complete Blood Count) with home sample collection. Check CBC test price, normal range, and same-day digital reports.",
+        "Book a CBC test (Complete Blood Count) with home sample collection. Check CBC test price, normal range, and reports within 24 hours.",
       keywords: [
         "cbc test",
         "cbc test full form",
@@ -135,13 +135,13 @@ export const tests = [
       title: "CBC Blood Test - Complete Blood Count",
 
       description:
-        "Book a CBC Test (Complete Blood Count) near you with fast report delivery, professional sample collection, and convenient home collection services. Check CBC test price and book online.",
+        "Book a CBC Test (Complete Blood Count) near you with reports within 24 hours, professional sample collection, and convenient home collection services. Check CBC test price and book online.",
 
       image: "/tests/cbc.webp",
 
       imageAlt: "CBC Blood Test - Complete Blood Count Test",
 
-      reportTime: "24 Hours",
+      reportTime: "24 hours",
 
       homeCollection: "Available",
 
@@ -162,7 +162,7 @@ export const tests = [
     quickFacts: {
       sample: "Blood Sample",
 
-      reportTime: "24 Hours",
+      reportTime: "24 hours",
 
       fasting: "Not Required",
 
@@ -193,12 +193,12 @@ export const tests = [
           title: "Quality Testing Process",
 
           description:
-            "Your CBC test is processed using standardized laboratory procedures for accurate results.",
+            "Your CBC sample is handled carefully and processed for clear results.",
         },
 
 
         {
-          title: "Fast Digital Reports",
+          title: "Reports Within 24 Hours",
 
           description:
             "Receive your CBC test report conveniently after completion of testing.",
@@ -445,7 +445,7 @@ export const tests = [
 
         "Home Sample Collection Available",
 
-        "Fast Report Delivery",
+        "Reports Within 24 Hours",
 
         "Professional Collection Process",
 
@@ -486,14 +486,15 @@ export const tests = [
   popular: true,
   description:
     "Comprehensive thyroid panel evaluating T3, T4, and TSH levels to screen for hypothyroidism, hyperthyroidism, weight changes, fatigue, and hormonal imbalance.",
-  price: 400,
-  reportTime: "Same Day (12-24 Hrs)",
+  price: 300,
+  originalPrice: 500,
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
     title: "Thyroid Profile Test (T3, T4, TSH) - Price & Normal Range | Garhshankar",
     description:
-      "Book Thyroid Profile Test (T3, T4, TSH) in Garhshankar with home collection. Accurate hormone screening at ₹400. Same-day digital reports.",
+      "Book Thyroid Profile Test (T3, T4, TSH) in Garhshankar with home collection. Hormone screening with reports within 24 hours.",
     keywords: [
       "thyroid profile test",
       "thyroid test price garhshankar",
@@ -508,15 +509,15 @@ export const tests = [
     badge: "Home Sample Collection Available",
     title: "Thyroid Profile Blood Test (T3, T4, TSH)",
     description:
-      "Screen for thyroid disorders, unexplained weight changes, and metabolic imbalance with precision hormone immunoassay and same-day reports in Garhshankar.",
+      "Screen for thyroid disorders, unexplained weight changes, and metabolic imbalance with precision hormone immunoassay and reports within 24 hours in Garhshankar.",
     image: "/tests/thyroid.webp",
     imageAlt: "Thyroid Profile Test - T3 T4 TSH Hormone Blood Test",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "Complete T3, T4 & TSH Trio",
       "Ultra-Sensitive Hormone Assay",
-      "Same-Day WhatsApp Delivery",
+      "Reports Within 24 Hours",
       "Doorstep Blood Collection",
     ],
     bookButton: "Book Thyroid Profile",
@@ -526,7 +527,7 @@ export const tests = [
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Recommended (Morning Sample)",
     homeCollection: "Available",
     ageGroup: "Adults, Women & Seniors",
@@ -535,7 +536,7 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Thyroid Profile Service?",
     description:
-      "Accurate endocrine evaluation with calibrated immunoassay analyzers, dedicated phlebotomists, and prompt digital reports.",
+      "Endocrine evaluation with dedicated phlebotomists, partner laboratory processing, and online digital reports.",
     items: [
       {
         title: "Ultra-Sensitive TSH",
@@ -547,11 +548,11 @@ export const tests = [
       },
       {
         title: "Fast Results",
-        description: "Digital reports delivered directly to WhatsApp within 12-24 hours.",
+        description: "Digital reports delivered directly to WhatsApp within 24 hours.",
       },
       {
         title: "Affordable Rate",
-        description: "Complete 3-hormone thyroid profile for just ₹400.",
+        description: "Complete 3-hormone thyroid profile for just ₹300 (regular price ₹500).",
       },
     ],
   },
@@ -602,11 +603,11 @@ export const tests = [
       },
       {
         title: "Chemiluminescence Assay",
-        description: "Processed using precision hormone immunoassay protocols.",
+        description: "Processed at our partner laboratory for TSH, T3, and T4 levels.",
       },
       {
         title: "Digital Report",
-        description: "Receive your PDF report within 12-24 hours on WhatsApp and email.",
+        description: "Receive your PDF report within 24 hours on WhatsApp and email.",
       },
     ],
   },
@@ -615,7 +616,8 @@ export const tests = [
     title: "Thyroid Profile Price",
     description:
       "Check affordable pricing for thyroid testing in Garhshankar.",
-    price: 400,
+    price: 300,
+    originalPrice: 500,
     priceUrl: "/prices/blood-test-price-garhshankar",
   },
 
@@ -643,7 +645,7 @@ export const tests = [
       {
         question: "How much is a Thyroid Profile test in Garhshankar?",
         answer:
-          "The complete 3-hormone Thyroid Profile (T3, T4, TSH) is available for ₹400 at Bhangal Clinical Laboratories with same-day reports.",
+          "The complete 3-hormone Thyroid Profile (T3, T4, TSH) is available for ₹300 (regular price ₹500) at Bhangal Clinical Laboratories with reports within 24 hours.",
       },
     ],
   },
@@ -655,10 +657,11 @@ export const tests = [
     highlights: [
       "Complete T3 + T4 + TSH",
       "Home Collection Available",
-      "Same-Day Digital Delivery",
+      "Reports Within 24 Hours",
     ],
-    price: "400",
-    priceText: "Full thyroid hormone profile for only ₹400.",
+    price: "300",
+    originalPrice: "500",
+    priceText: "Full thyroid hormone profile for only ₹300 (regular price ₹500).",
     bookingUrl: "/contact",
     phone: "+918968038602",
     buttonText: "Book Thyroid Test",
@@ -678,7 +681,7 @@ export const tests = [
   description:
     "Vitamin D3 test measures your blood vitamin D3 level to check for deficiency, low levels or excess, and to guide supplement treatment.",
   price: 1000,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
@@ -708,7 +711,7 @@ export const tests = [
       "Book a vitamin D3 test near you with professional sample collection, digital reports and home collection. One blood sample shows whether your level is low, borderline or normal.",
     image: "/tests/vitamin-d.webp",
     imageAlt: "Vitamin D3 Test - Blood Test for Vitamin D Level",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "No Fasting Needed",
@@ -723,7 +726,7 @@ export const tests = [
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -732,7 +735,7 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Vitamin D3 Test Service?",
     description:
-      "Get a vitamin D3 test near you at a time that suits you, with a clear report you can show your doctor the same day it is ready.",
+      "Get a vitamin D3 test near you at a time that suits you, with reports delivered within 24 hours.",
     items: [
       {
         title: "No Fasting, Flexible Timing",
@@ -897,7 +900,7 @@ export const tests = [
     highlights: [
       "No Fasting Needed",
       "Home Sample Collection Available",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
     ],
     price: "1000",
     priceText: "Check detailed vitamin D3 test pricing and booking options.",
@@ -920,7 +923,7 @@ export const tests = [
   description:
     "Vitamin B12 test measures the B12 level in your blood to find out whether tiredness, tingling, numbness or anaemia could be caused by a deficiency.",
   price: 800,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
@@ -951,7 +954,7 @@ export const tests = [
       "Book a vitamin B12 test near you with professional sample collection, digital reports and home collection. One blood sample shows whether your B12 is low, borderline or normal.",
     image: "/tests/vitamin-b12.webp",
     imageAlt: "Vitamin B12 Test - Blood Test for B12 Level",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "Simple Blood Sample",
@@ -966,7 +969,7 @@ export const tests = [
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -1138,7 +1141,7 @@ export const tests = [
       "One blood sample, a clear pg/mL report, and the option to add vitamin D3 as a combo.",
     highlights: [
       "Home Sample Collection Available",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
       "D3 + B12 Combo at ₹1500",
     ],
     price: "800",
@@ -1163,7 +1166,7 @@ export const tests = [
     description:
       "Microscopic examination of blood cells for diagnosing anemia, leukemia and blood disorders.",
     price: 300,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
       status:"draft"
   },
 
@@ -1181,7 +1184,7 @@ export const tests = [
     description:
       "Evaluates blood clotting function and helps diagnose bleeding disorders.",
     price: 100,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
      status:"draft"
   },
 
@@ -1203,7 +1206,7 @@ export const tests = [
     description:
       "Measures how the body processes glucose to diagnose diabetes and prediabetes.",
     price: 300,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
      status:"draft"
   },
 
@@ -1221,7 +1224,7 @@ export const tests = [
     description:
       "Screening test for gestational diabetes during pregnancy.",
     price: 100,
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
      status:"draft"
   },
 
@@ -1254,7 +1257,7 @@ export const tests = [
  
   price: 30,
  
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
  
   status: "published",
  
@@ -1263,7 +1266,7 @@ export const tests = [
     // 58 chars
  
     description:
-      "Book a Blood Sugar test (Fasting/Random/PP) with home sample collection. Check blood sugar test price, normal range, and same-day digital reports.",
+      "Book a Blood Sugar test (Fasting/Random/PP) with home sample collection. Check blood sugar test price, normal range, and reports within 24 hours.",
     // 150 chars
  
     keywords: [
@@ -1286,13 +1289,13 @@ export const tests = [
     title: "Blood Sugar Test - Fasting, Random & PP",
  
     description:
-      "Book a Blood Sugar Test near you with fast report delivery, professional sample collection, and convenient home collection services. Check blood sugar test price and book online.",
+      "Book a Blood Sugar Test near you with reports within 24 hours, professional sample collection, and convenient home collection services. Check blood sugar test price and book online.",
  
     image: "/tests/blood-sugar.webp",
  
     imageAlt: "Blood Sugar Test - Fasting, Random & Post-Prandial",
  
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
  
     homeCollection: "Available",
  
@@ -1313,7 +1316,7 @@ export const tests = [
   quickFacts: {
     sample: "Blood Sample",
  
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
  
     fasting: "Required for Fasting Sugar Only",
  
@@ -1337,10 +1340,10 @@ export const tests = [
       {
         title: "Quality Testing Process",
         description:
-          "Your blood sugar test is processed using standardized laboratory procedures for accurate results.",
+          "Your blood sugar sample is handled carefully and processed for clear results.",
       },
       {
-        title: "Fast Digital Reports",
+        title: "Reports Within 24 Hours",
         description:
           "Receive your blood sugar test report conveniently after completion of testing.",
       },
@@ -1474,7 +1477,7 @@ export const tests = [
       {
         question: "How long does it take to receive the blood sugar test report?",
         answer:
-          "Blood sugar reports are usually available within 24 hours after sample collection and laboratory processing, often much sooner for routine bookings.",
+          "Blood sugar reports are available within 24 hours after sample collection and laboratory processing.",
       },
       {
         question: "Is home sample collection available for blood sugar test?",
@@ -1502,7 +1505,7 @@ export const tests = [
  
     highlights: [
       "Home Sample Collection Available",
-      "Fast Report Delivery",
+      "Reports Within 24 Hours",
       "Professional Collection Process",
     ],
  
@@ -1535,7 +1538,7 @@ export const tests = [
   description:
     "Comprehensive kidney profile to evaluate kidney function, electrolyte balance and overall renal health.",
   price: 500,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1553,7 +1556,7 @@ export const tests = [
   description:
     "Measures blood urea levels to assess kidney function and protein metabolism.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1571,7 +1574,7 @@ export const tests = [
   description:
     "Measures creatinine levels to evaluate kidney filtration and renal function.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1589,7 +1592,7 @@ export const tests = [
   description:
     "Measures uric acid levels to diagnose gout and monitor kidney health.",
   price: 80,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1607,7 +1610,7 @@ export const tests = [
   description:
     "Measures total protein concentration to assess nutritional status and kidney function.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1625,7 +1628,7 @@ export const tests = [
   description:
     "Measures albumin levels to evaluate liver and kidney function and nutritional health.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1643,7 +1646,7 @@ export const tests = [
   description:
     "Measures globulin proteins to help diagnose immune, liver and kidney disorders.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1665,13 +1668,13 @@ export const tests = [
   description:
     "Comprehensive cholesterol panel measuring Total Cholesterol, HDL, LDL, VLDL, and Triglycerides to evaluate cardiac health and cardiovascular risk.",
   price: 450,
-  reportTime: "Same Day (12-24 Hrs)",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
     title: "Lipid Profile Test - Cholesterol Normal Range & Price | Garhshankar",
     description:
-      "Book a Lipid Profile Test in Garhshankar with home sample collection. Comprehensive cholesterol check (HDL, LDL, Triglycerides) at ₹450. Same-day reports.",
+      "Book a Lipid Profile Test in Garhshankar with home sample collection. Comprehensive cholesterol check (HDL, LDL, Triglycerides) with reports within 24 hours.",
     keywords: [
       "lipid profile test",
       "cholesterol test garhshankar",
@@ -1686,16 +1689,16 @@ export const tests = [
     badge: "Home Sample Collection Available",
     title: "Lipid Profile Blood Test (Cholesterol Panel)",
     description:
-      "Comprehensive screening for heart disease risk and arterial health with doorstep blood sample collection and fast same-day digital reports in Garhshankar.",
+      "Comprehensive screening for heart disease risk and arterial health with doorstep blood sample collection and reports within 24 hours in Garhshankar.",
     image: "/tests/lipid-profile.webp",
     imageAlt: "Lipid Profile Test - Cholesterol and Heart Health Screening",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "5 Critical Lipid Parameters",
       "Professional Home Phlebotomy",
-      "Same-Day WhatsApp Reports",
-      "Certified Quality Diagnostics",
+      "Reports Within 24 Hours",
+      "Partner Lab Processing",
     ],
     bookButton: "Book Lipid Profile",
     bookingUrl: "/contact",
@@ -1704,7 +1707,7 @@ export const tests = [
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Required (10-12 Hours Fasting)",
     homeCollection: "Available",
     ageGroup: "Adults & Seniors",
@@ -1713,18 +1716,18 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Lipid Profile Test Service?",
     description:
-      "Accurate cardiovascular risk assessment with certified protocols, daily automated analyzer calibration, and fast digital reports delivered directly to your phone.",
+      "Cardiovascular lipid screening with free home collection across Garhshankar, processing by partner laboratories, and reports delivered online directly to your phone.",
     items: [
       {
-        title: "Precision Lipid Calibration",
-        description: "Enzymatic testing with strict daily quality control for reliable cholesterol fractions.",
+        title: "Complete Lipid Breakdown",
+        description: "Cholesterol and triglyceride fraction testing processed at a partner laboratory.",
       },
       {
         title: "Doorstep Phlebotomy",
         description: "Convenient morning fasting home collection across Garhshankar and nearby villages.",
       },
       {
-        title: "Same-Day Delivery",
+        title: "Reports Within 24 Hours",
         description: "Digital reports sent promptly via WhatsApp and email so you can share with your doctor.",
       },
       {
@@ -1783,12 +1786,12 @@ export const tests = [
         description: "Visit our lab opposite Civil Hospital or request phlebotomist visit to your home.",
       },
       {
-        title: "Automated Processing",
-        description: "Sample tested on calibrated clinical chemistry analyzers.",
+        title: "Partner Lab Processing",
+        description: "Blood sample processed at our partner laboratory.",
       },
       {
         title: "Receive Report",
-        description: "Get verified digital report within 12-24 hours via WhatsApp and email.",
+        description: "Get verified digital report within 24 hours via WhatsApp and email.",
       },
     ],
   },
@@ -1830,7 +1833,7 @@ export const tests = [
       {
         question: "How long does the Lipid Profile report take?",
         answer:
-          "Reports are ready on the same day, typically delivered within 12–24 hours via WhatsApp and email.",
+          "Reports are delivered within 24 hours via WhatsApp and email.",
       },
     ],
   },
@@ -1842,7 +1845,7 @@ export const tests = [
     highlights: [
       "Complete 5-Parameter Panel",
       "Home Sample Collection Available",
-      "Same-Day Digital Delivery",
+      "Reports Within 24 Hours",
     ],
     price: "450",
     priceText: "Comprehensive lipid profile for only ₹450.",
@@ -1866,7 +1869,7 @@ export const tests = [
   description:
     "Measures total cholesterol levels to evaluate heart health.",
   price: 90,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1884,7 +1887,7 @@ export const tests = [
   description:
     "Measures triglyceride levels to assess cardiovascular risk.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1902,7 +1905,7 @@ export const tests = [
   description:
     "Measures good cholesterol that helps protect against heart disease.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1920,7 +1923,7 @@ export const tests = [
   description:
     "Measures bad cholesterol responsible for plaque formation in arteries.",
   price: 60,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1938,7 +1941,7 @@ export const tests = [
   description:
     "Measures very low-density lipoprotein cholesterol associated with triglyceride transport.",
   price: 60,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -1960,13 +1963,13 @@ export const tests = [
   description:
     "Comprehensive liver profile evaluating bilirubin (Total, Direct, Indirect), enzymes (SGOT, SGPT, ALP), and proteins for jaundice, fatty liver, or hepatic health.",
   price: 500,
-  reportTime: "Same Day (12-24 Hrs)",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
     title: "Liver Function Test (LFT) - Normal Range & Price | Garhshankar",
     description:
-      "Book Liver Function Test (LFT) in Garhshankar with home collection. Check SGOT, SGPT, Bilirubin & ALP at ₹500. Same-day digital reports.",
+      "Book Liver Function Test (LFT) in Garhshankar with home collection. Check SGOT, SGPT, Bilirubin & ALP with reports within 24 hours.",
     keywords: [
       "liver function test",
       "lft test price garhshankar",
@@ -1981,16 +1984,16 @@ export const tests = [
     badge: "Home Sample Collection Available",
     title: "Liver Function Test (LFT Panel)",
     description:
-      "Comprehensive evaluation of liver enzymes, bilirubin, and protein levels with comfortable sample collection and same-day digital reports in Garhshankar.",
+      "Comprehensive evaluation of liver enzymes, bilirubin, and protein levels with comfortable sample collection and reports within 24 hours in Garhshankar.",
     image: "/tests/liver-function-test.webp",
     imageAlt: "Liver Function Test LFT - Hepatic Health and Enzymes Screening",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "6 Vital Hepatic Markers",
-      "Same-Day WhatsApp Reports",
+      "Reports Within 24 Hours",
       "Experienced Phlebotomists",
-      "Calibrated Chemistry Analyzers",
+      "Partner Lab Processing",
     ],
     bookButton: "Book LFT Test",
     bookingUrl: "/contact",
@@ -1999,7 +2002,7 @@ export const tests = [
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "Same Day (12-24 Hrs)",
+    reportTime: "24 hours",
     fasting: "Required (8-10 Hours Fasting)",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -2008,7 +2011,7 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Liver Function Test?",
     description:
-      "Detect fatty liver, jaundice, and medication side-effects early with calibrated diagnostic instruments and expert lab review.",
+      "Detect fatty liver, jaundice, and medication side-effects early with comprehensive liver enzyme screening processed by partner laboratories.",
     items: [
       {
         title: "Comprehensive Enzyme Panel",
@@ -2024,7 +2027,7 @@ export const tests = [
       },
       {
         title: "Affordable ₹500 Pricing",
-        description: "Complete 6-test panel priced affordably with fast same-day digital delivery.",
+        description: "Complete 6-test panel priced affordably with reports within 24 hours.",
       },
     ],
   },
@@ -2078,11 +2081,11 @@ export const tests = [
       },
       {
         title: "Biochemical Testing",
-        description: "Processed on fully automated clinical biochemistry analyzers.",
+        description: "Blood sample processed at our partner laboratory for bilirubin and liver enzymes.",
       },
       {
-        title: "Same-Day Report",
-        description: "Receive your verified digital report within 12-24 hours via WhatsApp and email.",
+        title: "Reports Within 24 Hours",
+        description: "Receive your verified digital report within 24 hours via WhatsApp and email.",
       },
     ],
   },
@@ -2127,11 +2130,11 @@ export const tests = [
   cta: {
     title: "Book Your Liver Function Test Today",
     description:
-      "Get accurate liver enzyme and bilirubin insights with same-day reports in Garhshankar.",
+      "Get accurate liver enzyme and bilirubin insights with reports within 24 hours in Garhshankar.",
     highlights: [
       "Complete 6-Parameter LFT",
       "Home Collection Available",
-      "Same-Day Digital Delivery",
+      "Reports Within 24 Hours",
     ],
     price: "500",
     priceText: "Comprehensive LFT panel for only ₹500.",
@@ -2155,7 +2158,7 @@ export const tests = [
   description:
     "Measures total bilirubin to assess liver function and jaundice.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2173,7 +2176,7 @@ export const tests = [
   description:
     "Measures direct bilirubin to diagnose liver and bile duct disorders.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2191,7 +2194,7 @@ export const tests = [
   description:
     "Measures indirect bilirubin to evaluate hemolysis and liver disease.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2209,7 +2212,7 @@ export const tests = [
   description:
     "Measures AST enzyme to detect liver and muscle injury.",
   price: 120,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2227,7 +2230,7 @@ export const tests = [
   description:
     "Measures ALT enzyme to evaluate liver inflammation and damage.",
   price: 120,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2245,7 +2248,7 @@ export const tests = [
   description:
     "Measures ALP enzyme to assess liver, bile duct and bone disorders.",
   price: 100,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 // =========================
@@ -2266,13 +2269,13 @@ export const tests = [
   description:
     "Widal test detects antibodies against Salmonella Typhi bacteria in your blood to help diagnose typhoid fever.",
   price: 50,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
   status: "published",
 
 seo: {
-  title: "Widal Test: Normal Range, Positive Meaning & Price (₹50)",
+  title: "Widal Test: Normal Range, Positive Meaning & Price",
   description:
-    "Widal test normal range, 1:80 and 1:160 meaning, typhoid positive result explained. Price ₹50 with home collection, no fasting. Book at Bhangal Lab.",
+    "Widal test normal range, 1:80 and 1:160 meaning, typhoid positive result explained. Free home collection across Garhshankar, no fasting. Book at Bhangal Lab.",
   keywords: [
     "widal test",
     "widal test normal range",
@@ -2293,7 +2296,7 @@ description:
   "Understand your Widal test result: normal range, what 1:80 and 1:160 mean, and what a positive result indicates. Book a Widal test in Garhshankar for ₹50 with home sample collection, no fasting and digital reports on WhatsApp.",
   image: "/tests/widal.webp",
     imageAlt: "Widal Test - Typhoid Fever Antibody Test",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "Professional Sample Collection",
@@ -2321,7 +2324,7 @@ description:
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -2340,10 +2343,10 @@ description:
       {
         title: "Quality Testing Process",
         description:
-          "Your Widal test is processed using standardized laboratory procedures for accurate results.",
+          "Your Widal test sample is handled carefully and processed for clear results.",
       },
       {
-        title: "Fast Digital Reports",
+        title: "Reports Within 24 Hours",
         description:
           "Receive your Widal test report conveniently after completion of testing.",
       },
@@ -2426,6 +2429,8 @@ description:
       "Check the latest Widal test price near you and book your test with convenient home sample collection.",
     price: 50,
     priceUrl: "/prices/widal-test-price-garhshankar",
+    secondaryPriceUrl: "/prices/typhoid-test-price-garhshankar",
+    secondaryPriceLabel: "Typhoid test price",
   },
 
   relatedTests: [
@@ -2491,7 +2496,7 @@ description:
       "Get convenient sample collection, reliable typhoid screening, and easy access to your reports.",
     highlights: [
       "Home Sample Collection Available",
-      "Fast Report Delivery",
+      "Reports Within 24 Hours",
       "Professional Collection Process",
     ],
     price: "50",
@@ -2516,14 +2521,14 @@ description:
   description:
     "Typhidot test detects IgM and IgG antibodies against Salmonella Typhi in your blood for accurate, rapid typhoid diagnosis.",
   price: 400,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
     title: "Typhidot Test - Price, IgM IgG Meaning | Book Now",
     // 55 chars
     description:
-      "Book a Typhidot test for accurate typhoid diagnosis with home sample collection. Check Typhidot test price and same-day digital reports.",
+      "Book a Typhidot test for accurate typhoid diagnosis with home sample collection. Check Typhidot test price and reports within 24 hours.",
     // 139 chars
     keywords: [
       "typhidot test",
@@ -2543,25 +2548,25 @@ description:
     badge: "Home Sample Collection Available",
     title: "Typhidot Test - Rapid Typhoid Diagnosis",
     description:
-      "Book a Typhidot Test near you with fast report delivery, professional sample collection, and convenient home collection services. Check Typhidot test price and book online.",
+      "Book a Typhidot Test near you with reports within 24 hours, professional sample collection, and convenient home collection services. Check Typhidot test price and book online.",
     image: "/tests/typhidot.webp",
     imageAlt: "Typhidot Test - IgM IgG Typhoid Antibody Test",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "Professional Sample Collection",
       "Digital Reports",
-      "Higher Accuracy Than Widal",
+      "IgM & IgG Antibody Screening",
       "Quality-Controlled Testing",
     ],
     bookButton: "Book Typhidot Test",
-    bookingUrl: "/prices/typhidot-test-price-garhshankar",
+    bookingUrl: "/prices/typhoid-test-price-garhshankar",
     phone: "+918968038602",
   },
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -2580,10 +2585,10 @@ description:
       {
         title: "Quality Testing Process",
         description:
-          "Your Typhidot test is processed using standardized rapid immunoassay procedures for accurate results.",
+          "Your Typhidot test sample is handled carefully and processed for clear results.",
       },
       {
-        title: "Fast Digital Reports",
+        title: "Reports Within 24 Hours",
         description:
           "Receive your Typhidot test report conveniently after completion of testing.",
       },
@@ -2663,7 +2668,9 @@ description:
     description:
       "Check the latest Typhidot test price near you and book your test with convenient home sample collection.",
     price: 400,
-    priceUrl: "/prices/typhidot-test-price-garhshankar",
+    priceUrl: "/prices/typhoid-test-price-garhshankar",
+    secondaryPriceUrl: "/prices/widal-test-price-garhshankar",
+    secondaryPriceLabel: "Widal test price",
   },
 
   relatedTests: [
@@ -2729,12 +2736,12 @@ description:
       "Get convenient sample collection, accurate typhoid confirmation, and easy access to your reports.",
     highlights: [
       "Home Sample Collection Available",
-      "Fast Report Delivery",
-      "Higher Accuracy Than Widal",
+      "Reports Within 24 Hours",
+      "IgM & IgG Antibody Screening",
     ],
     price: "400",
     priceText: "Check detailed Typhidot test pricing and booking options.",
-    bookingUrl: "/prices/typhidot-test-price-garhshankar",
+    bookingUrl: "/prices/typhoid-test-price-garhshankar",
     phone: "+918968038602",
     buttonText: "Book Typhidot Test",
   },
@@ -2771,7 +2778,7 @@ description:
   description:
     "Provides an exact CRP value to evaluate inflammation severity and monitor treatment.",
   price: 400,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2806,7 +2813,7 @@ description:
   description:
     "Measures ASO antibody concentration to evaluate recent streptococcal infection.",
   price: 400,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2824,7 +2831,7 @@ description:
   description:
     "Screening test used for the detection of syphilis infection.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2842,7 +2849,7 @@ description:
   description:
     "Detects antibodies against HIV Type 1 and Type 2 viruses.",
   price: 300,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2860,7 +2867,7 @@ description:
   description:
     "Detects Hepatitis B surface antigen for early diagnosis of Hepatitis B infection.",
   price: 200,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2878,7 +2885,7 @@ description:
   description:
     "Detects antibodies against Hepatitis C virus to diagnose HCV infection.",
   price: 350,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2896,7 +2903,7 @@ description:
   description:
     "Determines ABO and Rh blood group for transfusion and medical purposes.",
   price: 50,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2914,7 +2921,7 @@ description:
   description:
     "Screening test used to detect tuberculosis (TB) infection.",
   price: 200,
-  reportTime: "48-72 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2949,7 +2956,7 @@ description:
   description:
     "Measures rheumatoid factor concentration for diagnosis and monitoring of autoimmune disorders.",
   price: 400,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2971,7 +2978,7 @@ description:
   description:
     "Measures essential electrolytes to assess hydration, kidney function and acid-base balance.",
   price: 600,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -2989,7 +2996,7 @@ description:
   description:
     "Measures sodium levels to evaluate hydration and electrolyte balance.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3007,7 +3014,7 @@ description:
   description:
     "Measures potassium levels to assess muscle, nerve and heart function.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3025,7 +3032,7 @@ description:
   description:
     "Measures chloride levels to monitor fluid and acid-base balance.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3043,7 +3050,7 @@ description:
   description:
     "Measures calcium levels to evaluate bone, muscle and nerve health.",
   price: 150,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3065,7 +3072,7 @@ description:
   description:
     "Measures amylase enzyme levels to diagnose pancreatic disorders.",
   price: 500,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3083,7 +3090,7 @@ description:
   description:
     "Measures cardiac muscle enzyme to help diagnose heart muscle injury.",
   price: 600,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3101,7 +3108,7 @@ description:
   description:
     "Highly sensitive cardiac marker used for diagnosing heart attack.",
   price: 1200,
-  reportTime: "6-12 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3119,7 +3126,7 @@ description:
   description:
     "Dengue test checks NS1 antigen and IgM/IgG antibodies in your blood to confirm dengue infection at the right stage of fever.",
   price: 600,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
   status: "published",
 
   seo: {
@@ -3149,7 +3156,7 @@ description:
       "Book a dengue test near you with professional sample collection, digital reports, and home collection. One blood sample checks for both early virus markers and antibodies.",
     image: "/tests/dengue.webp",
     imageAlt: "Dengue Test - NS1 Antigen, IgM and IgG Blood Test",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
       "NS1 + IgM + IgG Covered",
@@ -3164,7 +3171,7 @@ description:
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 Hours",
+    reportTime: "24 hours",
     fasting: "Not Required",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
@@ -3188,7 +3195,7 @@ description:
       {
         title: "Digital Reports",
         description:
-          "Receive your dengue report on WhatsApp and email so you can share it with your doctor immediately.",
+          "Receive your dengue report on WhatsApp and email within 24 hours so you can share it with your doctor.",
       },
       {
         title: "Home Collection Available",
@@ -3268,6 +3275,8 @@ description:
       "See the current dengue test price and what is covered before you book, with no advance payment required.",
     price: 600,
     priceUrl: "/prices/dengue-test-price-garhshankar",
+    secondaryPriceUrl: "/prices/typhoid-test-price-garhshankar",
+    secondaryPriceLabel: "Typhoid test price",
   },
 
   relatedTests: [
@@ -3336,11 +3345,11 @@ description:
   cta: {
     title: "Book Your Dengue Test Today",
     description:
-      "One sample, three markers, and a digital report you can show your doctor the same day it is ready.",
+      "One sample, three markers, and a digital report delivered within 24 hours to share with your doctor.",
     highlights: [
       "NS1 + IgM + IgG Covered",
       "Home Sample Collection Available",
-      "Fast Digital Reports",
+      "Reports Within 24 Hours",
     ],
     price: "600",
     priceText: "Check detailed dengue test pricing and booking options.",
@@ -3364,7 +3373,7 @@ description:
   description:
     "Detects IgM antibodies against Chikungunya virus indicating recent infection.",
   price: 1400,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 // =========================
@@ -3385,7 +3394,7 @@ description:
   description:
     "Routine urine examination used to detect urinary tract infections, kidney disorders, diabetes and other metabolic conditions.",
   price: 50,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3403,7 +3412,7 @@ description:
   description:
     "Comprehensive semen analysis to evaluate sperm count, motility, morphology and male fertility.",
   price: 250,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3421,7 +3430,7 @@ description:
   description:
     "Microscopic and physical examination of stool to diagnose infections, parasites, digestive disorders and gastrointestinal diseases.",
   price: 350,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3439,7 +3448,7 @@ description:
   description:
     "Detects Acid Fast Bacilli (AFB) in sputum for the diagnosis of tuberculosis (TB).",
   price: 300,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
 
@@ -3457,9 +3466,10 @@ description:
   description:
     "Microscopic staining test used to identify bacteria and guide the diagnosis of bacterial infections.",
   price: 300,
-  reportTime: "24 Hours",
+  reportTime: "24 hours",
    status:"draft"
 },
+
 ];
 
 
@@ -3694,6 +3704,8 @@ export const defaultTheme = {
   border: "hover:border-slate-200",
   glow: "hover:shadow-slate-100",
 };
+
+export const ECG_PRICE = 199;
 
 export const getTestPrice = (slug) => {
   const test = tests.find((t) => t.slug === slug);

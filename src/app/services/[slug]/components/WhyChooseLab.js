@@ -79,8 +79,8 @@ export default function WhyChooseLab({ service }) {
               <div className="mt-4 grid grid-cols-2 gap-2">
                 {[
                   "Experienced Team",
-                  "Modern Equipment",
-                  "Quality Control",
+                  "Free Home Collection",
+                  "Online Reports",
                   "Affordable Pricing",
                 ].map((item) => (
                   <div

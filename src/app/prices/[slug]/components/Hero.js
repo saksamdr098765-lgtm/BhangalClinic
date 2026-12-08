@@ -61,13 +61,13 @@ export default function Hero({ hero, priceCard, slug ,price}) {
 
             {/* Highlights (2-column compact grid) */}
             <div className="mt-4 grid grid-cols-2 gap-2 text-xs">
-            { price.homeCollection && <div className="flex items-center gap-1.5 rounded-lg bg-white p-2 border border-slate-200 shadow-2xs">
+            { price.homeCollection && <TrackingLink href="/services/home-sample-collection" tracking={`price-hero-home-collection-${slug}`} className="flex items-center gap-1.5 rounded-lg bg-white p-2 border border-slate-200 shadow-2xs font-medium text-sky-700 hover:border-sky-300 hover:underline">
                 <FiHome className="text-sky-600 shrink-0" />
-                <span className="truncate">Doorstep Collection</span>
-              </div>}
+                <span className="truncate">Free Home Sample Collection</span>
+              </TrackingLink>}
               <div className="flex items-center gap-1.5 rounded-lg bg-white p-2 border border-slate-200 shadow-2xs">
                 <FiClock className="text-sky-600 shrink-0" />
-                <span className="truncate">Report in {priceCard.reportTime}</span>
+                <span className="truncate">Reports within {priceCard.reportTime}</span>
               </div>
             </div>
 

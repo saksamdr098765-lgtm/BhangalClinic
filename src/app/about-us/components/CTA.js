@@ -65,9 +65,9 @@ export default function CTA() {
 
           <p className="mx-auto mt-8 max-w-3xl text-lg leading-9 text-blue-50">
 
-            Experience accurate pathology testing with modern laboratory
-            technology, experienced professionals, convenient home sample
-            collection, and fast digital reports—all designed around your
+            Experience diagnostic testing with experienced professionals,
+            convenient home sample
+            collection, and reports within 24 hours—all designed around your
             health and peace of mind.
 
           </p>

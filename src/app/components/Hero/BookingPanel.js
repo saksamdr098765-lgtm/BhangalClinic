@@ -105,16 +105,21 @@ export default function BookingPanel() {
               <p className="text-xs text-blue-100">
                 Available Service
               </p>
-              <h3 className="font-bold">
-                Home Sample Collection
-              </h3>
+              <TrackedLink
+                href="/services/home-sample-collection"
+                tracking="Hero-BookingPanel-HomeCollection"
+                className="inline-flex items-center gap-1.5 font-bold hover:underline"
+              >
+                Free Home Sample Collection
+                <FiArrowRight size={14} />
+              </TrackedLink>
             </div>
           </div>
 
           <div className="mt-5 flex items-center justify-between rounded-2xl bg-white/15 p-3">
             <div className="flex items-center gap-2 text-sm">
               <FiCheckCircle />
-              Certified Quality Testing
+              Trusted Diagnostic Care
             </div>
 
             <div className="text-sm font-bold">

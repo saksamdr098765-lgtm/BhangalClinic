@@ -25,7 +25,7 @@ export default function HomeBlogsSection() {
             </h2>
 
             <p className="mt-4 text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
-              Stay informed with expert-written articles on preventive healthcare,
+              Stay informed with practical health guides on preventive healthcare,
               diagnostic test guides, wellness tips, and medical awareness from
               Bhangal Clinical Laboratories.
             </p>

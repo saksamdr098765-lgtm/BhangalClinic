@@ -10,7 +10,7 @@ import {
  const benefits = [
     "Accurate Reports",
     "Affordable Pricing",
-    "Expert Lab Team",
+    "Sample Collection Team",
     "Fast Delivery",
   ];
 export default function ServiceCTA() {
@@ -91,12 +91,12 @@ export default function ServiceCTA() {
                   {
                     icon: FiShield,
                     title: "Reliable Diagnostics",
-                    text: "Advanced lab technology with strict quality control.",
+                    text: "Free home collection in Garhshankar and online reports.",
                   },
                   {
                     icon: FiClock,
                     title: "Timely Reports",
-                    text: "Quick turnaround times for healthcare decisions.",
+                    text: "Digital reports delivered within 24 hours.",
                   },
                   {
                     icon: FiCheckCircle,

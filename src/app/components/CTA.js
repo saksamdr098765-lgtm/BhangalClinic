@@ -41,7 +41,7 @@ export default function FooterCTA() {
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
-              Book reliable pathology tests with certified professionals, doorstep sample collection and accurate digital reports.
+              Book blood tests with free home sample collection across Garhshankar and online digital reports.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -122,7 +122,7 @@ export default function FooterCTA() {
                   <div>
                     <p className="text-xs text-slate-500">Reports</p>
                     <p className="font-bold text-slate-900">
-                      Fast Digital Reports
+                      Reports Within 24 Hours
                     </p>
                   </div>
                 </div>
@@ -147,7 +147,7 @@ export default function FooterCTA() {
 
               <div className="mt-5 flex items-center gap-2 rounded-full bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-700">
                 <FiCheckCircle />
-                Trusted Laboratory Service
+                Trusted Diagnostic Centre
               </div>
             </div>
           </div>

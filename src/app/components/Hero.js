@@ -18,8 +18,8 @@ const popularTests = [
 ];
 
 const trustItems = [
-  "Certified Standards",
-  "Same Day Reports",
+  "12-Lead ECG at Centre",
+  "Reports Within 24 Hours",
   "Home Collection",
   "200+ Tests",
 ];
@@ -52,7 +52,7 @@ export default function Hero() {
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
               Book health checkups, pathology tests, and preventive packages
-              with fast reports, home sample collection, and trusted quality
+              with reports within 24 hours, home sample collection, and trusted quality
               standards.
             </p>
 
@@ -168,7 +168,7 @@ export default function Hero() {
 
                 <div>
                   <p className="font-semibold text-slate-900">
-                    Reports in 24 Hours
+                    Reports within 24 hours
                   </p>
                   <p className="text-sm text-slate-500">
                     Secure online access

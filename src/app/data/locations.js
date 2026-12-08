@@ -14,7 +14,7 @@ export const locations = [
   title: "Blood Test in Garhshankar",
 
   shortDescription:
-    "Book accurate blood tests in Garhshankar with DK Bhangal Laboratory & ECG. Home sample collection, fast reports, and affordable pricing for CBC, thyroid, diabetes, and full body checkups.",
+    "Book accurate blood tests in Garhshankar with DK Bhangal Laboratory & ECG. Home sample collection, reports within 24 hours, and affordable pricing for CBC, thyroid, diabetes, and full body checkups.",
 
 
 
@@ -23,7 +23,7 @@ export const locations = [
       "Blood Test in Garhshankar | Home Sample Collection & Lab Visit",
 
     description:
-      "Get your blood test done in Garhshankar with DK Bhangal Laboratory — accurate reports, home sample collection, affordable prices, and same-day results. Book online today.",
+      "Get your blood test done in Garhshankar with DK Bhangal Laboratory — accurate reports, home sample collection, affordable prices, and reports within 24 hours. Book online today.",
 
     keywords: [
       "Blood Test in Garhshankar",
@@ -48,7 +48,7 @@ export const locations = [
     heading: "Blood Test in Garhshankar",
 
     paragraphs: [
-      "Looking for a reliable blood test in Garhshankar? DK Bhangal Laboratory & ECG is a trusted diagnostic lab offering accurate blood testing for individuals and families across Garhshankar and surrounding villages. From routine screening to specialized investigations, our laboratory uses modern automated equipment and strict quality protocols to ensure dependable results every time.",
+      "Looking for a blood test in Garhshankar? Bhangal Clinical Laboratories & ECG Center offers free home sample collection across Garhshankar and walk-in testing at our centre opposite Civil Hospital, with 200+ blood tests and reports delivered online.",
 
       "Whether you need a single test like CBC or Blood Sugar, or a complete health checkup package, we make blood testing in Garhshankar simple, affordable, and convenient. Visit our lab directly, or book a home sample collection and have a trained phlebotomist collect your sample from your doorstep — no travel, no waiting.",
     ],
@@ -56,7 +56,7 @@ export const locations = [
     highlights: [
       "200+ Blood Tests Available",
       "Home Sample Collection",
-      "Same-Day Reports for Routine Tests",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Experienced Lab Technicians",
     ],
@@ -124,7 +124,7 @@ export const locations = [
         icon: "report",
         title: "Get Your Report",
         description:
-          "Receive accurate results digitally or in print, usually within the same day.",
+          "Receive accurate results digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -135,25 +135,25 @@ export const locations = [
         icon: "activity",
         title: "Advanced Diagnostic Technology",
         description:
-          "Modern automated analyzers ensure accurate, dependable blood test results.",
+          "200+ blood tests with free home sample collection across Garhshankar.",
       },
       {
         icon: "award",
         title: "Experienced Lab Team",
         description:
-          "Qualified professionals follow strict standards from collection to reporting.",
+          "Our sample collection team handles blood collection cleanly from booking to reporting.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
         description:
-          "Every sample is processed with rigorous quality control checks.",
+          "Clear sample labelling and timely online report delivery for every test.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
+        title: "Reports Within 24 Hours",
         description:
-          "Most routine blood test reports in Garhshankar are ready the same day.",
+          "Blood test reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "home",
@@ -212,7 +212,7 @@ export const locations = [
       {
         title: "Blood Test Service Details",
         subtitle: "What's Included & Testing Options",
-        description: "Explore our comprehensive blood test services, modern automated analyzers, certified diagnostic quality standards, and sample collection process.",
+        description: "Explore our blood test services, free home sample collection across Garhshankar, and online reports.",
         href: "/services/blood-tests",
         icon: "FiActivity",
         badge: "Service Overview",
@@ -296,7 +296,7 @@ export const locations = [
     {
       question: "How soon will I get my blood test report in Garhshankar?",
       answer:
-        "Most routine blood test reports are available the same day, while specialized tests may take slightly longer.",
+        "Blood test reports are delivered digitally within 24 hours.",
     },
     {
       question: "Do I need to fast before my blood test?",
@@ -325,14 +325,14 @@ export const locations = [
   title: "ECG Test in Garhshankar",
 
   shortDescription:
-    "Book accurate ECG (Electrocardiogram) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. In-lab testing, fast reports, and affordable pricing for heart rhythm and cardiac screening.",
+    "Book accurate ECG (Electrocardiogram) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. In-lab testing, reports within 24 hours, and affordable pricing for heart rhythm and cardiac screening.",
 
   seo: {
     title:
       "ECG Test in Garhshankar | 12-Lead In-Lab Testing",
 
     description:
-      "Get your ECG test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate 12-lead ECG, in-lab visit, affordable prices, and same-day reports. Book online today.",
+      "Get your ECG test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate 12-lead ECG, in-lab visit, affordable prices, and reports within 24 hours. Book online today.",
 
     keywords: [
       "ECG Test in Garhshankar",
@@ -353,14 +353,14 @@ homeCollection:false,
     heading: "ECG Test in Garhshankar",
 
     paragraphs: [
-      "Looking for a reliable ECG test in Garhshankar? Bhangal Clinical Laboratories & ECG Center is a trusted diagnostic center offering accurate ECG (Electrocardiogram) testing for individuals and families across Garhshankar and surrounding villages. Using calibrated 12-lead ECG machines and trained technicians, we ensure precise readings for detecting heart rhythm issues, blockages, and cardiac abnormalities.",
+      "Looking for a reliable ECG test in Garhshankar? Bhangal Clinical Laboratories & ECG Center offers in-house 12-lead ECG (Electrocardiogram) testing at our Garhshankar centre for individuals and families across Garhshankar and surrounding villages. Performed by trained technicians, our 12-lead ECG helps detect heart rhythm issues, blockages, and cardiac abnormalities.",
 
       "Whether you need a routine ECG as part of a health checkup or a diagnostic ECG for symptoms like chest pain or palpitations, we make ECG testing in Garhshankar simple, affordable, and convenient. Visit our lab directly opposite Civil Hospital on Sri Anandpur Sahib Road for fast, comfortable in-lab testing.",
     ],
 
     highlights: [
       "12-Lead ECG Testing Available",
-      "Same-Day Reports",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Experienced ECG Technicians",
     ],
@@ -410,7 +410,7 @@ homeCollection:false,
         icon: "report",
         title: "Get Your Report",
         description:
-          "Receive your ECG report digitally or in print, usually within minutes to a few hours.",
+          "Receive your ECG report digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -421,7 +421,7 @@ homeCollection:false,
         icon: "activity",
         title: "Advanced ECG Technology",
         description:
-          "Calibrated 12-lead ECG machines ensure accurate, dependable waveform readings.",
+          "12-lead ECG testing done at our Garhshankar centre with clear waveform readings.",
       },
       {
         icon: "award",
@@ -433,13 +433,13 @@ homeCollection:false,
         icon: "shield",
         title: "Quality Assurance",
         description:
-          "Every ECG is processed with rigorous quality control checks.",
+          "Walk-in ECG recording at our centre with reports within 24 hours.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
+        title: "Reports Within 24 Hours",
         description:
-          "Most ECG reports in Garhshankar are ready within minutes to a few hours.",
+          "ECG reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "check",
@@ -492,7 +492,7 @@ homeCollection:false,
       {
         title: "ECG Service Details",
         subtitle: "What's Included & Testing Options",
-        description: "Explore our comprehensive ECG testing service, calibrated machines, trained technicians, and recording process.",
+        description: "Explore our in-house ECG testing service at our Garhshankar centre, trained technicians, and recording process.",
         href: "/services/ecg-test",
         icon: "FiActivity",
         badge: "Service Overview",
@@ -564,7 +564,7 @@ homeCollection:false,
     {
       question: "How soon will I get my ECG report in Garhshankar?",
       answer:
-        "ECG reports are typically generated immediately after the test, with a reviewed report available within a few hours.",
+        "ECG reports are available digitally within 24 hours.",
     },
     {
       question: "Do I need to prepare for an ECG test?",
@@ -603,14 +603,14 @@ homeCollection:false,
   title: "CBC Test in Garhshankar",
 
   shortDescription:
-    "Book accurate CBC (Complete Blood Count) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, fast reports, and affordable pricing for blood health screening.",
+    "Book accurate CBC (Complete Blood Count) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, reports within 24 hours, and affordable pricing for blood health screening.",
 
   seo: {
     title:
       "CBC Test in Garhshankar | Home Sample Collection & Lab Visit",
 
     description:
-      "Get your CBC test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate Complete Blood Count testing, home sample collection, affordable prices, and  reports in 24 hours. Book online today.",
+      "Get your CBC test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate Complete Blood Count testing, home sample collection, affordable prices, and reports within 24 hours. Book online today.",
 
     keywords: [
       "CBC Test in Garhshankar",
@@ -631,14 +631,14 @@ homeCollection:false,
     heading: "CBC Test in Garhshankar",
 
     paragraphs: [
-      "Looking for a reliable CBC test in Garhshankar? Bhangal Clinical Laboratories & ECG Center is a trusted diagnostic center offering accurate CBC (Complete Blood Count) testing for individuals and families across Garhshankar and surrounding villages. Using standardized lab procedures and trained technicians, we ensure precise readings for detecting anemia, infection, and blood-related conditions.",
+      "Looking for a reliable CBC test in Garhshankar? Bhangal Clinical Laboratories & ECG Center offers CBC (Complete Blood Count) testing for individuals and families across Garhshankar and surrounding villages. Performed with trained technicians and careful sample tracking, we test red cells, white cells, platelets, and hemoglobin for anemia, infection, and blood-related conditions.",
 
       "Whether you need a routine CBC as part of a health checkup or a diagnostic CBC for symptoms like fatigue, fever, or weakness, we make CBC testing in Garhshankar simple, affordable, and convenient. Visit our lab directly, or book a home sample collection and have a trained technician collect your sample at your doorstep — no travel, no waiting.",
     ],
 
     highlights: [
       "24-Parameter CBC Testing Available",
-      " Reports in 24 Hours",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Home Sample Collection Available",
     ],
@@ -694,7 +694,7 @@ homeCollection:false,
         icon: "report",
         title: "Get Your Report",
         description:
-          "Receive your CBC test report digitally or in print, usually within the same day.",
+          "Receive your CBC test report digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -705,7 +705,7 @@ homeCollection:false,
         icon: "activity",
         title: "Accurate CBC Testing",
         description:
-          "Standardized lab procedures ensure accurate, dependable CBC results.",
+          "Careful sample handling and clear reporting for CBC testing.",
       },
       {
         icon: "award",
@@ -717,13 +717,13 @@ homeCollection:false,
         icon: "shield",
         title: "Quality Assurance",
         description:
-          "Every CBC sample is processed with rigorous quality control checks.",
+          "Free home sample collection across Garhshankar with digital reports.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
+        title: "Reports Within 24 Hours",
         description:
-          "Most CBC reports in Garhshankar are ready within 24 Hours .",
+          "CBC reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "check",
@@ -850,7 +850,7 @@ homeCollection:false,
     {
       question: "How soon will I get my CBC report in Garhshankar?",
       answer:
-        "CBC reports are typically ready within 24 hours after sample collection and lab processing.",
+        "CBC reports are available within 24 hours after sample collection and lab processing.",
     },
     {
       question: "Do I need to fast before a CBC test?",
@@ -891,13 +891,13 @@ homeCollection:false,
   title: "Blood Sugar & HbA1c Test in Garhshankar",
  
   shortDescription:
-    "Book accurate Blood Sugar and HbA1c tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, fast reports, and affordable pricing for diabetes screening.",
+    "Book accurate Blood Sugar and HbA1c tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, reports within 24 hours, and affordable pricing for diabetes screening.",
  
   seo: {
     title:
       "Blood Sugar & HbA1c Test in Garhshankar | Home Sample Collection",
     description:
-      "Get your Blood Sugar and HbA1c test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate results, home sample collection, affordable prices, and same-day reports. Book online today.",
+      "Get your Blood Sugar and HbA1c test done in Garhshankar with Bhangal Clinical Laboratories & ECG Center — accurate results, home sample collection, affordable prices, and reports within 24 hours. Book online today.",
     keywords: [
       "Blood Sugar Test in Garhshankar",
       "HbA1c Test in Garhshankar",
@@ -915,7 +915,7 @@ homeCollection:false,
     heading: "Blood Sugar & HbA1c Test in Garhshankar",
  
     paragraphs: [
-      "Looking for a reliable Blood Sugar or HbA1c test in Garhshankar? Bhangal Clinical Laboratories & ECG Center is a trusted diagnostic lab offering accurate diabetes screening for individuals and families across Garhshankar and surrounding villages. From a quick fasting or random sugar check to a 3-month HbA1c average, our lab uses standardized procedures to ensure dependable results every time.",
+      "Looking for a Blood Sugar or HbA1c test in Garhshankar? Bhangal Clinical Laboratories & ECG Center offers free home sample collection across Garhshankar for fasting, random, and HbA1c tests with reports delivered online.",
  
       "Whether you need a single sugar test, HbA1c for ongoing diabetes management, or a complete diabetic health checkup package, we make testing in Garhshankar simple, affordable, and convenient. Visit our lab directly, or book a home sample collection and have a trained phlebotomist collect your sample from your doorstep — no travel, no waiting.",
     ],
@@ -924,7 +924,7 @@ homeCollection:false,
       "Fasting, Random & Post-Prandial Sugar Tests",
       "HbA1c (3-Month Average) Testing",
       "Home Sample Collection",
-      "Same-Day Reports",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
     ],
   },
@@ -991,7 +991,7 @@ homeCollection:false,
         icon: "report",
         title: "Get Your Report",
         description:
-          "Receive accurate results digitally or in print, usually within the same day.",
+          "Receive accurate results digitally or in print, within 24 hours.",
       },
     ],
   },
@@ -1002,25 +1002,25 @@ homeCollection:false,
         icon: "activity",
         title: "Accurate Diabetes Screening",
         description:
-          "Standardized lab procedures ensure dependable sugar and HbA1c results.",
+          "Careful sample collection and clear reporting for sugar and HbA1c tests.",
       },
       {
         icon: "award",
         title: "Experienced Lab Team",
         description:
-          "Qualified professionals follow strict standards from collection to reporting.",
+          "Our sample collection team handles blood collection cleanly from booking to reporting.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
         description:
-          "Every sample is processed with rigorous quality control checks.",
+          "Clear sample labelling and timely online report delivery for every test.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
+        title: "Reports Within 24 Hours",
         description:
-          "Most sugar test reports in Garhshankar are ready the same day.",
+          "Sugar test reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "home",
@@ -1083,7 +1083,7 @@ homeCollection:false,
         title: "Blood Test Service Details",
         subtitle: "What's Included & Testing Options",
         description:
-          "Explore our comprehensive blood sugar test services, modern automated analyzers, and sample collection process.",
+          "Explore our blood sugar and HbA1c test services, home sample collection, and reporting process.",
         href: "/tests/blood-sugar-test",
         icon: "FiActivity",
         badge: "Service Overview",
@@ -1165,7 +1165,7 @@ homeCollection:false,
     {
       question: "How soon will I get my report in Garhshankar?",
       answer:
-        "Most Blood Sugar and HbA1c reports are available the same day, delivered digitally on WhatsApp & Email within a few hours of sample collection.",
+        "Blood Sugar and HbA1c reports are delivered digitally on WhatsApp & Email within 24 hours of sample collection.",
     },
     {
       question: "Which diabetes tests are most commonly booked in Garhshankar?",
@@ -1193,13 +1193,13 @@ homeCollection:false,
   state: "Punjab",
   title: "Full Body Checkup in Garhshankar",
   shortDescription:
-    "Book a full body checkup in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, fast reports, and affordable packages from ₹800 to ₹3500.",
+    "Book a full body checkup in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, reports within 24 hours, and affordable packages from ₹800 to ₹3500.",
 
   seo: {
     title: "Full Body Checkup in Garhshankar | Home Collection",
     // 53 chars
     description:
-      "Get a full body checkup in Garhshankar with home sample collection, same-day reports, and affordable pricing. Basic to advance packages available.",
+      "Get a full body checkup in Garhshankar with home sample collection, reports within 24 hours, and affordable pricing. Basic to advance packages available.",
     // 152 chars
     keywords: [
       "Full Body Checkup in Garhshankar",
@@ -1220,7 +1220,7 @@ homeCollection:false,
     highlights: [
       "Packages from ₹800 to ₹3500",
       "Home Sample Collection",
-      "24-48 Hour Reports",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Experienced Lab Technicians",
     ],
@@ -1262,7 +1262,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive your full body checkup report digitally within 24-48 hours.",
+        description: "Receive your full body checkup report digitally within 24 hours.",
       },
     ],
   },
@@ -1277,17 +1277,17 @@ homeCollection:false,
       {
         icon: "award",
         title: "Experienced Lab Team",
-        description: "Qualified professionals follow strict standards from collection to reporting.",
+        description: "Our sample collection team handles blood collection cleanly from booking to reporting.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample is processed with rigorous quality control checks.",
+        description: "Clear sample labelling and timely online report delivery for every test.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
-        description: "Full body checkup reports are ready within 24-48 hours.",
+        title: "Reports Within 24 Hours",
+        description: "Full body checkup reports are ready within 24 hours.",
       },
       {
         icon: "home",
@@ -1330,7 +1330,7 @@ homeCollection:false,
       {
         title: "Full Body Checkup Package Details",
         subtitle: "What's Included",
-        description: "Explore our Advance Full Body Checkup — 70 tests, home collection, and fast reports.",
+        description: "Explore our Advance Full Body Checkup — 70 tests, home collection, and reports within 24 hours.",
         href: "/packages/bhangal-advance-full-body-checkup",
         icon: "FiActivity",
         badge: "Package Overview",
@@ -1395,7 +1395,7 @@ homeCollection:false,
     {
       question: "How soon will I get my full body checkup report?",
       answer:
-        "Full body checkup reports are typically ready within 24-48 hours of sample collection.",
+        "Full body checkup reports are typically ready within 24 hours of sample collection.",
     },
     {
       question: "Do I need to fast before a full body checkup in Garhshankar?",
@@ -1422,13 +1422,13 @@ homeCollection:false,
   state: "Punjab",
   title: "Widal Test in Garhshankar",
   shortDescription:
-    "Book accurate Widal (typhoid) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, fast reports, and affordable pricing for typhoid screening.",
+    "Book accurate Widal (typhoid) tests in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, reports within 24 hours, and affordable pricing for typhoid screening.",
 
   seo: {
     title: "Widal Test in Garhshankar | Home Sample Collection",
     // 54 chars
     description:
-      "Get your Widal test done in Garhshankar with Bhangal Clinical Laboratories — accurate typhoid screening, home collection, same-day reports.",
+      "Get your Widal test done in Garhshankar with Bhangal Clinical Laboratories — accurate typhoid screening, home collection, reports within 24 hours.",
     // 145 chars
     keywords: [
       "Widal Test in Garhshankar",
@@ -1446,13 +1446,13 @@ homeCollection:false,
   overview: {
     heading: "Widal Test in Garhshankar",
     paragraphs: [
-      "Looking for a reliable Widal test in Garhshankar? Bhangal Clinical Laboratories & ECG Center is a trusted diagnostic center offering accurate typhoid fever screening for individuals and families across Garhshankar and surrounding villages. Using standardized lab procedures, we ensure dependable antibody titre results for detecting typhoid infection.",
+      "Looking for a reliable Widal test in Garhshankar? Bhangal Clinical Laboratories & ECG Center is a trusted diagnostic center offering accurate typhoid fever screening for individuals and families across Garhshankar and surrounding villages. Processed by partner laboratories to check antibody titres for typhoid screening.",
       "Whether you need a routine Widal test for persistent fever or a complete fever panel alongside CBC and dengue screening, we make testing in Garhshankar simple, affordable, and convenient. Visit our lab directly, or book a home sample collection and have a trained phlebotomist collect your sample from your doorstep.",
     ],
     highlights: [
       "Accurate Typhoid Antibody Testing",
       "Home Sample Collection",
-      "Same-Day Reports",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Experienced Lab Technicians",
     ],
@@ -1486,7 +1486,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive accurate results digitally, usually within the same day.",
+        description: "Receive accurate results digitally, within 24 hours.",
       },
     ],
   },
@@ -1496,22 +1496,22 @@ homeCollection:false,
       {
         icon: "activity",
         title: "Accurate Typhoid Screening",
-        description: "Standardized lab procedures ensure dependable Widal test results.",
+        description: "Careful sample collection and online reporting for Widal testing.",
       },
       {
         icon: "award",
         title: "Experienced Lab Team",
-        description: "Qualified professionals follow strict standards from collection to reporting.",
+        description: "Our sample collection team handles blood collection cleanly from booking to reporting.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample is processed with rigorous quality control checks.",
+        description: "Clear sample labelling and timely online report delivery for every test.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
-        description: "Most Widal test reports in Garhshankar are ready the same day.",
+        title: "Reports Within 24 Hours",
+        description: "Widal test reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "home",
@@ -1614,7 +1614,7 @@ homeCollection:false,
     },
     {
       question: "How soon will I get my Widal report in Garhshankar?",
-      answer: "Widal reports are typically ready the same day after sample collection and lab processing.",
+      answer: "Widal reports are available within 24 hours after sample collection and lab processing.",
     },
     {
       question: "What does a Widal test check for?",
@@ -1639,13 +1639,13 @@ homeCollection:false,
   state: "Punjab",
   title: "Typhoid Test in Garhshankar",
   shortDescription:
-    "Book accurate typhoid fever testing (Widal Test) in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, fast reports, and affordable pricing.",
+    "Book accurate typhoid fever testing (Widal Test) in Garhshankar with Bhangal Clinical Laboratories & ECG Center. Home sample collection, reports within 24 hours, and affordable pricing.",
 
   seo: {
     title: "Typhoid Test in Garhshankar | Widal Test Booking",
     // 51 chars
     description:
-      "Get your typhoid test done in Garhshankar with Bhangal Clinical Laboratories — accurate Widal screening, home collection, same-day reports.",
+      "Get your typhoid test done in Garhshankar with Bhangal Clinical Laboratories — accurate Widal screening, home collection, reports within 24 hours.",
     // 144 chars
     keywords: [
       "Typhoid Test in Garhshankar",
@@ -1662,13 +1662,13 @@ homeCollection:false,
   overview: {
     heading: "Typhoid Test in Garhshankar",
     paragraphs: [
-      "Looking for a reliable typhoid test in Garhshankar? Bhangal Clinical Laboratories & ECG Center diagnoses typhoid fever using the Widal Test — a trusted, standardized blood test that checks antibody titres against Salmonella Typhi and Paratyphi bacteria. We serve individuals and families across Garhshankar and surrounding villages with accurate, same-day results.",
+      "Looking for a reliable typhoid test in Garhshankar? Bhangal Clinical Laboratories & ECG Center offers typhoid fever screening using the Widal Test — a common blood test that checks antibody titres against Salmonella Typhi and Paratyphi bacteria. We serve individuals and families across Garhshankar and surrounding villages with reports within 24 hours.",
       "Whether you have persistent fever, weakness, or abdominal discomfort, or simply want a routine screening, our Widal test makes typhoid testing in Garhshankar simple, affordable, and convenient. Visit our lab directly, or book a home sample collection and have a trained phlebotomist collect your sample from your doorstep.",
     ],
     highlights: [
       "Accurate Widal Test for Typhoid Screening",
       "Home Sample Collection",
-      "Same-Day Reports",
+      "Reports Within 24 Hours",
       "Affordable, Transparent Pricing",
       "Experienced Lab Technicians",
     ],
@@ -1707,7 +1707,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive accurate results digitally, usually within the same day.",
+        description: "Receive accurate results digitally, within 24 hours.",
       },
     ],
   },
@@ -1717,22 +1717,22 @@ homeCollection:false,
       {
         icon: "activity",
         title: "Accurate Typhoid Screening",
-        description: "Standardized lab procedures ensure dependable Widal test results.",
+        description: "Careful sample collection and online reporting for Widal testing.",
       },
       {
         icon: "award",
         title: "Experienced Lab Team",
-        description: "Qualified professionals follow strict standards from collection to reporting.",
+        description: "Our sample collection team handles blood collection cleanly from booking to reporting.",
       },
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample is processed with rigorous quality control checks.",
+        description: "Clear sample labelling and timely online report delivery for every test.",
       },
       {
         icon: "clock",
-        title: "Fast Reports",
-        description: "Most typhoid test reports in Garhshankar are ready the same day.",
+        title: "Reports Within 24 Hours",
+        description: "Typhoid test reports in Garhshankar are ready within 24 hours.",
       },
       {
         icon: "home",
@@ -1839,7 +1839,7 @@ homeCollection:false,
     },
     {
       question: "How soon will I get my typhoid test report in Garhshankar?",
-      answer: "Typhoid test (Widal) reports are typically ready the same day after sample collection and lab processing.",
+      answer: "Typhoid test (Widal) reports are available within 24 hours after sample collection and lab processing.",
     },
     {
       question: "Who should get a typhoid test done in Garhshankar?",
@@ -1866,7 +1866,7 @@ homeCollection:false,
     title: "Dengue Test in Garhshankar | Home Sample Collection",
     // 51 chars
     description:
-      "Get your dengue test done in Garhshankar — NS1, IgM and IgG testing at Bhangal Clinical Laboratories with home collection and fast reports.",
+      "Get your dengue test done in Garhshankar — NS1, IgM and IgG testing at Bhangal Clinical Laboratories with home collection and reports within 24 hours.",
     // 139 chars
     keywords: [
       "Dengue Test in Garhshankar",
@@ -1938,7 +1938,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive the digital report within about 24 hours and share it with your doctor.",
+        description: "Receive the digital report within 24 hours and share it with your doctor.",
       },
     ],
   },
@@ -1958,11 +1958,11 @@ homeCollection:false,
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample goes through quality control checks before the report is released.",
+        description: "Careful sample tracking from collection through online report delivery.",
       },
       {
         icon: "clock",
-        title: "Quick Turnaround",
+        title: "Reports Within 24 Hours",
         description: "Most dengue reports in Garhshankar are ready within 24 hours.",
       },
       {
@@ -2062,7 +2062,7 @@ homeCollection:false,
     },
     {
       question: "Which dengue tests do you offer?",
-      answer: "We test for the dengue NS1 antigen and for IgM and IgG antibodies from a single blood sample. A platelet count or CBC can be added.",
+      answer: "Dengue NS1 antigen as well as IgM and IgG antibody tests are available from a single blood sample, processed by partner laboratories with online reports. A platelet count or CBC can be added.",
     },
     {
       question: "How much does a dengue test cost in Garhshankar?",
@@ -2118,7 +2118,7 @@ homeCollection:false,
     heading: "Vitamin D Test in Garhshankar",
     paragraphs: [
       "Body aches, constant tiredness and hair fall send many people in Garhshankar and nearby villages to ask about vitamin D. Bhangal Clinical Laboratories & ECG Center offers the vitamin D3 test from a single blood sample, with no fasting needed, so you can visit at any time during lab hours.",
-      "Visit the lab opposite Civil Hospital, or book home sample collection if travelling is difficult. Your report arrives digitally in about 24 hours, ready to share with your doctor, and tests such as calcium, ALP or CBC can be added to the same visit.",
+      "Visit the lab opposite Civil Hospital, or book home sample collection if travelling is difficult. Your report arrives digitally within 24 hours, ready to share with your doctor, and tests such as calcium, ALP or CBC can be added to the same visit.",
     ],
     highlights: [
       "No Fasting Needed",
@@ -2170,7 +2170,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive the digital report in about 24 hours and share it with your doctor.",
+        description: "Receive the digital report within 24 hours and share it with your doctor.",
       },
     ],
   },
@@ -2190,11 +2190,11 @@ homeCollection:false,
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample goes through quality control checks before the report is released.",
+        description: "Careful sample tracking from collection through online report delivery.",
       },
       {
         icon: "clock",
-        title: "Quick Turnaround",
+        title: "Reports Within 24 Hours",
         description: "Most vitamin D reports in Garhshankar are ready within 24 hours.",
       },
       {
@@ -2349,7 +2349,7 @@ homeCollection:false,
     heading: "Vitamin B12 Test in Garhshankar",
     paragraphs: [
       "Constant tiredness, tingling in the hands and feet, or a diet with little milk, egg or meat are common reasons people in Garhshankar and nearby villages ask about vitamin B12. Bhangal Clinical Laboratories & ECG Center tests your B12 level from a single blood sample and reports it in pg/mL against a reference range.",
-      "Visit the lab opposite Civil Hospital, or book home sample collection if travelling is difficult. Your report arrives digitally in about 24 hours. Because low B12 and low vitamin D often come together, you can also book the Vitamin D3 + B12 combo from the same sample.",
+      "Visit the lab opposite Civil Hospital, or book home sample collection if travelling is difficult. Your report arrives digitally within 24 hours. Because low B12 and low vitamin D often come together, you can also book the Vitamin D3 + B12 combo from the same sample.",
     ],
     highlights: [
       "Home Sample Collection",
@@ -2400,7 +2400,7 @@ homeCollection:false,
       {
         icon: "report",
         title: "Get Your Report",
-        description: "Receive the digital report in about 24 hours and share it with your doctor.",
+        description: "Receive the digital report within 24 hours and share it with your doctor.",
       },
     ],
   },
@@ -2420,11 +2420,11 @@ homeCollection:false,
       {
         icon: "shield",
         title: "Quality Assurance",
-        description: "Every sample goes through quality control checks before the report is released.",
+        description: "Careful sample tracking from collection through online report delivery.",
       },
       {
         icon: "clock",
-        title: "Quick Turnaround",
+        title: "Reports Within 24 Hours",
         description: "Most vitamin B12 reports in Garhshankar are ready within 24 hours.",
       },
       {

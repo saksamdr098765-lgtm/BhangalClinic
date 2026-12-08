@@ -9,7 +9,11 @@ import {
   FiPhone,
 } from "react-icons/fi";
 
-export default function Hero({ hero }) {
+export default function Hero({ hero, homeCollection }) {
+  const supportsHomeCollection =
+    homeCollection !== false &&
+    !/not available|in-lab|unavailable/i.test(hero.homeCollection || "");
+
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-sky-50 to-white py-16 lg:py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2 lg:px-8">
@@ -48,17 +52,35 @@ export default function Hero({ hero }) {
               </div>
             </div>
 
-            <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-              <FiHome className="text-sky-600" size={20} />
-              <div>
-                <p className="text-xs text-slate-500">
-                  Home Collection
-                </p>
-                <p className="font-semibold">
-                  {hero.homeCollection}
-                </p>
+            {supportsHomeCollection ? (
+              <TrackingLink
+                href="/services/home-sample-collection"
+                tracking="test-hero-home-collection"
+                className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:shadow-sm"
+              >
+                <FiHome className="text-sky-600" size={20} />
+                <div>
+                  <p className="text-xs text-slate-500">
+                    Free Home Sample Collection
+                  </p>
+                  <p className="font-semibold text-sky-700">
+                    {hero.homeCollection}
+                  </p>
+                </div>
+              </TrackingLink>
+            ) : (
+              <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
+                <FiHome className="text-sky-600" size={20} />
+                <div>
+                  <p className="text-xs text-slate-500">
+                    Home Collection
+                  </p>
+                  <p className="font-semibold text-slate-800">
+                    In-lab test
+                  </p>
+                </div>
               </div>
-            </div>
+            )}
 
           </div>
 

@@ -57,24 +57,47 @@ export default function PricePreview({ pricePreview }) {
             </p>
 
 
-            <p className="mt-2 text-5xl font-extrabold text-sky-600">
+            <div className="mt-2 flex items-baseline justify-center gap-3 lg:justify-end">
 
-              ₹{pricePreview.price}
+              {(pricePreview.originalPrice || pricePreview.actualPrice) && (
+                <span className="text-2xl font-semibold text-slate-400 line-through">
+                  ₹{pricePreview.originalPrice || pricePreview.actualPrice}
+                </span>
+              )}
 
-            </p>
+              <p className="text-5xl font-extrabold text-sky-600">
+
+                ₹{pricePreview.price}
+
+              </p>
+
+            </div>
 
 
-            <TrackingLink
-              href={pricePreview.priceUrl}
-              tracking="test-price-preview-view-and-book"
-              className="mt-6 inline-flex items-center rounded-xl bg-sky-600 px-6 py-3 font-semibold text-white transition hover:bg-sky-700"
-            >
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-end">
+              <TrackingLink
+                href={pricePreview.priceUrl}
+                tracking="test-price-preview-view-and-book"
+                className="inline-flex items-center rounded-xl bg-sky-600 px-6 py-3 font-semibold text-white transition hover:bg-sky-700"
+              >
 
-              View Price & Book
+                View Price & Book
 
-              <FiArrowRight className="ml-2" />
+                <FiArrowRight className="ml-2" />
 
-            </TrackingLink>
+              </TrackingLink>
+
+              {pricePreview.secondaryPriceUrl && (
+                <TrackingLink
+                  href={pricePreview.secondaryPriceUrl}
+                  tracking="test-price-preview-secondary-price"
+                  className="inline-flex items-center rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-700 transition hover:border-sky-600 hover:text-sky-600"
+                >
+                  {pricePreview.secondaryPriceLabel || "Compare Test Price"}
+                  <FiArrowRight className="ml-2" />
+                </TrackingLink>
+              )}
+            </div>
 
 
           </div>

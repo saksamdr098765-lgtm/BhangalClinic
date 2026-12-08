@@ -95,11 +95,18 @@ Thank you.`;
             </div>
           </div>
 
-          <div className="text-right">
+          <div className="text-right shrink-0">
             <p className="text-xs text-slate-500">From</p>
-            <span className="block text-2xl font-black text-slate-900">
-              ₹{test.price}
-            </span>
+            <div className="flex items-baseline justify-end gap-1.5">
+              {(test.originalPrice || test.actualPrice) && (
+                <span className="text-sm text-slate-400 line-through">
+                  ₹{test.originalPrice || test.actualPrice}
+                </span>
+              )}
+              <span className="text-2xl font-black text-slate-900">
+                ₹{test.price}
+              </span>
+            </div>
           </div>
         </div>
 
@@ -133,13 +140,24 @@ Thank you.`;
         <div className="mt-5 space-y-2">
           <div className="flex items-center gap-2 text-sm text-slate-700">
             <FiClock className={theme.iconText} />
-            Reports in {test.reportTime}
+            Reports within {test.reportTime}
           </div>
 
-          <div className="flex items-center gap-2 text-sm text-slate-700">
-            <FiHome className={theme.iconText} />
-            Home Sample Collection
-          </div>
+          {test.homeCollection === false ? (
+            <div className="flex items-center gap-2 text-sm text-slate-700">
+              <FiHome className={theme.iconText} />
+              In-Lab Visit Only
+            </div>
+          ) : (
+            <TrackedLink
+              href="/services/home-sample-collection"
+              tracking={`${location}-testcard-home-collection-${test.slug}`}
+              className="flex items-center gap-2 text-sm font-medium text-sky-700 hover:underline"
+            >
+              <FiHome className={theme.iconText} />
+              Free Home Sample Collection
+            </TrackedLink>
+          )}
 
           <div className="flex items-center gap-2 text-sm text-slate-700">
             {test.fasting ? (

@@ -11,16 +11,16 @@ import {
 const labInfo = [
   [
     "Working Hours",
-    "Mon–Fri: 7:30 AM – 8:00 PM\nSat: 8:30 AM – 5:30 PM\nSun: 9:00 AM – 4:00 PM",
+    SITE_CONFIG.hoursDisplay.compact,
   ],
-  ["Hours for Elderly", "9:00 AM – 5:00 PM (Daily)"],
+  ["Hours for Elderly", `${SITE_CONFIG.hoursDisplay.elderly} (Daily)`],
   ["Home Collection", "Available"],
-  ["Digital Reports", "Same Day*"],
+  ["Digital Reports", "Within 24 Hours"],
   ["Booking Time", "< 1 Minute"],
 ];
 
 const benefits = [
-  "Certified Laboratory",
+  "Trusted Diagnostic Centre",
   "Experienced Professionals",
   "Secure Digital Reports",
   "Affordable Health Packages",
@@ -87,7 +87,7 @@ export default function Hero() {
 
               <div className="flex items-center gap-3">
                 <FiClock className="text-lg text-blue-600" />
-                Same Day Reports
+                Reports Within 24 Hours
               </div>
 
               <div className="flex items-center gap-3">

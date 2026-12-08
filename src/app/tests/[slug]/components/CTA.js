@@ -79,11 +79,21 @@ export default function CTA({ cta }) {
               </p>
 
 
-              <p className="mt-3 text-5xl font-extrabold text-sky-600">
+              <div className="mt-3 flex items-baseline gap-3">
 
-                ₹{cta.price}
+                {(cta.originalPrice || cta.actualPrice) && (
+                  <span className="text-2xl font-semibold text-slate-400 line-through">
+                    ₹{cta.originalPrice || cta.actualPrice}
+                  </span>
+                )}
 
-              </p>
+                <p className="text-5xl font-extrabold text-sky-600">
+
+                  ₹{cta.price}
+
+                </p>
+
+              </div>
 
 
               <p className="mt-3 text-slate-600">

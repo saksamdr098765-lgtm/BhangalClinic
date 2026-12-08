@@ -20,13 +20,13 @@ export default function BlogHero({ totalBlogs }) {
 
           {/* Heading */}
           <h1 className="mt-4 text-3xl font-black leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
-            Expert Health Articles,
+            Practical Health Guides,
             <span className="block text-sky-600">Wellness Tips & Guides</span>
           </h1>
 
           {/* Description */}
           <p className="mx-auto mt-3 max-w-2xl text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Explore medically reviewed articles on blood tests, preventive healthcare, nutrition, and wellness diagnostics.
+            Explore health articles on blood tests, preventive healthcare, nutrition, and wellness diagnostics.
           </p>
 
           {/* Stats Row */}
@@ -34,11 +34,6 @@ export default function BlogHero({ totalBlogs }) {
             <div className="rounded-xl border border-slate-100 bg-white px-4 py-2.5 shadow-2xs text-center">
               <p className="text-xl font-bold text-sky-600 sm:text-2xl">{totalBlogs}</p>
               <p className="text-[11px] text-slate-500">Health Articles</p>
-            </div>
-
-            <div className="rounded-xl border border-slate-100 bg-white px-4 py-2.5 shadow-2xs text-center">
-              <p className="text-xl font-bold text-sky-600 sm:text-2xl">100%</p>
-              <p className="text-[11px] text-slate-500">Evidence Based</p>
             </div>
 
             <div className="rounded-xl border border-slate-100 bg-white px-4 py-2.5 shadow-2xs text-center">

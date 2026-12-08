@@ -1,12 +1,13 @@
 import { packages } from "@/app/data/packages";
 import { tests } from "@/app/data/tests";
+import SITE_CONFIG from "@/app/SITE_CONFIG";
 import InteractiveBookingForm from "./InteractiveBookingForm";
 const features=[
                   "Home Sample Collection",
-                  "Same Day Reports*",
+                  "Reports Within 24 Hours",
                   "Experienced Laboratory Team",
                   "Affordable Test Packages",
-                  "Modern Equipment",
+                  "Free Home Collection in Garhshankar",
                   "Secure Digital Reports",
                 ]
 export default function BookingForm() {
@@ -85,15 +86,15 @@ export default function BookingForm() {
                 <div className="mt-3 space-y-1.5 text-sm text-slate-700">
                   <div className="flex items-center justify-between font-medium">
                     <span>Monday – Friday:</span>
-                    <span className="font-bold text-slate-900">7:30 AM – 8:00 PM</span>
+                    <span className="font-bold text-slate-900">{SITE_CONFIG.hoursDisplay.monFri}</span>
                   </div>
                   <div className="flex items-center justify-between font-medium">
                     <span>Saturday:</span>
-                    <span className="font-bold text-slate-900">8:30 AM – 5:30 PM</span>
+                    <span className="font-bold text-slate-900">{SITE_CONFIG.hoursDisplay.saturday}</span>
                   </div>
                   <div className="flex items-center justify-between font-medium">
                     <span>Sunday:</span>
-                    <span className="font-bold text-slate-900">9:00 AM – 4:00 PM</span>
+                    <span className="font-bold text-slate-900">{SITE_CONFIG.hoursDisplay.sunday}</span>
                   </div>
                 </div>
 
@@ -102,7 +103,7 @@ export default function BookingForm() {
                     Hours for the Elderly
                   </p>
                   <p className="mt-1 text-sm font-bold text-slate-900">
-                    9:00 AM – 5:00 PM <span className="text-xs font-normal text-slate-500">(All Days)</span>
+                    {SITE_CONFIG.hoursDisplay.elderly} <span className="text-xs font-normal text-slate-500">(All Days)</span>
                   </p>
                 </div>
 

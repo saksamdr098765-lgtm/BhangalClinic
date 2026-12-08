@@ -17,12 +17,12 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function Hero({ location }) {
 const features = [
   {
-    title: "Advanced Diagnostic Technology",
-    desc: `Fully automated analyzers ensuring accurate pathology testing in ${location.city}.`,
+    title: "Doorstep & Centre Testing",
+    desc: `ECG at our Garhshankar centre and blood tests with online reports in ${location.city}.`,
   },
   {
     title: "Fast & Accurate Reports",
-    desc: "Same-day verified digital reports delivered directly to your WhatsApp and email.",
+    desc: "Digital reports delivered within 24 hours directly to your WhatsApp and email.",
   },
   ...(location.homeCollection ? [{
     title: "Doorstep Sample Collection",
@@ -47,7 +47,7 @@ const features = [
             {/* Badge */}
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white backdrop-blur sm:text-sm">
               <FiMapPin className="h-3.5 w-3.5" />
-              Trusted Lab in {location.city}
+              Trusted Diagnostic Centre in {location.city}
             </span>
 
             {/* Heading */}
@@ -131,7 +131,7 @@ const features = [
             </h2>
 
             <p className="mt-1.5 text-xs leading-5 text-slate-600 sm:text-sm">
-              Experienced professionals, modern diagnostic tech, and patient-first reporting.
+              Experienced professionals, free home collection in Garhshankar, and patient-first reporting.
             </p>
 
             {/* Features */}
