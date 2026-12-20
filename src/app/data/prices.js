@@ -1748,7 +1748,7 @@ priceList: {
     title: "Thyroid Test Price in Garhshankar",
     subtitle:
       "Clear pricing for the Thyroid Profile (T3, T4, TSH) in Garhshankar, along with checkup packages that include thyroid testing and commonly paired blood tests.",
-    image: "/tests/thyroid.webp",
+    image: "/prices/thyroid-test-price-garhshankar.webp",
   },
   priceCard: {
     actualPrice: 500,

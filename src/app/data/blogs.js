@@ -3599,7 +3599,7 @@ seo: {
   updatedAt: "2026-12-01",
   readingTime: "12 min read",
   coverImage: "/blogs/vitamin-b12-deficiency-symptoms-guide/cover.webp",
-  featured: true,
+  featured: false,
 
   relatedPackages: [
     "bhangal-advance-full-body-checkup",
@@ -4019,8 +4019,8 @@ seo: {
   publishedAt: "December 19, 2026",
   updatedAt: "2026-12-19",
   readingTime: "10 min read",
-  coverImage: "/tests/thyroid.webp",
-  featured: false,
+  coverImage: "/blogs/thyroid-symptoms-causes-treatment-guide/cover.webp",
+  featured: true,
 
   relatedPackages: [
     "bhangal-basic-profile",
