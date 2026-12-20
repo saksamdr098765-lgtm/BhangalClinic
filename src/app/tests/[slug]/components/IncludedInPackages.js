@@ -89,6 +89,29 @@ const TEST_PACKAGES_MAP = {
       description: "Differential diagnosis package for acute fever, dengue, malaria, and enteric infection.",
     },
   ],
+  "thyroid-profile": [
+    {
+      slug: "bhangal-basic-profile",
+      name: "Bhangal Basic Profile",
+      price: 1299,
+      parameters: 45,
+      description: "Includes T3, T4, TSH alongside CBC, blood sugar, lipid, liver, kidney and urine screening (10-12 Hours fasting required).",
+    },
+    {
+      slug: "bhangal-basic-profile-plus",
+      name: "Bhangal Basic Profile Plus",
+      price: 1499,
+      parameters: 55,
+      description: "Includes T3, T4, TSH alongside HbA1c, CBC, iron studies, lipid, liver and kidney screening (10-12 Hours fasting required).",
+    },
+    {
+      slug: "bhangal-advance-full-body-checkup",
+      name: "Bhangal Advance Full Body Checkup",
+      price: 2499,
+      parameters: 70,
+      description: "Includes T3, T4, TSH with Vitamin D, Vitamin B12, HbA1c, CBC and organ profiles (10-12 Hours fasting required).",
+    },
+  ],
 };
 
 export default function IncludedInPackages({ testSlug, testName }) {

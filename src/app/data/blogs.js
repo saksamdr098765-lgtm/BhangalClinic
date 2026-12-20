@@ -1985,7 +1985,7 @@ seo: {
     "lipid-profile",
     "kidney-function-test",
     "liver-function-test",
-    "thyroid-profile-test",
+    "thyroid-profile",
     "urine-examination",
   ],
 
@@ -3994,10 +3994,312 @@ seo: {
   },
 },
 
+{
+  id: 11,
+  slug: "thyroid-symptoms-causes-treatment-guide",
+  title: "Hypothyroidism & Thyroid Symptoms: Causes, Diet & Guide",
+  excerpt:
+    "Recognise hypothyroidism and hyperthyroidism symptoms, Hinglish thyroid ke lakshan, common causes, TSH normal range chart, diet notes, and when to book a T3, T4, TSH test.",
+  quickDefinition:
+    "Thyroid disorders happen when your thyroid gland produces too little hormone (hypothyroidism, often causing fatigue and weight gain) or too much (hyperthyroidism, often causing weight loss and palpitations). A Thyroid Profile (T3, T4, TSH) blood test supports clinical diagnosis with your doctor.",
+  topCta: {
+    note: "Free home blood sample collection across all of Garhshankar, or visit Bhangal Clinical Laboratories & ECG Center opposite Civil Hospital.",
+    links: [
+      { label: "Check Thyroid Test Details", href: "/tests/thyroid-profile" },
+      { label: "Check Thyroid Test Price", href: "/prices/thyroid-test-price-garhshankar" },
+      { label: "Thyroid Test in Garhshankar", href: "/locations/thyroid-test-in-garhshankar" },
+      { label: "Free Home Sample Collection", href: "/services/home-sample-collection" },
+    ],
+  },
+  category: "Health Tips",
+  author: {
+    name: "Bhangal Lab",
+    image: "/team/author.jpg",
+  },
+  publishedAt: "December 19, 2026",
+  updatedAt: "2026-12-19",
+  readingTime: "10 min read",
+  coverImage: "/tests/thyroid.webp",
+  featured: false,
 
+  relatedPackages: [
+    "bhangal-basic-profile",
+    "bhangal-basic-profile-plus",
+    "bhangal-advance-full-body-checkup",
+  ],
+  relatedTests: [
+    "thyroid-profile",
+    "cbc-test",
+    "blood-sugar-test",
+    "lipid-profile",
+    "vitamin-d-test",
+    "vitamin-b12-test",
+  ],
 
+  seo: {
+    title: "Hypothyroidism & Thyroid Symptoms: Causes, Diet & Guide",
+    // 55 chars
+    description:
+      "Recognise hypothyroidism and hyperthyroidism symptoms, thyroid ke lakshan, high TSH causes, diet tips and when to get a T3, T4, TSH test.",
+    // 137 chars
+    keywords: [
+      "hypothyroidism symptoms",
+      "thyroid symptoms in women",
+      "hypothyroidism symptoms in females",
+      "hyperthyroidism symptoms",
+      "thyroid ke lakshan",
+      "high tsh symptoms",
+      "high tsh causes",
+      "thyroid treatment",
+      "hypothyroidism diet",
+      "thyroid medicine",
+    ],
+  },
 
+  quickInfo: [
+    { label: "You Will Learn", value: "Symptoms, Causes & TSH Chart", icon: "activity" },
+    { label: "Reading Time", value: "10 Minutes", icon: "clock" },
+    { label: "Suitable For", value: "Women, Men & Adults", icon: "users" },
+    { label: "Key Signs", value: "Fatigue, Weight Change, Hair Fall", icon: "heart" },
+    { label: "Recommended Test", value: "Thyroid Profile (T3, T4, TSH)", icon: "test" },
+    { label: "Fasting", value: "Not Required", icon: "file" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
+    { label: "Price", value: `₹${getTestPrice("thyroid-profile")}`, icon: "price" },
+    { label: "Home Collection", value: "Free in Garhshankar", icon: "home" },
+  ],
 
+  tags: ["Thyroid Symptoms", "Hypothyroidism", "Hyperthyroidism", "TSH Test", "Preventive Healthcare"],
 
+  content: [
+    {
+      type: "paragraph",
+      text: "Constant tiredness, unexpected weight gain, hair fall or a racing heartbeat are everyday complaints that people often brush aside as work stress or lack of sleep. Many times, those signs point toward the thyroid — a small butterfly-shaped gland in the front of the neck. Because symptoms overlap heavily with anaemia, vitamin deficiencies and blood sugar changes, a simple T3, T4, TSH blood test helps your doctor check whether thyroid imbalance is part of the picture.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Hypothyroidism vs Hyperthyroidism Symptoms",
+    },
+    {
+      type: "paragraph",
+      text: "Thyroid problems broadly follow two opposite directions: an underactive thyroid (hypothyroidism, where metabolism slows down) or an overactive thyroid (hyperthyroidism, where metabolism speeds up). Thyroid disorders are especially common in women, often showing up through menstrual changes, fertility questions or hair thinning alongside energy shifts.",
+    },
+    {
+      type: "table",
+      title: "Common Warning Signs of Underactive vs Overactive Thyroid",
+      headers: ["Hypothyroidism (Underactive / Often High TSH)", "Hyperthyroidism (Overactive / Often Low TSH)"],
+      rows: [
+        ["Persistent fatigue and sluggishness", "Restlessness, anxiety or irritability"],
+        ["Unexplained weight gain or puffiness", "Unexplained weight loss despite good appetite"],
+        ["Sensitivity to cold", "Feeling overly warm and increased sweating"],
+        ["Dry skin, hair fall or brittle nails", "Fine hand tremors or shaky fingers"],
+        ["Constipation", "Frequent bowel movements"],
+        ["Heavier or irregular periods in women", "Lighter, shorter or irregular periods"],
+        ["Slowed heart rate or low mood", "Rapid heartbeat (palpitations)"],
+      ],
+    },
+    {
+      type: "tip",
+      title: "Warning Signs Need Prompt Medical Review",
+      text: "Seek urgent medical care if someone notices chest pain, severe shortness of breath, a visibly enlarging neck swelling (goitre), sudden vision changes, extreme drowsiness, or a racing pulse that does not settle at rest.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Thyroid Ke Lakshan (Hinglish Summary)",
+    },
+    {
+      type: "list",
+      items: [
+        "Bina wajah hamesha thakaan aur susti mehsoos hona",
+        "Wazan achanak badhna (hypothyroidism) ya tezi se kam hona (hyperthyroidism)",
+        "Baal zyada jhadna aur skin sookhi padna",
+        "Zyada thand lagna ya bina garmi ke zyada paseena aana",
+        "Dil ki dhadkan tez hona ya ghabrahat rehna",
+        "Mahilaon mein periods irregular, heavy ya kam hona",
+        "Kabz rehna ya mood mein chidchidapan aana",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Sirf lakshanon se thyroid confirm nahi hota kyunki kamzori aur baal jhadne ke kai aur kaaran bhi ho sakte hain. Sahi jaanch ke liye T3, T4, TSH blood test karwayein aur report apne doctor ko dikhayein.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Common Causes of High and Low TSH",
+    },
+    {
+      type: "paragraph",
+      text: "When thyroid hormone output changes, the pituitary gland adjusts Thyroid Stimulating Hormone (TSH) to compensate. A high TSH typically happens when the thyroid is working harder to keep up, whereas a low TSH typically happens when too much thyroid hormone is circulating.",
+    },
+    {
+      type: "list",
+      items: [
+        "Autoimmune thyroid conditions (such as Hashimoto thyroiditis for hypothyroidism, or Graves disease for hyperthyroidism)",
+        "Temporary thyroid inflammation (thyroiditis), sometimes appearing after viral illness or pregnancy",
+        "Too little or excessive iodine intake over time",
+        "Certain medicines or supplements that affect thyroid function or test readings, including biotin",
+        "Past thyroid surgery, radiation, or pituitary gland conditions",
+      ],
+    },
+    {
+      type: "interlinking",
+      title: "Book Thyroid Profile (T3, T4, TSH) in Garhshankar",
+      description: "One small blood sample with no fasting needed for the standalone test and digital delivery within 24 hours.",
+      items: [
+        {
+          title: "Thyroid Test Details & Preparation",
+          description: "Read what T3, T4, TSH measure, best repeat timing and biotin precaution.",
+          href: "/tests/thyroid-profile",
+        },
+        {
+          title: "Thyroid Test Price in Garhshankar",
+          description: `Check the ₹${getTestPrice("thyroid-profile")} Thyroid Profile price and packages that include T3, T4, TSH.`,
+          href: "/prices/thyroid-test-price-garhshankar",
+        },
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Thyroid Normal Range Summary (TSH, T3 & T4)",
+    },
+    {
+      type: "paragraph",
+      text: "A laboratory report shows TSH together with T3 and T4. In non-pregnant adults, a typical TSH reference range is around 0.4 to 4.0 mIU/L, though exact cut-offs are lab-dependent. Pregnancy trimesters, infants and children have separate reference ranges that your doctor interprets carefully. Because T3 and T4 ranges depend heavily on the specific assay and unit used by the testing lab, always compare your values directly against the reference range printed on your report.",
+    },
+    {
+      type: "table",
+      title: "Quick Reference Overview for Thyroid Test Markers",
+      headers: ["Marker", "Typical Adult Reference Note", "How Doctors Review It"],
+      rows: [
+        ["TSH (Thyroid Stimulating Hormone)", "Typical adult range ~0.4 to 4.0 mIU/L (lab-dependent; pregnancy & children differ)", "Primary screening signal; reviewed alongside T3, T4 and symptoms"],
+        ["T3 (Triiodothyronine)", "Follow the reference range printed on your report", "Assesses active hormone balance, especially when hyperthyroidism is suspected"],
+        ["T4 (Thyroxine)", "Follow the reference range printed on your report", "Shows main thyroid hormone output alongside TSH"],
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Hypothyroidism Diet, Supplements & Thyroid Tablet Timing",
+    },
+    {
+      type: "paragraph",
+      text: "Patients frequently search for a hypothyroidism diet or foods to avoid. Everyday balanced meals support overall health, iodine sufficiency and digestion, but foods alone do not cure thyroid disease. If you are thinking of making major dietary changes or taking iodine, kelp or herbal supplements, discuss them with your doctor first.",
+    },
+    {
+      type: "paragraph",
+      text: "If your doctor prescribes thyroid hormone tablets (such as thyroxine), remember that food, coffee, calcium tablets and iron supplements can reduce how well your gut absorbs the medicine. Ask your doctor exactly how to take your thyroid tablet and how to space it away from breakfast, calcium or iron supplements. Never start, stop or change the dose of thyroid medicine on your own.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Thyroid Treatment Overview & Who Should Get Tested",
+    },
+    {
+      type: "paragraph",
+      text: "Treatment depends completely on what your T3, T4, TSH report and medical examination show. For confirmed hypothyroidism, doctors commonly prescribe thyroid hormone replacement medicine tailored to your age, pregnancy status and follow-up blood results. For hyperthyroidism, doctors choose among anti-thyroid medicine or specialist-guided options. In both cases, your doctor decides the specific medicine, dose, and when to repeat a blood test (often several weeks after a change so TSH has time to settle).",
+    },
+    {
+      type: "list",
+      items: [
+        "Women with persistent tiredness, unexplained weight changes, hair thinning or irregular periods",
+        "Women planning pregnancy or already pregnant, when doctors monitor thyroid levels closely",
+        "Adults with a family history of thyroid conditions or autoimmune disorders",
+        "Patients already on thyroid medicine who need follow-up monitoring as advised by their physician",
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Thyroid Test Cost & Home Collection in Garhshankar",
+    },
+    {
+      type: "paragraph",
+      text: `Booked through ${SITE_CONFIG.name}, the Thyroid Profile (T3, T4, TSH) is ₹${getTestPrice("thyroid-profile")} (MRP ₹500), with free home sample collection across Garhshankar and partner laboratory processing. Reports arrive digitally within 24 hours. For any other thyroid test your doctor has advised, contact us on WhatsApp or phone (${SITE_CONFIG.phoneFormatted}).`,
+    },
+    {
+      type: "interlinking",
+      title: "Book in Garhshankar",
+      description: "Walk in opposite Civil Hospital, Sri Anandpur Sahib Road, or request free home collection across Garhshankar.",
+      items: [
+        {
+          title: "Thyroid Test in Garhshankar",
+          description: "Centre address, hours and Garhshankar service areas.",
+          href: "/locations/thyroid-test-in-garhshankar",
+        },
+        {
+          title: "Free Home Sample Collection",
+          description: "Book doorstep blood collection anywhere in Garhshankar.",
+          href: "/services/home-sample-collection",
+        },
+      ],
+    },
+    {
+      type: "references",
+      items: [
+        {
+          title: "Hypothyroidism (Underactive Thyroid) — NIDDK Health Information",
+          publisher: "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+          url: "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+        },
+        {
+          title: "Hyperthyroidism (Overactive Thyroid) — NIDDK Health Information",
+          publisher: "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+          url: "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism",
+        },
+        {
+          title: "Underactive Thyroid (Hypothyroidism) — Symptoms, Causes & Treatment",
+          publisher: "NHS UK",
+          url: "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+        },
+      ],
+    },
+  ],
 
+  faq: [
+    {
+      question: "What are the early warning signs of thyroid trouble in women?",
+      answer:
+        "In women, common signs include unexplained tiredness, weight gain or sudden weight loss, hair thinning, dry skin, feeling unusually cold or hot, mood changes, and heavier, lighter or missed periods. Because anaemia and vitamin deficiencies can feel similar, a Thyroid Profile (T3, T4, TSH) helps your doctor check.",
+    },
+    {
+      question: "What causes high TSH and hypothyroidism?",
+      answer:
+        "A common cause is an autoimmune condition where the immune system gradually reduces thyroid hormone production. Postpartum thyroid inflammation, certain medicines, prior thyroid procedures or iodine imbalance can also raise TSH. Your doctor confirms the cause from your history and reports.",
+    },
+    {
+      question: "Can thyroid imbalance cause hair fall and weight gain?",
+      answer:
+        "Both underactive and overactive thyroid states can contribute to hair thinning, and an underactive thyroid can slow metabolism and lead to modest weight or fluid gain. Hair fall and weight changes also have many nutritional and lifestyle causes, so a blood check helps clarify.",
+    },
+    {
+      question: "Are there foods to avoid or a diet that cures hypothyroidism?",
+      answer:
+        "Foods alone do not cure thyroid disease. A balanced everyday diet supports general health, and if you take thyroid tablets, ask your doctor how to space food, calcium and iron supplements so they do not interfere with absorption.",
+    },
+    {
+      question: "How fast can TSH levels change after starting or adjusting thyroid medicine?",
+      answer:
+        "Thyroid hormone medicine starts acting soon, though TSH levels adjust gradually over several weeks. Doctors usually decide when to repeat a Thyroid Profile so the result reflects steady treatment, and you should not alter your tablet dose on your own.",
+    },
+    {
+      question: "Should thyroid testing be done during pregnancy?",
+      answer:
+        "Yes, doctors frequently evaluate thyroid function before or during pregnancy because maternal thyroid hormones support fetal development, and pregnancy has trimester-specific TSH ranges interpreted by your doctor.",
+    },
+  ],
+
+  cta: {
+    title: "Need a Thyroid Check in Garhshankar?",
+    description:
+      "Book a Thyroid Profile (T3, T4, TSH) with no fasting required, free home sample collection across Garhshankar, and reports within 24 hours.",
+    serviceName: "Thyroid Profile (T3, T4, TSH)",
+    serviceLink: "/tests/thyroid-profile",
+    bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Thyroid%20Profile%20(T3%2C%20T4%2C%20TSH)%20test.%20Please%20share%20available%20slots.`,
+    whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Thyroid%20Profile%20(T3%2C%20T4%2C%20TSH)%20test.`,
+    features: ["No Fasting Needed", "T3, T4 & TSH Included", "Free Home Collection", "Reports Within 24 Hours"],
+  },
+},
 ];

@@ -1,4 +1,9 @@
 import { ECG_PRICE, getTestPrice, tests } from "./tests";
+import { packagesData } from "./packages";
+import SITE_CONFIG from "../SITE_CONFIG";
+
+const getPackagePrice = (slug) =>
+  packagesData.find((p) => p.slug === slug)?.price ?? "";
 
 export const prices = [
 
@@ -86,7 +91,7 @@ export const prices = [
     },
   ],
     relatedTests: [
-      "thyroid-profile-test",
+      "thyroid-profile",
       "platelet-count",
       "blood-sugar-test"
     ],
@@ -117,7 +122,6 @@ export const prices = [
           btnText: "Visit Garhshankar Hub",
           tracking: "price-interlink-location",
         },
-      ,
         {
           title: "Complete Blood Tests Guide",
           subtitle: "Clinical Diagnostic Guide",
@@ -286,7 +290,6 @@ export const prices = [
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "12-Lead ECG Test Complete Guide",
           subtitle: "Heart Health Guide",
@@ -460,7 +463,6 @@ export const prices = [
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Complete Blood Count (CBC) Guide",
           subtitle: "Haematology Guide",
@@ -655,7 +657,6 @@ export const prices = [
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Blood Sugar & HbA1c Test Guide",
           subtitle: "Diabetes Management Guide",
@@ -854,7 +855,6 @@ export const prices = [
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Full Body Health Checkup Guide",
           subtitle: "Preventive Healthcare Guide",
@@ -1013,7 +1013,6 @@ priceList: {
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Widal Test for Typhoid Fever Guide",
           subtitle: "Infectious Disease Guide",
@@ -1188,7 +1187,6 @@ priceList: {
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Typhoid Fever Diagnosis & Testing",
           subtitle: "Enteric Fever Guide",
@@ -1374,7 +1372,6 @@ priceList: {
         btnText: "Visit Garhshankar Hub",
         tracking: "price-interlink-location",
       },
-    ,
         {
           title: "Dengue Fever Test & Platelet Guide",
           subtitle: "Viral Fever Guide",
@@ -1721,6 +1718,222 @@ priceList: {
       ["CBC", `₹${getTestPrice("cbc-test")}`, "Shows anaemia and red cell size", "Not Required"],
       ["Peripheral Blood Film", `₹${getTestPrice("peripheral-blood-film")}`, "Examines red cell shape when anaemia is suspected", "Not Required"],
       ["Bhangal Advance Full Body Checkup", "₹2499", "70 tests including Vitamin D and B12", "10-12 Hrs"],
+    ],
+  },
+},
+{
+  slug: "thyroid-test-price-garhshankar",
+  seo: {
+    title: `Thyroid Test Price in Garhshankar – ₹${getTestPrice("thyroid-profile")} | T3, T4, TSH`,
+    // 54 chars
+    description:
+      `Thyroid Profile (T3, T4, TSH) price in Garhshankar is ₹${getTestPrice("thyroid-profile")} (MRP ₹500). Free home collection in Garhshankar & reports within 24 hours.`,
+    // 133 chars
+    keywords: [
+      "thyroid test price",
+      "thyroid test cost",
+      "thyroid profile test price",
+      "tsh test price",
+      "t3 t4 tsh test price",
+      "thyroid function test price",
+      "thyroid blood test price",
+      "thyroid test price list",
+      "thyroid test package",
+      "thyroid test price garhshankar",
+    ],
+  },
+  homeCollection: true,
+  hero: {
+    badge: "Transparent Local Pricing",
+    title: "Thyroid Test Price in Garhshankar",
+    subtitle:
+      "Clear pricing for the Thyroid Profile (T3, T4, TSH) in Garhshankar, along with checkup packages that include thyroid testing and commonly paired blood tests.",
+    image: "/tests/thyroid.webp",
+  },
+  priceCard: {
+    actualPrice: 500,
+    offerPrice: getTestPrice("thyroid-profile"),
+    offerText: "Thyroid Profile Offer Price",
+    reportTime: "24 Hours",
+    fasting: "Not Required",
+    sampleType: "Blood Sample",
+    homeCollection: true,
+    labVisit: true,
+    includes: {
+      title: "Every Booking Includes",
+      items: [
+        "Thyroid Profile (T3, T4, TSH)",
+        "Digital Report on WhatsApp & Email",
+        "No Advance Payment Required",
+      ],
+    },
+  },
+  whyGetTest: {
+    title: "Why Book a Thyroid Test in Garhshankar",
+    description:
+      "Tiredness, weight shifts and hair fall can overlap with anaemia or vitamin shortages, so testing T3, T4 and TSH gives your doctor objective numbers.",
+    reasons: [
+      {
+        title: "All Three Core Markers in One Price",
+        description:
+          "Instead of a single marker alone, your doctor gets TSH, T3 and T4 together from one blood sample.",
+      },
+      {
+        title: "Transparent Rate With No Hidden Fees",
+        description:
+          "The offer price covers sample collection at our Garhshankar centre or home pickup across Garhshankar, plus digital report delivery.",
+      },
+      {
+        title: "Easy Upgrade to Full Body Panels",
+        description:
+          "If your doctor also wants CBC, blood sugar, lipid or vitamin checks, bundled health packages include T3, T4 and TSH.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "What is the thyroid test price in Garhshankar?",
+      answer: `The Thyroid Profile (T3, T4, TSH) at ${SITE_CONFIG.name} costs ₹${getTestPrice("thyroid-profile")} (MRP ₹500), with free home sample collection across Garhshankar and reports within 24 hours.`,
+    },
+    {
+      question: "Is TSH included in the thyroid profile price?",
+      answer: `Yes. The Thyroid Profile (T3, T4, TSH) at ₹${getTestPrice("thyroid-profile")} includes TSH, T3 and T4 in one test. For any other thyroid test your doctor has advised, please contact us on WhatsApp or phone (${SITE_CONFIG.phoneFormatted}).`,
+    },
+    {
+      question: "Does the price include home sample collection in Garhshankar?",
+      answer:
+        "Yes. Home sample collection is free across Garhshankar for eligible bookings, with no advance payment required.",
+    },
+    {
+      question: "Which health packages include T3, T4 and TSH, and what do they cost?",
+      answer: `You can book Bhangal Basic Profile (₹${getPackagePrice("bhangal-basic-profile")}, 45 parameters), Bhangal Basic Profile Plus (₹${getPackagePrice("bhangal-basic-profile-plus")}, 55 parameters), or Bhangal Advance Full Body Checkup (₹${getPackagePrice("bhangal-advance-full-body-checkup")}, 70 parameters). All three include T3, T4 and TSH and follow a 10-12 Hours fasting rule because of other tests inside them.`,
+    },
+    {
+      question: "Why do thyroid test prices differ between a single profile and a checkup package?",
+      answer:
+        "A standalone Thyroid Profile covers only the three thyroid hormones without fasting, whereas full-body packages combine 45 to 70 organ, diabetes, blood count and vitamin markers into one discounted bundle.",
+    },
+  ],
+  relatedTests: [
+    "thyroid-profile",
+    "cbc-test",
+    "blood-sugar-test",
+    "lipid-profile",
+    "vitamin-d-test",
+    "vitamin-b12-test",
+  ],
+  interlinks: {
+    badge: "Included Services & Local Availability",
+    heading: "What's Included & Nearby Availability",
+    description:
+      "Review full Thyroid Profile (T3, T4, TSH) details, explore Garhshankar home collection, or read our thyroid symptoms guide.",
+    items: [
+      {
+        title: "What Does the Thyroid Test Cover?",
+        subtitle: "Thyroid Profile Details",
+        description:
+          "Read about T3, T4, TSH, typical adult TSH ranges, no-fasting preparation and timing.",
+        href: "/tests/thyroid-profile",
+        icon: "FiActivity",
+        badge: "Test Guide",
+        badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
+        btnText: "View Test Details",
+        tracking: "price-interlink-service",
+      },
+      {
+        title: "Available Near You in Garhshankar",
+        subtitle: "Location & Home Collection",
+        description:
+          "Check our Garhshankar centre opposite Civil Hospital, home sample pickup areas and opening hours.",
+        href: "/locations/thyroid-test-in-garhshankar",
+        icon: "FiMapPin",
+        badge: "Garhshankar Location",
+        badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
+        btnText: "Visit Garhshankar Hub",
+        tracking: "price-interlink-location",
+      },
+      {
+        title: "Thyroid Symptoms, Causes & Diet Guide",
+        subtitle: "Patient Health Guide",
+        description:
+          "Learn warning signs of underactive and overactive thyroid, TSH range chart and treatment overview.",
+        href: "/blogs/thyroid-symptoms-causes-treatment-guide",
+        icon: "FiBookOpen",
+        badge: "Health Guide",
+        badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
+        btnText: "Read Full Guide",
+        tracking: "price-interlink-blog",
+      },
+    ],
+  },
+  cta: {
+    title: "Book Your Thyroid Test in Garhshankar Today",
+    description:
+      "Clear pricing for Thyroid Profile (T3, T4, TSH) with free home sample collection across Garhshankar and reports within 24 hours.",
+    offerPrice: getTestPrice("thyroid-profile"),
+    actualPrice: 500,
+    buttonText: "Book a Test",
+    testName: "Thyroid Profile (T3, T4, TSH)",
+    blogUrl: "/blogs/thyroid-symptoms-causes-treatment-guide",
+    serviceUrl: "/tests/thyroid-profile",
+    locationUrl: "/locations/thyroid-test-in-garhshankar",
+    packageUrl: "/packages",
+    highlights: [
+      "T3, T4 & TSH Included",
+      "No Fasting Needed",
+      "Free Home Collection",
+      "Reports Within 24 Hours",
+    ],
+  },
+  packageComparison: {
+    type: "table",
+    title: "Thyroid Test, Packages & Related Blood Tests Price List",
+    subtitle:
+      "Current prices at our Garhshankar centre for the Thyroid Profile (T3, T4, TSH), packages that explicitly include it, and related tests doctors often advise.",
+    headers: ["Test / Package", "Price", "What It Covers", "Fasting"],
+    rows: [
+      [
+        "Thyroid Profile (T3, T4, TSH)",
+        `₹${getTestPrice("thyroid-profile")}`,
+        "T3, T4 and TSH hormone screening",
+        "Not Required",
+      ],
+      [
+        "Bhangal Basic Profile",
+        `₹${getPackagePrice("bhangal-basic-profile")}`,
+        "45 parameters including T3, T4, TSH, CBC, glucose, lipid, liver & kidney",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Basic Profile Plus",
+        `₹${getPackagePrice("bhangal-basic-profile-plus")}`,
+        "55 parameters including T3, T4, TSH, HbA1c, iron profile & ESR",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Advance Full Body Checkup",
+        `₹${getPackagePrice("bhangal-advance-full-body-checkup")}`,
+        "70 parameters including T3, T4, TSH, Vitamin D, B12, HbA1c & organ profiles",
+        "10-12 Hours",
+      ],
+      [
+        "Complete Blood Count (CBC)",
+        `₹${getTestPrice("cbc-test")}`,
+        "Checks anaemia, RBC, WBC & platelets",
+        "Not Required",
+      ],
+      [
+        "Lipid Profile",
+        `₹${getTestPrice("lipid-profile")}`,
+        "Cholesterol and triglycerides often checked with thyroid",
+        "Fasting Recommended",
+      ],
+      [
+        "Vitamin D3 Test",
+        `₹${getTestPrice("vitamin-d-test")}`,
+        "Checks vitamin D alongside fatigue symptoms",
+        "Not Required",
+      ],
     ],
   },
 },

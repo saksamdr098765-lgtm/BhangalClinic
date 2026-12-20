@@ -825,11 +825,7 @@ homeCollection:false,
     "list-of-blood-tests",
     "ecg-test-full-guide",
   ],
-  services: [
-    "cbc-test",
-    "blood-tests",
-     "ecg-test"
-  ],
+  services: ["blood-tests", "home-sample-collection", "ecg-test"],
 
   faq: [
     {
@@ -2049,7 +2045,7 @@ homeCollection:false,
   },
 
   blogs: ["dengue-test-full-guide", "cbc-test-full-guide", "list-of-blood-tests"],
-  services: ["dengue-test", "blood-tests"],
+  services: ["blood-tests", "home-sample-collection"],
 
   faq: [
     {
@@ -2281,7 +2277,7 @@ homeCollection:false,
   },
 
   blogs: ["vitamin-d-deficiency-symptoms-guide", "list-of-blood-tests", "full-body-checkup-full-guide"],
-  services: ["vitamin-d-test", "blood-tests"],
+  services: ["blood-tests", "home-sample-collection"],
 
   faq: [
     {
@@ -2511,7 +2507,7 @@ homeCollection:false,
   },
 
   blogs: ["vitamin-b12-deficiency-symptoms-guide", "vitamin-d-deficiency-symptoms-guide", "cbc-test-full-guide"],
-  services: ["vitamin-b12-test", "blood-tests"],
+  services: ["blood-tests", "home-sample-collection"],
 
   faq: [
     {
@@ -2541,6 +2537,269 @@ homeCollection:false,
     {
       question: "Who should get a vitamin B12 test?",
       answer: "People with ongoing tiredness, tingling or numbness, memory problems or anaemia, vegetarians and vegans, older adults, people on metformin or long-term acid-reducing medicines, and anyone whose doctor has advised it.",
+    },
+  ],
+
+  hours: "Monday – Friday: 7:30 AM – 8:00 PM | Saturday: 8:30 AM – 5:30 PM | Sunday: 9:00 AM – 4:00 PM",
+  elderlyHours: "Monday – Sunday: 9:00 AM – 5:00 PM",
+},
+{
+  id: 11,
+  slug: "thyroid-test-in-garhshankar",
+  city: "Garhshankar",
+  homeCollection: true,
+  state: "Punjab",
+  title: "Thyroid Test in Garhshankar",
+  shortDescription:
+    "Book a Thyroid Profile (T3, T4, TSH) in Garhshankar at Bhangal Clinical Laboratories & ECG Center with free home sample collection, no fasting needed and reports within 24 hours.",
+
+  seo: {
+    title: "Thyroid Test in Garhshankar | Home Collection & Lab Visit",
+    // 57 chars
+    description:
+      "Book a Thyroid Profile (T3, T4, TSH) in Garhshankar at Bhangal Clinical Laboratories & ECG Center with free home collection and reports within 24 hours.",
+    // 152 chars
+    keywords: [
+      "thyroid test in garhshankar",
+      "thyroid test garhshankar",
+      "thyroid test near me",
+      "thyroid profile test near me",
+      "thyroid profile test garhshankar",
+      "thyroid test at home",
+      "thyroid test lab near me",
+      "thyroid test online booking",
+      "thyroid test home collection garhshankar",
+      "best lab for thyroid test garhshankar",
+    ],
+  },
+
+  overview: {
+    heading: "Thyroid Test in Garhshankar",
+    paragraphs: [
+      "Patients across Garhshankar frequently book a Thyroid Profile (T3, T4, TSH) for unexplained tiredness, weight changes, hair fall, mood shifts or routine thyroid monitoring. At Bhangal Clinical Laboratories & ECG Center, opposite Civil Hospital on Sri Anandpur Sahib Road, a single blood sample covers T3, T4 and TSH for ₹300 (MRP ₹500), with no fasting required for the standalone test.",
+      "Walk into our Garhshankar centre or request free home sample collection across Garhshankar and nearby villages. Samples are processed by a partner laboratory and your digital report arrives within 24 hours on WhatsApp and email. For any other thyroid test your doctor has advised, contact us on WhatsApp or phone (+91 89680-38602).",
+    ],
+    highlights: [
+      "T3, T4 & TSH in One Blood Sample",
+      "Free Home Collection in Garhshankar",
+      "No Fasting Required",
+      "Reports Within 24 Hours",
+      "Digital Delivery on WhatsApp & Email",
+    ],
+  },
+
+  popularTests: {
+    heading: "Thyroid Profile & Related Tests in Garhshankar",
+    test: [
+      "thyroid-profile",
+      "cbc-test",
+      "blood-sugar-test",
+      "lipid-profile",
+      "liver-function-test",
+      "vitamin-d-test",
+      "vitamin-b12-test",
+    ],
+  },
+
+  packages: [
+    "bhangal-basic-profile",
+    "bhangal-basic-profile-plus",
+    "bhangal-advance-full-body-checkup",
+    "bcl-female-4-package",
+  ],
+
+  process: {
+    heading: "How to Get a Thyroid Test in Garhshankar",
+    steps: [
+      {
+        icon: "search",
+        title: "Select Thyroid Profile (T3, T4, TSH)",
+        description:
+          "Book the ₹300 Thyroid Profile on its own or choose a preventive checkup package if advised by your doctor.",
+      },
+      {
+        icon: "calendar",
+        title: "Pick Centre Visit or Home Collection",
+        description:
+          "Call +91 89680-38602, message us on WhatsApp, or submit an online booking request with no advance payment.",
+      },
+      {
+        icon: "lab",
+        title: "Blood Sample Collection",
+        description:
+          "A trained technician collects a blood sample at our centre or your home. Mention any thyroid tablets or biotin supplements you take.",
+      },
+      {
+        icon: "report",
+        title: "Receive Digital Report",
+        description:
+          "Your report is delivered within 24 Hours on WhatsApp and email for follow-up with your doctor.",
+      },
+    ],
+  },
+
+  whyChoose: {
+    features: [
+      {
+        icon: "activity",
+        title: "Complete T3, T4 & TSH Profile",
+        description:
+          "Covers all three core thyroid hormones together in a single blood test at ₹300 (MRP ₹500).",
+      },
+      {
+        icon: "home",
+        title: "Free Garhshankar Home Pickup",
+        description:
+          "Free home blood sample collection is available across all of Garhshankar so elderly and busy patients can avoid queues.",
+      },
+      {
+        icon: "clock",
+        title: "Reports Within 24 Hours",
+        description:
+          "Receive your digital report within 24 Hours via WhatsApp or email, or collect a printed copy at our desk.",
+      },
+      {
+        icon: "check",
+        title: "No Fasting Needed Standalone",
+        description:
+          "No empty stomach is needed for a standalone Thyroid Profile; only follow a package's 10–12 hour fasting rule when booking full-body panels.",
+      },
+      {
+        icon: "award",
+        title: "Partner Laboratory Processing",
+        description:
+          "Samples are collected cleanly by trained technicians and processed by our partner laboratory.",
+      },
+      {
+        icon: "shield",
+        title: "Convenient Opposite Civil Hospital",
+        description:
+          "Easy-to-find diagnostic centre on Sri Anandpur Sahib Road with dedicated morning and daytime hours.",
+      },
+    ],
+  },
+
+  areas: [
+    "Garhshankar City",
+    "Civil Hospital Area",
+    "Sri Anandpur Sahib Road",
+    "Railway Road",
+    "Main Bazaar",
+    "Nawanshahr Road",
+    "Hoshiarpur Road",
+    "Banga Road",
+    "Mahilpur Road",
+    "Saila Khurd",
+    "Binewal",
+    "Denowal Kalan",
+    "Denowal Khurd",
+    "Chak Guru",
+    "Pojewal",
+    "Pandori",
+    "Purhiran",
+    "Chak Singha",
+    "Bharta",
+    "Nearby Villages of Garhshankar",
+  ],
+
+  hubLinks: {
+    heading: "Thyroid Test Resources for Garhshankar Patients",
+    badge: "Garhshankar Central Diagnostics Hub",
+    description:
+      "Review test preparation and normal TSH ranges, compare package rates, or read symptoms and diet information below.",
+    items: [
+      {
+        title: "Thyroid Test Details & Normal Range",
+        subtitle: "T3, T4 & TSH Guide",
+        description:
+          "Check what T3, T4 and TSH measure, typical adult TSH values, timing and preparation.",
+        href: "/tests/thyroid-profile",
+        icon: "FiActivity",
+        badge: "Test Overview",
+        badgeColor: "bg-teal-100 text-teal-700 border-teal-200",
+        btnText: "Explore Test Details",
+        tag: "Test Guide",
+      },
+      {
+        title: "Thyroid Test Price in Garhshankar",
+        subtitle: "₹300 Offer Price & Packages",
+        description:
+          "See the ₹300 Thyroid Profile rate, MRP ₹500 comparison and packages that include T3, T4 and TSH.",
+        href: "/prices/thyroid-test-price-garhshankar",
+        icon: "FiTag",
+        badge: "Price & Packages",
+        badgeColor: "bg-amber-100 text-amber-700 border-amber-200",
+        btnText: "View Price List",
+        tag: "Cost & Rates",
+      },
+      {
+        title: "Hypothyroidism & Thyroid Symptoms Guide",
+        subtitle: "Symptoms, Causes & Diet",
+        description:
+          "Understand hypothyroidism vs hyperthyroidism symptoms, thyroid ke lakshan and treatment basics.",
+        href: "/blogs/thyroid-symptoms-causes-treatment-guide",
+        icon: "FiBookOpen",
+        badge: "Health Article",
+        badgeColor: "bg-blue-100 text-blue-700 border-blue-200",
+        btnText: "Read Full Guide",
+        tag: "Educational",
+      },
+    ],
+  },
+
+  relatedLinks: {
+    heading: "Explore Related Thyroid Pages",
+    links: [
+      {
+        label: "Thyroid Test (T3, T4, TSH) Details",
+        description: "What the test covers, typical adult TSH range, and preparation.",
+        slug: "/tests/thyroid-profile",
+      },
+      {
+        label: "Thyroid Test Price in Garhshankar",
+        description: "Current Thyroid Profile price (₹300) and checkup package comparison.",
+        slug: "/prices/thyroid-test-price-garhshankar",
+      },
+      {
+        label: "Hypothyroidism & Thyroid Symptoms Guide",
+        description: "Warning signs, Hinglish symptom summary, causes and doctor consultation tips.",
+        slug: "/blogs/thyroid-symptoms-causes-treatment-guide",
+      },
+    ],
+  },
+
+  blogs: [
+    "thyroid-symptoms-causes-treatment-guide",
+    "list-of-blood-tests",
+    "full-body-checkup-full-guide",
+  ],
+  services: ["blood-tests", "home-sample-collection"],
+
+  faq: [
+    {
+      question: "Where can I get a thyroid test done in Garhshankar?",
+      answer:
+        "You can get a Thyroid Profile (T3, T4, TSH) at Bhangal Clinical Laboratories & ECG Center, Opposite Civil Hospital, Sri Anandpur Sahib Road, Garhshankar, or by booking free home sample collection.",
+    },
+    {
+      question: "Is home sample collection available for a thyroid test in Garhshankar?",
+      answer:
+        "Yes. Free home sample collection is available across all of Garhshankar. A trained technician collects a standard blood sample at your doorstep — call +91 89680-38602 or message on WhatsApp to schedule a slot.",
+    },
+    {
+      question: "How can I book a thyroid test online or via WhatsApp near me?",
+      answer:
+        "You can book online through our Contact page or send a WhatsApp message to +91 89680-38602 with your name, address in Garhshankar and preferred time. No advance payment is needed, and if your doctor has advised another specific thyroid test, let us know when messaging.",
+    },
+    {
+      question: "What are your Garhshankar centre hours and senior citizen hours?",
+      answer:
+        "Our centre is open Monday to Friday from 7:30 AM to 8:00 PM, Saturday from 8:30 AM to 5:30 PM, and Sunday from 9:00 AM to 4:00 PM. Dedicated elderly hours run Monday to Sunday from 9:00 AM to 5:00 PM.",
+    },
+    {
+      question: "When and how will I receive my thyroid report in Garhshankar?",
+      answer:
+        "Reports are delivered within 24 Hours on WhatsApp and email, or you can collect a printed report from our Garhshankar centre.",
     },
   ],
 

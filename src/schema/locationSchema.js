@@ -2,6 +2,7 @@ import SITE_CONFIG from "@/app/SITE_CONFIG";
 
 export function getLocationSchema(location) {
   const url = `${SITE_CONFIG.url}/locations/${location.slug}`;
+  const imagePath = location.coverImage || location.hero?.image || SITE_CONFIG.ogImage;
 
   const schemas = [
     // Medical Business
@@ -15,7 +16,7 @@ export function getLocationSchema(location) {
 
       url,
 
-      image: `${SITE_CONFIG.url}${location.coverImage}`,
+      ...(imagePath ? { image: `${SITE_CONFIG.url}${imagePath}` } : {}),
 
       description: location.shortDescription,
 

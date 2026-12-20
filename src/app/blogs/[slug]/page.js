@@ -1,4 +1,5 @@
 
+import { notFound } from "next/navigation";
 import { blogs } from "@/app/data/blogs";
 import ReadingProgress from "./components/ReadingProgress";
 import Breadcrumb from "./components/Breadcrumb";

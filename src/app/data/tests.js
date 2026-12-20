@@ -481,133 +481,152 @@ export const tests = [
   organ: "Thyroid",
   sampleType: "Blood",
   parameterCount: 3,
-  fasting: true,
+  fasting: false,
   homeCollection: true,
   popular: true,
   description:
-    "Comprehensive thyroid panel evaluating T3, T4, and TSH levels to screen for hypothyroidism, hyperthyroidism, weight changes, fatigue, and hormonal imbalance.",
+    "Thyroid test (T3, T4, TSH) measures three key hormones from one blood sample to support screening for an underactive or overactive thyroid.",
   price: 300,
   originalPrice: 500,
-  reportTime: "24 hours",
+  reportTime: "24 Hours",
   status: "published",
 
   seo: {
-    title: "Thyroid Profile Test (T3, T4, TSH) - Price & Normal Range | Garhshankar",
+    title: "Thyroid Test (T3, T4, TSH) – Normal Range & Fasting",
+    // 51 chars
     description:
-      "Book Thyroid Profile Test (T3, T4, TSH) in Garhshankar with home collection. Hormone screening with reports within 24 hours.",
+      "Learn what the Thyroid Test (T3, T4, TSH) checks, typical adult TSH range, no-fasting rule, best timing, and reports within 24 hours.",
+    // 133 chars
     keywords: [
-      "thyroid profile test",
-      "thyroid test price garhshankar",
-      "t3 t4 tsh test price",
+      "thyroid test",
+      "thyroid function test",
+      "tsh test",
       "tsh normal range",
-      "hypothyroidism test",
-      "hyperthyroidism blood test",
+      "thyroid profile test",
+      "t3 t4 tsh test",
+      "t3 t4 tsh normal range",
+      "tsh normal range for female",
+      "thyroid test fasting required",
+      "best time to take thyroid test",
     ],
   },
 
   hero: {
     badge: "Home Sample Collection Available",
-    title: "Thyroid Profile Blood Test (T3, T4, TSH)",
+    title: "Thyroid Test (T3, T4, TSH) – Normal Range & Guide",
     description:
-      "Screen for thyroid disorders, unexplained weight changes, and metabolic imbalance with precision hormone immunoassay and reports within 24 hours in Garhshankar.",
+      "Check your T3, T4 and TSH levels from one small blood sample with no fasting needed, free home collection in Garhshankar, and reports within 24 hours.",
     image: "/tests/thyroid.webp",
-    imageAlt: "Thyroid Profile Test - T3 T4 TSH Hormone Blood Test",
-    reportTime: "24 hours",
+    imageAlt: "Thyroid Test - T3, T4 and TSH Hormone Blood Test",
+    reportTime: "24 Hours",
     homeCollection: "Available",
     trustPoints: [
-      "Complete T3, T4 & TSH Trio",
-      "Ultra-Sensitive Hormone Assay",
+      "No Fasting Needed",
+      "T3, T4 & TSH in One Sample",
       "Reports Within 24 Hours",
       "Doorstep Blood Collection",
     ],
-    bookButton: "Book Thyroid Profile",
-    bookingUrl: "/contact",
+    bookButton: "Book Thyroid Test",
+    bookingUrl: "/prices/thyroid-test-price-garhshankar",
     phone: "+918968038602",
   },
 
   quickFacts: {
     sample: "Blood Sample",
-    reportTime: "24 hours",
-    fasting: "Recommended (Morning Sample)",
+    reportTime: "24 Hours",
+    fasting: "Not Required",
     homeCollection: "Available",
-    ageGroup: "Adults, Women & Seniors",
+    ageGroup: "Adults & Children",
   },
 
   whyChooseUs: {
-    title: "Why Choose Our Thyroid Profile Service?",
+    title: "Why Choose Our Thyroid Test Service?",
     description:
-      "Endocrine evaluation with dedicated phlebotomists, partner laboratory processing, and online digital reports.",
+      "Clear T3, T4 and TSH reporting from partner laboratory processing with digital delivery you can share straight away with your doctor.",
     items: [
       {
-        title: "Ultra-Sensitive TSH",
-        description: "Detects subtle thyroid dysfunction before severe symptoms develop.",
+        title: "Complete 3-Hormone Profile",
+        description:
+          "Measures TSH alongside T3 and T4 in one blood draw, giving your doctor fuller context than a single marker.",
       },
       {
-        title: "Morning Home Collection",
-        description: "Convenient doorstep sample pickup at optimal morning peak hormone times.",
+        title: "No Fasting Required",
+        description:
+          "Fasting is not needed for a standalone thyroid test, so you can give your sample at a convenient hour.",
       },
       {
-        title: "Fast Results",
-        description: "Digital reports delivered directly to WhatsApp within 24 hours.",
+        title: "Digital Reports in 24 Hours",
+        description:
+          "Receive your digital PDF report on WhatsApp and email within 24 Hours for timely doctor review.",
       },
       {
-        title: "Affordable Rate",
-        description: "Complete 3-hormone thyroid profile for just ₹300 (regular price ₹500).",
+        title: "Free Garhshankar Home Pickup",
+        description:
+          "Request free home sample collection anywhere in Garhshankar or walk in opposite Civil Hospital.",
       },
     ],
   },
 
   testDetails: {
-    title: "About Thyroid Profile Test (T3, T4, TSH)",
+    title: "About Thyroid Test (T3, T4, TSH)",
     description: [
-      "The thyroid is a butterfly-shaped gland located at the base of your neck that produces hormones controlling metabolism, heart rate, body temperature, and energy expenditure.",
-      "A Thyroid Profile measures Triiodothyronine (T3), Thyroxine (T4), and Thyroid Stimulating Hormone (TSH) to diagnose an underactive thyroid (hypothyroidism) or overactive thyroid (hyperthyroidism).",
+      "The thyroid is a small butterfly-shaped gland at the base of your neck that helps regulate metabolism, heart rate, temperature, digestion and energy levels. A Thyroid Profile (T3, T4, TSH) measures three hormones from a single blood sample: Thyroid Stimulating Hormone (TSH) from the pituitary gland, plus Thyroxine (T4) and Triiodothyronine (T3) made by the thyroid.",
+      "Doctors use T3, T4 and TSH together to evaluate symptoms such as unexplained tiredness, weight change, hair fall, mood shifts, irregular periods or heart palpitations, and to monitor ongoing thyroid treatment. In adults, a typical TSH reference range is about 0.4 to 4.0 mIU/L, though reference limits vary slightly by laboratory, and pregnancy and children have separate ranges interpreted by a doctor. For T3 and T4, always compare your numbers against the reference range printed on your report.",
     ],
     included: [
-      "Total Triiodothyronine (T3)",
-      "Total Thyroxine (T4)",
-      "Thyroid Stimulating Hormone (TSH)",
+      "T3 (Triiodothyronine)",
+      "T4 (Thyroxine)",
+      "TSH (Thyroid Stimulating Hormone)",
     ],
   },
 
   preparation: {
-    title: "Preparation for Thyroid Test",
-    description: "Follow these recommendations for optimal hormonal evaluation.",
+    title: "Preparation Before Thyroid Test",
+    description:
+      "A standalone thyroid profile takes little preparation, though a few practical steps help your doctor interpret the report accurately.",
     items: [
       {
-        title: "Morning Sample Preferred",
-        description: "TSH levels have a diurnal rhythm and are best evaluated between 7:30 AM and 10:00 AM.",
+        title: "Fasting Is Not Required",
+        description:
+          "You do not need an empty stomach for a standalone Thyroid Profile (T3, T4, TSH). Only follow a 10-12 Hours fasting rule if your thyroid test is booked inside a broader health package that includes fasting glucose or lipids.",
       },
       {
-        title: "Thyroid Medication Timing",
-        description: "If you take thyroid hormone replacement pills (like Thyronorm or Eltroxin), consult your doctor on whether to take it before or after blood draw.",
+        title: "Timing for Repeat Tests",
+        description:
+          "Because no fasting is needed, any comfortable time works for an initial check. For repeat monitoring, many doctors prefer taking the blood sample around a similar time of day, so follow your doctor's advice.",
       },
       {
-        title: "Light Fasting",
-        description: "Fasting or a light breakfast without biotin supplements is recommended.",
+        title: "Mention Thyroid Medicines & Biotin",
+        description:
+          "Your doctor decides the timing of any thyroid tablet before a blood test — follow their instructions rather than adjusting medicines yourself. Also tell the collection technician if you take thyroid tablets or biotin (hair and nail) supplements, as biotin can affect certain assay results.",
       },
     ],
   },
 
   bookingProcess: {
     title: "How to Book Your Thyroid Test",
-    description: "Fast and easy booking with Bhangal Clinical Laboratories.",
+    description:
+      "Simple booking at Bhangal Clinical Laboratories & ECG Center with walk-in or home collection.",
     steps: [
       {
-        title: "Select Thyroid Profile",
-        description: "Book online, call +91 89680-38602, or send a WhatsApp message.",
+        title: "Book Thyroid Profile",
+        description:
+          "View pricing and request a slot online, call +91 89680-38602, or message us on WhatsApp.",
       },
       {
-        title: "Morning Blood Draw",
-        description: "Visit our lab opposite Civil Hospital or request home sample collection.",
+        title: "Sample Collection",
+        description:
+          "Visit our Garhshankar centre opposite Civil Hospital or book free home collection across Garhshankar.",
       },
       {
-        title: "Chemiluminescence Assay",
-        description: "Processed at our partner laboratory for TSH, T3, and T4 levels.",
+        title: "Partner Laboratory Processing",
+        description:
+          "Your blood sample is processed at a partner laboratory for T3, T4 and TSH.",
       },
       {
-        title: "Digital Report",
-        description: "Receive your PDF report within 24 hours on WhatsApp and email.",
+        title: "Digital Report Within 24 Hours",
+        description:
+          "Receive your report on WhatsApp and email within 24 Hours and review it with your doctor.",
       },
     ],
   },
@@ -615,56 +634,81 @@ export const tests = [
   pricePreview: {
     title: "Thyroid Profile Price",
     description:
-      "Check affordable pricing for thyroid testing in Garhshankar.",
+      "Check the transparent price for Thyroid Profile (T3, T4, TSH) in Garhshankar and packages that include it.",
     price: 300,
     originalPrice: 500,
-    priceUrl: "/prices/blood-test-price-garhshankar",
+    priceUrl: "/prices/thyroid-test-price-garhshankar",
+    secondaryPriceUrl: "/blogs/thyroid-symptoms-causes-treatment-guide",
+    secondaryPriceLabel: "Read Thyroid Symptoms & Guide",
   },
 
   relatedTests: [
     "cbc-test",
     "blood-sugar-test",
     "lipid-profile",
+    "liver-function-test",
     "vitamin-d-test",
+    "vitamin-b12-test",
   ],
 
   faq: {
     title: "Frequently Asked Questions",
-    description: "Common questions about thyroid testing and hormone levels.",
+    description:
+      "Clear answers about the Thyroid Test (T3, T4, TSH), typical normal ranges, fasting, timing and report delivery.",
     items: [
       {
-        question: "What is the difference between hypothyroidism and hyperthyroidism?",
+        question: "What is a thyroid test, and what do T3, T4 and TSH check?",
         answer:
-          "Hypothyroidism (underactive) occurs when high TSH and low T3/T4 cause fatigue, weight gain, cold sensitivity, and dry skin. Hyperthyroidism (overactive) occurs when low TSH and high T3/T4 cause anxiety, weight loss, and rapid heartbeat.",
+          "A thyroid test is a blood test that checks how well your thyroid gland is working. Our Thyroid Profile (T3, T4, TSH) measures three markers: TSH (the pituitary signal telling the thyroid how active to be), T4, and T3. People sometimes ask about five thyroid tests — along with T3, T4 and TSH, doctors occasionally advise separate tests such as Free T3, Free T4 or antibodies like Anti-TPO depending on symptoms. If your doctor has advised another specific thyroid test, contact us on WhatsApp or phone (+91 89680-38602) before booking.",
       },
       {
-        question: "What is the normal TSH range?",
+        question: "What is the normal TSH range, and how are T3 and T4 read?",
         answer:
-          "Normal adult TSH levels typically range between 0.4 to 4.5 µIU/mL, though reference ranges may slightly vary by age and pregnancy status.",
+          "In non-pregnant adults, a typical TSH reference range is roughly 0.4 to 4.0 mIU/L, though exact cut-offs are lab-dependent and vary slightly by analyser and assay method. Because T3 and T4 units and reference limits also differ between laboratories, always compare all three values against the reference range printed on your report and confirm them with your doctor.",
       },
       {
-        question: "How much is a Thyroid Profile test in Garhshankar?",
+        question: "Does TSH normal range differ for females, by age, or in pregnancy?",
         answer:
-          "The complete 3-hormone Thyroid Profile (T3, T4, TSH) is available for ₹300 (regular price ₹500) at Bhangal Clinical Laboratories with reports within 24 hours.",
+          "Adult reference ranges are generally similar for men and non-pregnant women. However, pregnancy trimesters, infants, children and older adults can have different target ranges, so your obstetrician or physician interprets those numbers alongside your clinical history.",
+      },
+      {
+        question: "What does a high TSH result (such as 9.5) or low TSH mean?",
+        answer:
+          "A single TSH number does not diagnose a condition on its own. Generally, an elevated TSH alongside low or borderline thyroid hormone values suggests an underactive thyroid (hypothyroidism) pattern, while a very low TSH with elevated T3 or T4 suggests an overactive thyroid (hyperthyroidism) pattern. Temporary illness, stress or medicines can also shift TSH, so ask a doctor to evaluate your full T3, T4 and TSH report.",
+      },
+      {
+        question: "Is fasting required for a thyroid test, or should it be on an empty stomach?",
+        answer:
+          "No, fasting is not required for a standalone Thyroid Profile (T3, T4, TSH). You may eat and drink normally before sample collection. Only fast for 10 to 12 hours if you are booking a multi-test health package that requires fasting for tests such as blood sugar or lipid profile.",
+      },
+      {
+        question: "When is the best time to take a thyroid test, and can I take my thyroid tablet before it?",
+        answer:
+          "Because fasting is not needed, a first-time test can be taken at a convenient hour. For repeat monitoring, many doctors prefer taking the sample at a similar time of day, so follow your doctor's advice. Your doctor also decides whether you should take or hold your thyroid tablet before the blood draw — follow their exact instructions, and tell our technician about any thyroid medicines and biotin supplements you take.",
+      },
+      {
+        question: "How long does the thyroid test report take?",
+        answer:
+          "Reports are ready within 24 Hours of sample collection and delivered digitally via WhatsApp and email.",
       },
     ],
   },
 
   cta: {
-    title: "Book Your Thyroid Profile Today",
+    title: "Book Your Thyroid Test Today",
     description:
-      "Assess your metabolism and hormone balance with precision thyroid testing in Garhshankar.",
+      "Clear T3, T4 and TSH screening with no fasting required and digital reports you can review with your doctor.",
     highlights: [
-      "Complete T3 + T4 + TSH",
-      "Home Collection Available",
+      "T3, T4 & TSH Included",
+      "No Fasting Required",
       "Reports Within 24 Hours",
     ],
     price: "300",
     originalPrice: "500",
-    priceText: "Full thyroid hormone profile for only ₹300 (regular price ₹500).",
-    bookingUrl: "/contact",
+    priceText: "Thyroid Profile (T3, T4, TSH) for ₹300 (regular price ₹500).",
+    bookingUrl: "/prices/thyroid-test-price-garhshankar",
     phone: "+918968038602",
-    buttonText: "Book Thyroid Test",
+    buttonText: "View Price & Book",
   },
 },
 {
@@ -1151,6 +1195,23 @@ export const tests = [
     buttonText: "Book Vitamin B12 Test",
   },
 },
+  {
+    slug: "vitamin-d3-b12-combo",
+    name: "Vitamin D3 + B12 Combo",
+    shortName: "D3 + B12 Combo",
+    category: "Vitamin Test",
+    organ: "Bone",
+    sampleType: "Blood",
+    parameterCount: 2,
+    fasting: false,
+    homeCollection: true,
+    popular: false,
+    description:
+      "Combined blood screening for Vitamin D3 (25-OH) and Vitamin B12 levels from a single blood sample.",
+    price: 1500,
+    reportTime: "24 Hours",
+    status: "draft",
+  },
 
   {
     slug: "peripheral-blood-film",
@@ -1443,7 +1504,7 @@ export const tests = [
     "lipid-profile",
     "kidney-function-test",
     "liver-function-test",
-    "thyroid-profile-test",
+    "thyroid-profile",
     "urine-examination",
   ],
  
