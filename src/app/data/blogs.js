@@ -4302,4 +4302,486 @@ seo: {
     features: ["No Fasting Needed", "T3, T4 & TSH Included", "Free Home Collection", "Reports Within 24 Hours"],
   },
 },
+{
+  id: 12,
+  slug: "normal-cholesterol-level-symptoms-diet-guide",
+  title: "Normal Cholesterol Level: Chart by Age, High Cholesterol Symptoms, Diet & Treatment",
+  excerpt:
+    "Normal cholesterol level chart for men and women, HDL, LDL and triglyceride ranges, high cholesterol symptoms, causes, diet and treatment overview.",
+  quickDefinition:
+    "Cholesterol is a waxy fat your body needs in small amounts. A lipid profile blood test measures total cholesterol, HDL (good), LDL (bad) and triglycerides. For most adults, total cholesterol below 200 mg/dL, LDL below 100 mg/dL and triglycerides below 150 mg/dL are considered desirable. High cholesterol usually causes no symptoms, so testing is the only way to know your numbers.",
+  topCta: {
+    note: "Lipid profile with free home sample collection across Garhshankar. ECG is done at our centre opposite Civil Hospital.",
+    links: [
+      { label: "Lipid Profile Test Details", href: "/tests/lipid-profile" },
+      { label: "Check Lipid Profile Price", href: "/prices/lipid-profile-test-price-garhshankar" },
+      { label: "Lipid Profile Test in Garhshankar", href: "/locations/lipid-profile-test-in-garhshankar" },
+      { label: "ECG Test in Garhshankar", href: "/locations/ecg-test-in-garhshankar" },
+    ],
+  },
+  category: "Health Tips",
+  author: {
+    name: "Bhangal Lab",
+    image: "/team/author.jpg",
+  },
+  publishedAt: "December 27, 2026",
+  updatedAt: "2026-12-27",
+  readingTime: "11 min read",
+  coverImage: "/blogs/normal-cholesterol-level-symptoms-diet-guide/cover.webp",
+  featured: false,
+
+  relatedPackages: [
+    "bcl-med-health-pro-package",
+    "bhangal-basic-profile",
+    "bhangal-diabetic-profile",
+    "bhangal-advance-full-body-checkup",
+    "bhangal-senior-citizen-profile",
+  ],
+  relatedTests: [
+    "lipid-profile",
+    "blood-sugar-test",
+    "thyroid-profile",
+    "liver-function-test",
+    "cbc-test",
+    "kidney-function-test",
+  ],
+
+  seo: {
+    title: "Normal Cholesterol Level: Chart, Symptoms, Causes & Diet",
+    // 56 chars
+    description:
+      "Normal cholesterol level chart for men and women, HDL, LDL and triglyceride ranges, high cholesterol symptoms, causes, diet and when to test.",
+    // 141 chars
+    keywords: [
+      "normal cholesterol level",
+      "normal cholesterol level for female",
+      "normal cholesterol level for male",
+      "total cholesterol normal range",
+      "hdl cholesterol normal range",
+      "ldl cholesterol normal range",
+      "triglycerides normal range",
+      "high cholesterol symptoms",
+      "high cholesterol diet",
+      "how to reduce cholesterol naturally",
+      "cholesterol ke lakshan",
+    ],
+  },
+
+  quickInfo: [
+    { label: "You Will Learn", value: "Cholesterol Chart, Symptoms & Diet", icon: "activity" },
+    { label: "Reading Time", value: "11 Minutes", icon: "clock" },
+    { label: "Suitable For", value: "Adults & Seniors", icon: "users" },
+    { label: "Symptoms", value: "Usually None; Found by Blood Test", icon: "heart" },
+    { label: "Recommended Test", value: "Lipid Profile", icon: "test" },
+    { label: "Fasting", value: "10-12 Hours Advised", icon: "file" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
+    { label: "Price", value: `₹${getTestPrice("lipid-profile")}`, icon: "price" },
+    { label: "Home Collection", value: "Free in Garhshankar", icon: "home" },
+  ],
+
+  tags: ["Cholesterol", "Lipid Profile", "Heart Health", "Triglycerides", "Preventive Healthcare"],
+
+  content: [
+    {
+      type: "paragraph",
+      text: "Many patients ask us the same thing when a report comes back: 'My cholesterol is 210, is that high?' Others come in after a relative's heart attack, or with a doctor's note to check their lipid profile. Cholesterol is easy to ignore because high levels rarely cause symptoms, so the number on a blood report is often the first and only warning. This guide explains what the numbers mean, the normal ranges for men and women, what usually raises cholesterol, and what helps bring it down.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Is Cholesterol, and Why Do HDL, LDL and Triglycerides Matter?",
+    },
+    {
+      type: "paragraph",
+      text: "Cholesterol is a waxy fat your liver makes and your body uses to build cells and hormones. It travels in your blood on carriers called lipoproteins. LDL carries cholesterol to the arteries, where too much can build up and narrow them, so it is called bad cholesterol. HDL carries cholesterol back to the liver, so it is called good cholesterol. Triglycerides are another type of blood fat, and high levels along with low HDL raise heart and stroke risk. A lipid profile measures all of these together.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Normal Cholesterol Level Chart for Adults",
+    },
+    {
+      type: "paragraph",
+      text: "Results are reported in mg/dL, and some labs use mmol/L. To convert cholesterol from mg/dL to mmol/L, multiply by 0.0259, and for triglycerides multiply by 0.0113. Ranges vary slightly between labs and guidelines, so compare your result with the range printed on your own report.",
+    },
+    {
+      type: "table",
+      title: "Cholesterol, HDL, LDL and Triglyceride Normal Range",
+      headers: ["Marker", "Level (mg/dL)", "Level (mmol/L, approx.)", "Category"],
+      rows: [
+        ["Total cholesterol", "Below 200", "Below 5.2", "Desirable"],
+        ["Total cholesterol", "200 - 239", "5.2 - 6.2", "Borderline high"],
+        ["Total cholesterol", "240 or above", "6.2 or above", "High"],
+        ["LDL cholesterol (bad)", "Below 100", "Below 2.6", "Optimal"],
+        ["LDL cholesterol (bad)", "100 - 129", "2.6 - 3.3", "Near optimal"],
+        ["LDL cholesterol (bad)", "130 - 159", "3.4 - 4.1", "Borderline high"],
+        ["LDL cholesterol (bad)", "160 - 189", "4.1 - 4.9", "High"],
+        ["LDL cholesterol (bad)", "190 or above", "4.9 or above", "Very high"],
+        ["HDL cholesterol (good)", "Below 40 in men, below 50 in women", "Below 1.0 in men, below 1.3 in women", "Low (higher risk)"],
+        ["HDL cholesterol (good)", "60 or above", "1.6 or above", "High (protective)"],
+        ["Triglycerides", "Below 150", "Below 1.7", "Normal"],
+        ["Triglycerides", "150 - 199", "1.7 - 2.2", "Borderline high"],
+        ["Triglycerides", "200 - 499", "2.3 - 5.6", "High"],
+        ["Triglycerides", "500 or above", "5.6 or above", "Very high"],
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Normal Cholesterol Level for Females, Males and by Age",
+    },
+    {
+      type: "table",
+      title: "Cholesterol Targets by Gender and Age",
+      headers: ["Group", "Total Cholesterol", "LDL", "HDL Is Low If Below"],
+      rows: [
+        ["Adult men (20 and above)", "Below 200 mg/dL", "Below 100 mg/dL", "40 mg/dL"],
+        ["Adult women (20 and above)", "Below 200 mg/dL", "Below 100 mg/dL", "50 mg/dL"],
+        ["Children and teens (up to 19)", "Below 170 mg/dL", "Below 110 mg/dL", "Interpreted by a paediatrician"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "The total cholesterol and LDL targets are the same for men and women, and the main difference is the HDL cut-off. Women often see cholesterol, especially LDL, rise after menopause. In older adults the thresholds stay similar, but your doctor may set a stricter or more relaxed target depending on your overall health. If you have diabetes, heart disease or a stroke history, the LDL target is usually lower.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "TC/HDL Ratio and VLDL: What the Extra Numbers Mean",
+    },
+    {
+      type: "paragraph",
+      text: "The TC/HDL ratio is your total cholesterol divided by your HDL. A lower ratio is better, and below 5 is generally considered desirable, with about 3.5 or lower being better still. VLDL is another carrier of fat, and it is usually calculated as triglycerides divided by 5. A typical VLDL range is about 2 to 30 mg/dL.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Is 200 High? Reading Common Numbers",
+    },
+    {
+      type: "list",
+      items: [
+        "Total cholesterol of 200 mg/dL sits at the upper limit of desirable, and 200 to 239 is borderline high, so it is worth discussing diet and repeat testing with your doctor.",
+        "LDL of 130 mg/dL is borderline high for most adults, and the target may be lower if you have diabetes or heart disease.",
+        "Triglycerides of 200 mg/dL fall in the high range and are worth acting on.",
+        "HDL below 40 mg/dL in men or below 50 mg/dL in women is considered low and raises risk.",
+      ],
+    },
+    {
+      type: "interlinking",
+      title: "Check Your Numbers in Garhshankar",
+      description: "A lipid profile gives all of these values from one blood sample, with reports within 24 hours.",
+      items: [
+        {
+          title: "Lipid Profile Test Details",
+          description: "See what the panel measures, the fasting rule and how to prepare.",
+          href: "/tests/lipid-profile",
+        },
+        {
+          title: "Lipid Profile Test Price in Garhshankar",
+          description: "Check the price and checkup packages that include a lipid profile.",
+          href: "/prices/lipid-profile-test-price-garhshankar",
+        },
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "High Cholesterol Symptoms: Why There Are Usually None",
+    },
+    {
+      type: "paragraph",
+      text: "High cholesterol usually causes no symptoms. You can feel completely well while fat deposits slowly build in your arteries, which is why people are often surprised by a heart problem. Yellowish patches around the eyelids or lumps on the tendons can appear with very high or inherited cholesterol, but most people with high cholesterol never see them. Very high triglycerides, usually 500 mg/dL or more, can inflame the pancreas and cause severe upper abdominal pain.",
+    },
+    {
+      type: "tip",
+      title: "When to Seek Urgent Care",
+      text: "Chest pain or pressure, pain spreading to the arm, jaw or back, sudden breathlessness, sweating, or sudden weakness on one side of the body needs emergency care at the nearest hospital. Do not wait for a blood test.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Cholesterol Ke Lakshan Aur Kam Karne Ke Upay (Hinglish Summary)",
+    },
+    {
+      type: "list",
+      items: [
+        "Zyadatar logon mein high cholesterol ke koi lakshan nahi hote, isliye sirf blood test se pata chalta hai",
+        "Seene mein dard, bhaaripan ya dabav ho to turant doctor ya hospital dikhayein",
+        "Chalne par saans phoolna ya jaldi thak jaana",
+        "Aankhon ke aas-paas peele dhabbe (bahut zyada ya family wale cholesterol mein)",
+        "Bahut zyada triglycerides hone par pet ke upar tez dard, turant hospital jayein",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Cholesterol kam karne ke upay: tala-bhuna aur bakery ka khana kam karein, oats, dal, sabziyan aur phal badhayein, roz kam se kam 30 minute chalein, wazan kabu mein rakhein, sigarette aur sharab se bachein, aur doctor ki salah se samay-samay par lipid profile karwayein.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Causes of High Cholesterol, High Triglycerides and Low HDL",
+    },
+    {
+      type: "table",
+      title: "Common Causes",
+      headers: ["Problem", "Common Causes"],
+      rows: [
+        ["High LDL cholesterol", "Diet rich in saturated and trans fats, being overweight, little exercise, family history (inherited cholesterol), an underactive thyroid, diabetes, kidney disease, some medicines, ageing and menopause"],
+        ["High triglycerides", "Too much sugar and refined carbohydrates, alcohol, being overweight, uncontrolled diabetes, an underactive thyroid, some medicines"],
+        ["Low HDL cholesterol", "Smoking, little physical activity, excess weight, type 2 diabetes"],
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Who Should Get a Lipid Profile, and How Often?",
+    },
+    {
+      type: "table",
+      title: "Suggested Testing Frequency",
+      headers: ["Group", "Suggested Testing"],
+      rows: [
+        ["Adults with no risk factors", "A baseline in your 20s, then every few years as your doctor advises"],
+        ["Adults 40 and above", "Roughly once a year, or as your doctor advises"],
+        ["Diabetes, high blood pressure, heart disease, smokers, overweight, family history", "Every 6 to 12 months, or as your doctor advises"],
+        ["People starting or changing cholesterol treatment", "A few weeks to a few months after the change, then as advised"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: `At our centre the lipid profile test is ₹${getTestPrice("lipid-profile")}, with free home sample collection across Garhshankar. We advise a 10 to 12 hour fast before the sample, with plain water allowed. Reports arrive within 24 hours on WhatsApp and email.`,
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "How to Reduce Cholesterol Naturally",
+    },
+    {
+      type: "list",
+      items: [
+        "Cut back on fried snacks, bakery items, vanaspati and fatty or processed meats, which are rich in saturated and trans fats",
+        "Eat more fibre from oats, dals, beans, vegetables and fruit, which helps lower LDL",
+        "Choose unsaturated fats in small amounts, such as nuts and seeds, over ghee, butter and cream",
+        "Be active for about 30 minutes on most days, such as brisk walking or cycling",
+        "Reach and keep a healthy weight, as even modest weight loss can improve triglycerides and LDL",
+        "Stop smoking and limit alcohol, since smoking lowers HDL and alcohol raises triglycerides",
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "High Cholesterol Diet: What to Eat More and Limit",
+    },
+    {
+      type: "table",
+      title: "Foods to Eat More vs Limit",
+      headers: ["Eat More", "Limit or Avoid"],
+      rows: [
+        ["Oats, barley and whole grains", "Fried snacks such as samosa, pakora and chips"],
+        ["Dals, chana, rajma and other beans", "Vanaspati and bakery items with trans fats, such as biscuits and puffs"],
+        ["Fruits and vegetables, especially high-fibre ones", "Excess ghee, butter, cream and rich, full-fat sweets"],
+        ["A small handful of nuts and seeds", "Fatty and processed meats"],
+        ["Fish such as sardines and mackerel, if you eat fish", "Sugary drinks and sweets, which raise triglycerides"],
+        ["Cooking oils with unsaturated fats, in small amounts", "Alcohol, which raises triglycerides"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Diet changes help, but they do not replace medicine when a doctor prescribes it. If you already take cholesterol tablets, keep taking them as advised and discuss any major diet change with your doctor.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "High Cholesterol Treatment: What Doctors Usually Advise",
+    },
+    {
+      type: "paragraph",
+      text: "Treatment depends on your numbers and your overall risk, not on cholesterol alone. Doctors usually start with diet, exercise and weight changes. If your risk is high, or lifestyle changes are not enough, they may prescribe cholesterol-lowering medicine, most commonly statins. Your doctor chooses the medicine, dose and duration, so never start, stop or change them on your own. A repeat lipid profile shows whether the plan is working.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Cholesterol, Heart Attack Risk and the Tests That Go With It",
+    },
+    {
+      type: "paragraph",
+      text: "A lipid profile estimates your risk of fat building up in the arteries, but it cannot show an existing blockage. If you have chest discomfort, breathlessness or palpitations, doctors often add an ECG, and may advise further heart tests. Because an underactive thyroid and diabetes can also push cholesterol and triglycerides up, doctors often check thyroid and blood sugar along with a lipid profile.",
+    },
+    {
+      type: "interlinking",
+      title: "Related Tests in Garhshankar",
+      description: "Tests doctors often advise alongside a lipid profile.",
+      items: [
+        {
+          title: "ECG Test in Garhshankar",
+          description: "A 12-lead ECG at our centre to check heart rhythm.",
+          href: "/locations/ecg-test-in-garhshankar",
+        },
+        {
+          title: "Thyroid Test (T3, T4, TSH)",
+          description: "Check thyroid function, which can affect cholesterol.",
+          href: "/tests/thyroid-profile",
+        },
+        {
+          title: "Blood Sugar & HbA1c Test",
+          description: "Diabetes often goes with high triglycerides and low HDL.",
+          href: "/tests/blood-sugar-test",
+        },
+        {
+          title: "Full Body Checkup Packages",
+          description: "Packages that include a lipid profile with other organ tests.",
+          href: "/prices/full-body-checkup-price-garhshankar",
+        },
+      ],
+    },
+    {
+      type: "success",
+      title: "Key Takeaway",
+      text: "High cholesterol is silent, so the lipid profile is how you find it. Know your total cholesterol, HDL, LDL and triglycerides, bring them into range with diet, activity and your doctor's treatment, and repeat the test to confirm that it is working.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Book Your Lipid Profile Test",
+    },
+    {
+      type: "paragraph",
+      text: "Bhangal Clinical Laboratories & ECG Center is located opposite Civil Hospital on Sri Anandpur Sahib Road, Garhshankar, Hoshiarpur district, Punjab. We are open Monday to Friday 7:30 AM to 8:00 PM, Saturday 8:30 AM to 5:30 PM, and Sunday 9:00 AM to 4:00 PM (with dedicated hours for the elderly from 9:00 AM to 5:00 PM daily). Walk in, call ahead, or book a home sample collection.",
+    },
+    {
+      type: "interlinking",
+      title: "Areas We Serve",
+      description: "We provide home sample collection and diagnostic services across the following locations.",
+      items: [
+        {
+          title: "Garhshankar",
+          description: "Lipid profile test and free home sample collection.",
+          href: "/locations/lipid-profile-test-in-garhshankar",
+        },
+        { title: "Hoshiarpur", description: "Diagnostic laboratory services." },
+        { title: "Nawanshahr", description: "Health checkups and pathology tests." },
+      ],
+    },
+    {
+      type: "references",
+      items: [
+        {
+          title: "High Cholesterol",
+          publisher: "NHS UK",
+          url: "https://www.nhs.uk/conditions/high-cholesterol/",
+        },
+        {
+          title: "Blood Cholesterol",
+          publisher: "National Heart, Lung, and Blood Institute (NIH)",
+          url: "https://www.nhlbi.nih.gov/health/blood-cholesterol",
+        },
+        {
+          title: "Cholesterol",
+          publisher: "MedlinePlus",
+          url: "https://medlineplus.gov/cholesterol.html",
+        },
+      ],
+    },
+  ],
+
+  faq: [
+    {
+      question: "What is a normal cholesterol level?",
+      answer:
+        "For most adults, total cholesterol below 200 mg/dL, LDL below 100 mg/dL, triglycerides below 150 mg/dL and HDL of 40 mg/dL or more in men and 50 mg/dL or more in women are considered healthy targets. Always compare with the range printed on your own report.",
+    },
+    {
+      question: "What is the normal cholesterol level for females and males?",
+      answer:
+        "Total cholesterol and LDL targets are the same for both, below 200 mg/dL and below 100 mg/dL. The difference is HDL, which is considered low below 40 mg/dL in men and below 50 mg/dL in women.",
+    },
+    {
+      question: "What is the normal cholesterol level by age?",
+      answer:
+        "For adults the targets stay similar across ages. Children and teens usually have lower targets, with total cholesterol below 170 mg/dL and LDL below 110 mg/dL. Your doctor may personalise targets for older adults or people with other conditions.",
+    },
+    {
+      question: "Is a cholesterol of 200 high or normal?",
+      answer:
+        "200 mg/dL is the upper limit of desirable. Values from 200 to 239 are borderline high, so it is worth reviewing diet and repeating the test with your doctor.",
+    },
+    {
+      question: "Is LDL 130 high?",
+      answer:
+        "LDL of 130 to 159 mg/dL is borderline high for most adults. If you have diabetes or heart disease, your doctor may want a lower LDL.",
+    },
+    {
+      question: "Are triglycerides of 200 high?",
+      answer:
+        "Yes. 200 to 499 mg/dL is in the high range. Cutting sugar, refined carbohydrates and alcohol usually helps, and your doctor will advise on treatment.",
+    },
+    {
+      question: "What is a worrying cholesterol level?",
+      answer:
+        "Total cholesterol of 240 mg/dL or above, LDL of 160 mg/dL or above, and triglycerides of 500 mg/dL or above are considered high or very high and need a doctor's review. Any level matters more if you already have diabetes or heart disease.",
+    },
+    {
+      question: "What are the symptoms of high cholesterol?",
+      answer:
+        "Usually there are none. It is found by a blood test. Chest pain, breathlessness or sudden weakness are signs of a possible heart or stroke problem and need urgent care.",
+    },
+    {
+      question: "What are the symptoms of high triglycerides?",
+      answer:
+        "Mild or moderate levels usually cause no symptoms. Very high levels, around 500 mg/dL or more, can inflame the pancreas and cause severe upper abdominal pain, which needs urgent medical care.",
+    },
+    {
+      question: "What causes high LDL and low HDL?",
+      answer:
+        "High LDL is linked to a diet high in saturated and trans fats, excess weight, inactivity, family history, diabetes, an underactive thyroid and some medicines. Low HDL is linked to smoking, inactivity, excess weight and type 2 diabetes.",
+    },
+    {
+      question: "How can I reduce cholesterol naturally?",
+      answer:
+        "Eat more fibre from oats, dals, vegetables and fruit, cut back on fried food, bakery items, vanaspati and sweets, stay active for about 30 minutes most days, lose excess weight, stop smoking and limit alcohol. If your doctor has prescribed medicine, keep taking it as advised.",
+    },
+    {
+      question: "Which diet is best for high cholesterol?",
+      answer:
+        "A diet rich in whole grains, dals, vegetables, fruit, nuts and fish, with little fried food, bakery items, ghee, butter and sugar, supports healthier cholesterol. Foods alone do not replace prescribed medicine.",
+    },
+    {
+      question: "How is high cholesterol treated?",
+      answer:
+        "Doctors usually start with diet, exercise and weight management, and add cholesterol-lowering medicine such as statins when risk is high or lifestyle changes are not enough. The medicine, dose and duration are decided by your doctor.",
+    },
+    {
+      question: "Can high cholesterol cause a heart attack?",
+      answer:
+        "Over time, high LDL cholesterol can build up in artery walls and narrow them, which raises the risk of a heart attack or stroke. Keeping cholesterol in range, together with blood pressure and blood sugar, lowers that risk.",
+    },
+    {
+      question: "How often should I get a lipid profile?",
+      answer:
+        "Adults with no risk factors are often tested every few years, while people with diabetes, high blood pressure, heart disease or a family history are usually tested every 6 to 12 months. Your doctor will advise the right interval for you.",
+    },
+    {
+      question: "What is the TC/HDL ratio?",
+      answer:
+        "It is your total cholesterol divided by your HDL. A lower ratio is better, and below 5 is generally considered desirable.",
+    },
+  ],
+
+  cta: {
+    title: "Book Your Lipid Profile Test Today",
+    description:
+      "Looking for a lipid profile test in Garhshankar? Book with free home sample collection, clear pricing and reports within 24 hours.",
+    serviceName: "Lipid Profile Test",
+    serviceLink: "/tests/lipid-profile",
+    bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Lipid%20Profile%20test.%20Please%20share%20the%20available%20slots.`,
+    whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Lipid%20Profile%20test.`,
+    features: [
+      "5-Parameter Lipid Panel",
+      "Free Home Collection",
+      "Reports Within 24 Hours",
+      "ECG at the Same Centre",
+    ],
+  },
+},
 ];

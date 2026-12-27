@@ -2806,6 +2806,279 @@ homeCollection:false,
   hours: "Monday – Friday: 7:30 AM – 8:00 PM | Saturday: 8:30 AM – 5:30 PM | Sunday: 9:00 AM – 4:00 PM",
   elderlyHours: "Monday – Sunday: 9:00 AM – 5:00 PM",
 },
+{
+  id: 12,
+  slug: "lipid-profile-test-in-garhshankar",
+  city: "Garhshankar",
+  homeCollection: true,
+  state: "Punjab",
+  title: "Lipid Profile Test in Garhshankar",
+  shortDescription:
+    "Book a lipid profile (cholesterol) test in Garhshankar at Bhangal Clinical Laboratories & ECG Center with free home collection, early centre hours for fasting samples and reports within 24 hours.",
+
+  seo: {
+    title: "Lipid Profile Test in Garhshankar | Home Collection",
+    // 51 chars
+    description:
+      "Book a lipid profile (cholesterol) test in Garhshankar at Bhangal Clinical Laboratories with free home collection and reports within 24 hours.",
+    // 142 chars
+    keywords: [
+      "lipid profile test in garhshankar",
+      "lipid profile test garhshankar",
+      "cholesterol test garhshankar",
+      "lipid profile test near me",
+      "cholesterol test near me",
+      "lipid profile test at home",
+      "lipid profile test home collection garhshankar",
+      "lipid profile test lab near me",
+      "best lab for lipid profile test garhshankar",
+      "lipid profile test hoshiarpur",
+    ],
+  },
+
+  overview: {
+    heading: "Lipid Profile Test in Garhshankar",
+    paragraphs: [
+      "High cholesterol usually causes no symptoms, so many people in Garhshankar find out only when a routine checkup, a doctor or a family history of heart disease prompts a test. Bhangal Clinical Laboratories & ECG Center, opposite Civil Hospital on Sri Anandpur Sahib Road, reports total cholesterol, HDL, LDL, VLDL and triglycerides from one blood sample for ₹450.",
+      "A 10 to 12 hour fast gives the most reliable result, and our centre opens from 7:30 AM on weekdays, so an early fasting sample is easy to plan. Prefer to stay home? Free home sample collection is available across Garhshankar and nearby villages, so call to confirm a morning slot. Reports arrive within 24 hours, and because ECG is done at the same centre, you can check your heart rhythm in the same visit.",
+    ],
+    highlights: [
+      "5-Parameter Lipid Panel in One Sample",
+      "Free Home Collection in Garhshankar",
+      "Early Centre Hours for Fasting Samples",
+      "ECG Available at the Same Centre",
+      "Reports Within 24 Hours",
+    ],
+  },
+
+  popularTests: {
+    heading: "Lipid Profile & Heart-Health Tests in Garhshankar",
+    test: [
+      "lipid-profile",
+      "blood-sugar-test",
+      "thyroid-profile",
+      "liver-function-test",
+      "cbc-test",
+      "kidney-function-test",
+      "vitamin-d-test",
+    ],
+  },
+
+  packages: [
+    "bcl-med-health-pro-package",
+    "bhangal-basic-profile",
+    "bhangal-diabetic-profile",
+    "bhangal-advance-full-body-checkup",
+  ],
+
+  process: {
+    heading: "How to Get a Lipid Profile Test in Garhshankar",
+    steps: [
+      {
+        icon: "search",
+        title: "Choose Your Test",
+        description:
+          "Book the ₹450 lipid profile on its own, or pick a checkup package that includes it.",
+      },
+      {
+        icon: "calendar",
+        title: "Book a Morning Slot",
+        description:
+          "Call +91 89680-38602 or message us on WhatsApp and choose a centre visit or free home collection.",
+      },
+      {
+        icon: "lab",
+        title: "Fast 10 to 12 Hours",
+        description:
+          "Have only plain water after dinner. A trained technician then collects a blood sample at our centre or your home.",
+      },
+      {
+        icon: "report",
+        title: "Receive Your Report",
+        description:
+          "Your digital report arrives within 24 hours on WhatsApp and email for review with your doctor.",
+      },
+    ],
+  },
+
+  whyChoose: {
+    features: [
+      {
+        icon: "activity",
+        title: "Complete Lipid Breakdown",
+        description:
+          "Total cholesterol, HDL, LDL, VLDL and triglycerides are reported together in one panel.",
+      },
+      {
+        icon: "clock",
+        title: "Fasting-Friendly Timings",
+        description:
+          "The centre opens at 7:30 AM Monday to Friday, which suits people who have fasted overnight.",
+      },
+      {
+        icon: "home",
+        title: "Free Home Collection",
+        description:
+          "Skip the trip while fasting. A technician can collect the sample at your home across Garhshankar.",
+      },
+      {
+        icon: "check",
+        title: "Reports Within 24 Hours",
+        description:
+          "Digital reports are delivered on WhatsApp and email within 24 hours.",
+      },
+      {
+        icon: "award",
+        title: "ECG at the Same Centre",
+        description:
+          "Add a 12-lead ECG to the same visit if your doctor has advised a heart rhythm check.",
+      },
+      {
+        icon: "shield",
+        title: "Partner Laboratory Processing",
+        description:
+          "Samples are collected cleanly by trained staff and processed by a partner laboratory.",
+      },
+    ],
+  },
+
+  areas: [
+    "Garhshankar City",
+    "Civil Hospital Area",
+    "Sri Anandpur Sahib Road",
+    "Railway Road",
+    "Main Bazaar",
+    "Nawanshahr Road",
+    "Hoshiarpur Road",
+    "Banga Road",
+    "Mahilpur Road",
+    "Saila Khurd",
+    "Binewal",
+    "Denowal Kalan",
+    "Denowal Khurd",
+    "Chak Guru",
+    "Pojewal",
+    "Pandori",
+    "Purhiran",
+    "Chak Singha",
+    "Bharta",
+    "Nearby Villages of Garhshankar",
+  ],
+
+  hubLinks: {
+    heading: "Cholesterol & Lipid Profile Resources for Garhshankar Patients",
+    badge: "Garhshankar Central Diagnostics Hub",
+    description:
+      "Understand the test and its fasting rule, compare prices and packages, or read about cholesterol levels, symptoms and diet.",
+    items: [
+      {
+        title: "Lipid Profile Test Details & Normal Range",
+        subtitle: "Test Guide",
+        description:
+          "See what the test measures, the 10-12 hours fasting rule, normal ranges and report timing.",
+        href: "/tests/lipid-profile",
+        icon: "FiActivity",
+        badge: "Test Overview",
+        badgeColor: "bg-teal-100 text-teal-700 border-teal-200",
+        btnText: "Explore Test Details",
+        tag: "Test Guide",
+      },
+      {
+        title: "Lipid Profile Test Price in Garhshankar",
+        subtitle: "₹450 Price & Package List",
+        description:
+          "Check the lipid profile price and the checkup packages that include it.",
+        href: "/prices/lipid-profile-test-price-garhshankar",
+        icon: "FiTag",
+        badge: "Price & Packages",
+        badgeColor: "bg-amber-100 text-amber-700 border-amber-200",
+        btnText: "View Price List",
+        tag: "Cost & Rates",
+      },
+      {
+        title: "Normal Cholesterol Level Guide",
+        subtitle: "Chart, Symptoms, Causes & Diet",
+        description:
+          "Cholesterol, HDL, LDL and triglyceride ranges by gender and age, plus diet and treatment basics.",
+        href: "/blogs/normal-cholesterol-level-symptoms-diet-guide",
+        icon: "FiBookOpen",
+        badge: "Health Article",
+        badgeColor: "bg-blue-100 text-blue-700 border-blue-200",
+        btnText: "Read Full Guide",
+        tag: "Educational",
+      },
+    ],
+  },
+
+  relatedLinks: {
+    heading: "Explore Related Lipid Profile Pages",
+    links: [
+      {
+        label: "Lipid Profile Test Details",
+        description: "What the panel measures, fasting rule and report timing.",
+        slug: "/tests/lipid-profile",
+      },
+      {
+        label: "Lipid Profile Test Price in Garhshankar",
+        description: "Current price and checkup packages that include a lipid profile.",
+        slug: "/prices/lipid-profile-test-price-garhshankar",
+      },
+      {
+        label: "Normal Cholesterol Level Guide",
+        description: "Cholesterol chart, symptoms, causes, diet and when to test.",
+        slug: "/blogs/normal-cholesterol-level-symptoms-diet-guide",
+      },
+    ],
+  },
+
+  blogs: [
+    "normal-cholesterol-level-symptoms-diet-guide",
+    "ecg-test-full-guide",
+    "full-body-checkup-full-guide",
+  ],
+  services: ["blood-tests", "home-sample-collection", "ecg-test"],
+
+  faq: [
+    {
+      question: "Where can I get a lipid profile test in Garhshankar?",
+      answer:
+        "You can get a lipid profile (cholesterol test) at Bhangal Clinical Laboratories & ECG Center, Opposite Civil Hospital, Sri Anandpur Sahib Road, Garhshankar, or book free home sample collection.",
+    },
+    {
+      question: "Is home sample collection available for a lipid profile in Garhshankar?",
+      answer:
+        "Yes. Free home sample collection is available across Garhshankar and nearby villages. Because the test needs fasting, please call +91 89680-38602 or message on WhatsApp to confirm a morning slot.",
+    },
+    {
+      question: "Do I need to fast before a lipid profile, and can I drink water?",
+      answer:
+        "We advise a fast of 10 to 12 hours, usually overnight. Plain water is allowed, but avoid food, tea, coffee, juice and alcohol during the fast. If your doctor has told you a non-fasting test is acceptable, follow their instruction and tell us when booking.",
+    },
+    {
+      question: "How much does a lipid profile test cost in Garhshankar?",
+      answer:
+        "The lipid profile is ₹450, with free home sample collection available. See our price page for checkup packages that include it.",
+    },
+    {
+      question: "How soon will I get my lipid profile report?",
+      answer:
+        "Reports are delivered within 24 hours on WhatsApp and email, or you can collect a printed copy from our centre.",
+    },
+    {
+      question: "Can I get an ECG and a lipid profile on the same visit?",
+      answer:
+        "Yes. The ECG is done at our centre opposite Civil Hospital and needs no fasting, so you can have it on the same visit as your fasting blood sample. The two tests are priced separately.",
+    },
+    {
+      question: "What are your centre hours and senior citizen hours?",
+      answer:
+        "Our centre is open Monday to Friday from 7:30 AM to 8:00 PM, Saturday from 8:30 AM to 5:30 PM, and Sunday from 9:00 AM to 4:00 PM. Dedicated elderly hours run Monday to Sunday from 9:00 AM to 5:00 PM.",
+    },
+  ],
+
+  hours: "Monday – Friday: 7:30 AM – 8:00 PM | Saturday: 8:30 AM – 5:30 PM | Sunday: 9:00 AM – 4:00 PM",
+  elderlyHours: "Monday – Sunday: 9:00 AM – 5:00 PM",
+},
 
 ];
 

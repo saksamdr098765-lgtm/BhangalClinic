@@ -1937,6 +1937,239 @@ priceList: {
     ],
   },
 },
+{
+  slug: "lipid-profile-test-price-garhshankar",
+  seo: {
+    title: `Lipid Profile Test Price in Garhshankar – ₹${getTestPrice("lipid-profile")}`,
+    // 46 chars
+    description:
+      `Lipid profile (cholesterol) test price in Garhshankar is ₹${getTestPrice("lipid-profile")}. Free home collection, reports within 24 hours and a price list with checkup packages.`,
+    // 148 chars
+    keywords: [
+      "lipid profile test price",
+      "lipid profile test cost",
+      "lipid profile blood test price",
+      "cholesterol test price",
+      "lipid profile test price list",
+      "lipid profile test package",
+      "lipid profile test price garhshankar",
+      "cholesterol test price garhshankar",
+      "lipid profile test price punjab",
+      "lipid profile test kharcha",
+    ],
+  },
+  homeCollection: true,
+  hero: {
+    badge: "Transparent Local Pricing",
+    title: "Lipid Profile Test Price in Garhshankar",
+    subtitle:
+      "Clear pricing for the 5-parameter lipid profile (cholesterol test) in Garhshankar, plus the checkup packages that include it and the tests doctors often pair with it.",
+    image: "/tests/lipid-profile.webp", // replace with a dedicated /prices image when ready
+  },
+  priceCard: {
+    actualPrice: 600, // REPLACE with the real MRP from the client (or remove the strikethrough)
+    offerPrice: getTestPrice("lipid-profile"),
+    offerText: "Lipid Profile Offer Price",
+    reportTime: "24 hours",
+    fasting: "10-12 Hours Required",
+    sampleType: "Blood Sample",
+    homeCollection: true,
+    labVisit: true,
+    includes: {
+      title: "Every Booking Includes",
+      items: [
+        "Total Cholesterol, HDL, LDL, VLDL & Triglycerides",
+        "Digital Report on WhatsApp & Email",
+        "No Advance Payment Required",
+      ],
+    },
+  },
+  whyGetTest: {
+    title: "Why Get a Lipid Profile Test in Garhshankar",
+    description:
+      "High cholesterol usually causes no symptoms, so a blood test is the only way to know your numbers before they affect your heart.",
+    reasons: [
+      {
+        title: "A Silent Risk Needs a Number",
+        description: "Cholesterol and triglycerides can be high for years without any warning sign, and only a lipid profile shows them.",
+      },
+      {
+        title: "Track Diet and Treatment Changes",
+        description: "A repeat test shows whether diet, exercise or medicine prescribed by your doctor is bringing your numbers down.",
+      },
+      {
+        title: "Easy Morning Collection",
+        description: "Fasting samples are easiest in the morning, and free home collection spares you the trip while you are hungry.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "How much does a lipid profile test cost in Garhshankar?",
+      answer: `The lipid profile (cholesterol test) at ${SITE_CONFIG.name} costs ₹${getTestPrice("lipid-profile")}, with free home sample collection across Garhshankar and reports within 24 hours.`,
+    },
+    {
+      question: "What is included in the lipid profile price?",
+      answer: "The price covers total cholesterol, HDL, LDL, VLDL and triglycerides from one blood sample, along with a digital report on WhatsApp and email.",
+    },
+    {
+      question: "Can I book only a cholesterol, triglycerides, HDL or LDL test?",
+      answer: `The ₹${getTestPrice("lipid-profile")} price is for the complete lipid profile, which includes all of these values. If your doctor has advised only one of them, please contact us on WhatsApp or phone (${SITE_CONFIG.phoneFormatted}) before booking.`,
+    },
+    {
+      question: "Which health packages include a lipid profile, and what do they cost?",
+      answer: `You can choose BCL MED Health Pro (₹${getPackagePrice("bcl-med-health-pro-package")}), Bhangal Basic Profile (₹${getPackagePrice("bhangal-basic-profile")}, 45 parameters), Bhangal Diabetic Profile (₹${getPackagePrice("bhangal-diabetic-profile")}, 67 parameters) or Bhangal Advance Full Body Checkup (₹${getPackagePrice("bhangal-advance-full-body-checkup")}, 70 parameters). All of them include a lipid profile and follow a 10-12 Hours fasting rule.`,
+    },
+    {
+      question: "Does the price include home sample collection?",
+      answer: "Yes. Home sample collection is free across Garhshankar and nearby villages, with no advance payment. Please call to confirm a morning slot for your fasting sample.",
+    },
+    {
+      question: "How much will a lipid profile and an ECG cost together?",
+      answer: `They are priced separately: the lipid profile is ₹${getTestPrice("lipid-profile")} and the ECG at our centre is ₹${ECG_PRICE}. You can book both for the same visit to our centre opposite Civil Hospital, since the ECG needs no fasting.`,
+    },
+  ],
+  relatedTests: [
+    "blood-sugar-test",
+    "thyroid-profile",
+    "liver-function-test",
+    "kidney-function-test",
+    "cbc-test",
+    "vitamin-d-test",
+  ],
+  interlinks: {
+    badge: "Included Services & Local Availability",
+    heading: "What's Included & Nearby Availability",
+    description:
+      "Review what the lipid profile measures, find us in Garhshankar, read our cholesterol guide or add an ECG.",
+    items: [
+      {
+        title: "What Does the Lipid Profile Cover?",
+        subtitle: "Test Details & Fasting Rules",
+        description:
+          "Read what each value measures, the 10-12 hours fasting rule, normal ranges and report timing.",
+        href: "/tests/lipid-profile",
+        icon: "FiActivity",
+        badge: "Test Guide",
+        badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
+        btnText: "View Test Details",
+        tracking: "price-interlink-service",
+      },
+      {
+        title: "Available Near You in Garhshankar",
+        subtitle: "Location & Home Collection",
+        description:
+          "Check our centre opposite Civil Hospital, home collection areas and opening hours.",
+        href: "/locations/lipid-profile-test-in-garhshankar",
+        icon: "FiMapPin",
+        badge: "Garhshankar Location",
+        badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
+        btnText: "Visit Garhshankar Hub",
+        tracking: "price-interlink-location",
+      },
+      {
+        title: "Normal Cholesterol Level Guide",
+        subtitle: "Chart, Symptoms & Diet",
+        description:
+          "See the cholesterol, HDL, LDL and triglyceride chart, high cholesterol symptoms, causes and diet tips.",
+        href: "/blogs/normal-cholesterol-level-symptoms-diet-guide",
+        icon: "FiBookOpen",
+        badge: "Health Guide",
+        badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
+        btnText: "Read Full Guide",
+        tracking: "price-interlink-blog",
+      },
+      {
+        title: "ECG Test Price in Garhshankar",
+        subtitle: "Heart Rhythm Check",
+        description:
+          "Many people pair a cholesterol test with an ECG. See the ECG price and what the test involves.",
+        href: "/prices/ecg-test-price-garhshankar",
+        icon: "FiTag",
+        badge: "Compare Pricing",
+        badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
+        btnText: "ECG test price",
+        tracking: "price-interlink-ecg-price",
+      },
+    ],
+  },
+  cta: {
+    title: "Book Your Lipid Profile Test in Garhshankar Today",
+    description:
+      "Clear pricing for a complete cholesterol panel, with free home sample collection across Garhshankar and reports within 24 hours.",
+    offerPrice: getTestPrice("lipid-profile"),
+    actualPrice: 600, // REPLACE with the real MRP from the client (or remove)
+    buttonText: "Book a Test",
+    testName: "Lipid Profile",
+    blogUrl: "/blogs/normal-cholesterol-level-symptoms-diet-guide",
+    serviceUrl: "/tests/lipid-profile",
+    locationUrl: "/locations/lipid-profile-test-in-garhshankar",
+    packageUrl: "/packages",
+    highlights: [
+      "5-Parameter Lipid Panel",
+      "Free Home Collection",
+      "Clear Pricing",
+      "Reports Within 24 Hours",
+    ],
+  },
+  packageComparison: {
+    type: "table",
+    title: "Lipid Profile, Packages & Related Tests Price List",
+    subtitle:
+      "Current prices at our Garhshankar centre for the lipid profile, checkup packages that include it, and tests doctors often pair with it.",
+    headers: ["Test / Package", "Price", "What It Covers", "Fasting"],
+    rows: [
+      [
+        "Lipid Profile",
+        `₹${getTestPrice("lipid-profile")}`,
+        "Total cholesterol, HDL, LDL, VLDL and triglycerides",
+        "10-12 Hours",
+      ],
+      [
+        "BCL MED Health Pro",
+        `₹${getPackagePrice("bcl-med-health-pro-package")}`,
+        "Lipid profile with CBC, fasting glucose, LFT and kidney tests",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Basic Profile",
+        `₹${getPackagePrice("bhangal-basic-profile")}`,
+        "45 parameters including lipid, liver, kidney, glucose and T3, T4, TSH",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Diabetic Profile",
+        `₹${getPackagePrice("bhangal-diabetic-profile")}`,
+        "67 parameters including HbA1c, lipid, kidney and liver profiles",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Advance Full Body Checkup",
+        `₹${getPackagePrice("bhangal-advance-full-body-checkup")}`,
+        "70 parameters including lipid, HbA1c, vitamin D and B12",
+        "10-12 Hours",
+      ],
+      [
+        "ECG Test (at our centre)",
+        `₹${ECG_PRICE}`,
+        "Heart rhythm check often advised alongside a cholesterol test",
+        "Not Required",
+      ],
+      [
+        "Thyroid Profile (T3, T4, TSH)",
+        `₹${getTestPrice("thyroid-profile")}`,
+        "An underactive thyroid can raise cholesterol, so doctors often check both",
+        "Not Required",
+      ],
+      [
+        "Blood Sugar Test",
+        `₹${getTestPrice("blood-sugar-test")}`,
+        "Diabetes often raises triglycerides and lowers HDL",
+        "Fasting sugar only",
+      ],
+    ],
+  },
+},
 ];
 
 

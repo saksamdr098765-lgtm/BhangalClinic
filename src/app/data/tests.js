@@ -1727,42 +1727,48 @@ export const tests = [
   homeCollection: true,
   popular: true,
   description:
-    "Comprehensive cholesterol panel measuring Total Cholesterol, HDL, LDL, VLDL, and Triglycerides to evaluate cardiac health and cardiovascular risk.",
+    "Lipid profile test measures total cholesterol, HDL, LDL, VLDL and triglycerides from one blood sample to assess cholesterol levels and heart disease risk.",
   price: 450,
   reportTime: "24 hours",
   status: "published",
 
   seo: {
-    title: "Lipid Profile Test - Cholesterol Normal Range & Price | Garhshankar",
+    title: "Lipid Profile Test - Normal Range, Fasting & Full Form",
+    // 54 chars
     description:
-      "Book a Lipid Profile Test in Garhshankar with home sample collection. Comprehensive cholesterol check (HDL, LDL, Triglycerides) with reports within 24 hours.",
+      "What is a lipid profile test? See what it checks, normal ranges for cholesterol and triglycerides, the fasting rule, and report timing within 24 hours.",
+    // 151 chars
     keywords: [
       "lipid profile test",
-      "cholesterol test garhshankar",
-      "lipid profile price",
-      "lipid profile normal range",
-      "triglycerides test",
-      "hdl ldl test",
+      "what is lipid profile test",
+      "lipid profile full form",
+      "lipid profile test normal range",
+      "lipid profile normal values chart",
+      "lipid profile test fasting required",
+      "lipid profile test parameters",
+      "lipid profile test includes",
+      "lipid profile report",
+      "lipid profile test report time",
     ],
   },
 
   hero: {
     badge: "Home Sample Collection Available",
-    title: "Lipid Profile Blood Test (Cholesterol Panel)",
+    title: "Lipid Profile Test (Cholesterol Panel) – Normal Range & Guide",
     description:
-      "Comprehensive screening for heart disease risk and arterial health with doorstep blood sample collection and reports within 24 hours in Garhshankar.",
+      "Check total cholesterol, HDL, LDL, VLDL and triglycerides from one blood sample, with free home collection in Garhshankar and reports within 24 hours.",
     image: "/tests/lipid-profile.webp",
-    imageAlt: "Lipid Profile Test - Cholesterol and Heart Health Screening",
+    imageAlt: "Lipid Profile Test - Cholesterol and Heart Health Blood Test",
     reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
-      "5 Critical Lipid Parameters",
-      "Professional Home Phlebotomy",
+      "5 Lipid Parameters in One Sample",
+      "10-12 Hours Fasting Advised",
       "Reports Within 24 Hours",
-      "Partner Lab Processing",
+      "Free Home Collection in Garhshankar",
     ],
     bookButton: "Book Lipid Profile",
-    bookingUrl: "/contact",
+    bookingUrl: "/prices/lipid-profile-test-price-garhshankar",
     phone: "+918968038602",
   },
 
@@ -1777,32 +1783,36 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Lipid Profile Test Service?",
     description:
-      "Cardiovascular lipid screening with free home collection across Garhshankar, processing by partner laboratories, and reports delivered online directly to your phone.",
+      "Complete cholesterol and triglyceride reporting with free home collection across Garhshankar and digital reports you can share with your doctor.",
     items: [
       {
         title: "Complete Lipid Breakdown",
-        description: "Cholesterol and triglyceride fraction testing processed at a partner laboratory.",
+        description:
+          "Total cholesterol, HDL, LDL, VLDL and triglycerides are reported together, with the TC/HDL ratio.",
       },
       {
-        title: "Doorstep Phlebotomy",
-        description: "Convenient morning fasting home collection across Garhshankar and nearby villages.",
+        title: "Fasting-Friendly Collection",
+        description:
+          "Book an early centre visit or ask for a morning home collection across Garhshankar and nearby villages.",
       },
       {
         title: "Reports Within 24 Hours",
-        description: "Digital reports sent promptly via WhatsApp and email so you can share with your doctor.",
+        description:
+          "Digital reports are sent on WhatsApp and email so you can share them with your doctor straight away.",
       },
       {
         title: "Transparent Lab Pricing",
-        description: "Affordable full 5-parameter profile at just ₹450 with zero hidden charges.",
+        description:
+          "The full 5-parameter profile is priced at ₹450 with no hidden charges.",
       },
     ],
   },
 
   testDetails: {
-    title: "About Lipid Profile Test (Cardiovascular Cholesterol Panel)",
+    title: "About Lipid Profile Test (Cholesterol Panel)",
     description: [
-      "A Lipid Profile is a panel of blood tests used to find abnormalities in lipids (fats and cholesterol). It is a vital tool for assessing your risk of coronary heart disease, stroke, and peripheral vascular disease.",
-      "The test measures circulating cholesterol fractions to evaluate atherosclerosis plaque risk and guide dietary or statin therapy under medical supervision.",
+      "A lipid profile, also called a lipid panel or cholesterol test, is a blood test that measures the fats circulating in your blood. 'Lipid' simply means fat, so the name has no abbreviation or full form. The panel reports total cholesterol, HDL (often called good cholesterol), LDL (bad cholesterol), VLDL and triglycerides.",
+      "Doctors use it to estimate heart and blood-vessel risk and to monitor cholesterol treatment. As a general guide for adults, total cholesterol below 200 mg/dL, LDL below 100 mg/dL and triglycerides below 150 mg/dL are considered desirable, while HDL is better when higher (below 40 mg/dL in men and below 50 mg/dL in women is considered low). Targets can be stricter for people with diabetes or heart disease, and ranges vary slightly between labs, so read your result against the range printed on your own report.",
     ],
     included: [
       "Total Cholesterol",
@@ -1817,42 +1827,50 @@ export const tests = [
   preparation: {
     title: "Preparation for Lipid Profile Test",
     description:
-      "Accurate cholesterol and triglyceride measurements require proper overnight fasting.",
+      "Accurate triglyceride and cholesterol readings depend on proper fasting, so a little planning the evening before helps.",
     items: [
       {
         title: "10-12 Hours Overnight Fasting",
-        description: "Do not eat or drink anything except plain water for 10 to 12 hours before morning blood collection.",
+        description:
+          "Avoid food and drinks except plain water for 10 to 12 hours before the sample. Plain water is allowed and makes blood collection easier.",
       },
       {
-        title: "Avoid Alcohol & High-Fat Meals",
-        description: "Avoid heavy fatty dinners or alcohol 24 hours prior, as they temporarily spike triglyceride levels.",
+        title: "Avoid Alcohol & Heavy Fatty Meals",
+        description:
+          "Skip alcohol and a very heavy, fatty dinner for 24 hours before the test, as they can temporarily raise triglycerides.",
       },
       {
-        title: "Continue Regular Medication",
-        description: "Take prescribed blood pressure or thyroid medications with water unless specifically instructed by your physician.",
+        title: "Tell Us About Your Medicines",
+        description:
+          "Do not stop or skip any regular medicine on your own. Follow your doctor's instructions, and tell the technician about any cholesterol, blood pressure or other medicines you take.",
       },
     ],
   },
 
   bookingProcess: {
     title: "How to Book Your Lipid Profile Test",
-    description: "Quick 4-step process for in-lab or home collection in Garhshankar.",
+    description:
+      "A simple four-step process for a centre visit or home collection in Garhshankar.",
     steps: [
       {
         title: "Request Appointment",
-        description: "Select Lipid Profile online, call +91 89680-38602, or WhatsApp us.",
+        description:
+          "View pricing and request a slot online, call +91 89680-38602, or message us on WhatsApp.",
       },
       {
-        title: "Fasting Morning Sample",
-        description: "Visit our lab opposite Civil Hospital or request phlebotomist visit to your home.",
+        title: "Fasting Sample Collection",
+        description:
+          "Visit our centre opposite Civil Hospital, or request free home collection and confirm a morning slot.",
       },
       {
-        title: "Partner Lab Processing",
-        description: "Blood sample processed at our partner laboratory.",
+        title: "Partner Laboratory Processing",
+        description:
+          "Your blood sample is processed at a partner laboratory for the full lipid panel.",
       },
       {
-        title: "Receive Report",
-        description: "Get verified digital report within 24 hours via WhatsApp and email.",
+        title: "Receive Digital Report",
+        description:
+          "Get your report within 24 hours on WhatsApp and email and review it with your doctor.",
       },
     ],
   },
@@ -1860,41 +1878,71 @@ export const tests = [
   pricePreview: {
     title: "Lipid Profile Test Price",
     description:
-      "Check transparent pricing for comprehensive 5-parameter lipid testing in Garhshankar.",
+      "See the transparent price for the 5-parameter lipid profile in Garhshankar and the packages that include it.",
     price: 450,
-    priceUrl: "/prices/blood-test-price-garhshankar",
+    priceUrl: "/prices/lipid-profile-test-price-garhshankar",
+    secondaryPriceUrl: "/blogs/normal-cholesterol-level-symptoms-diet-guide",
+    secondaryPriceLabel: "Read Cholesterol Levels Guide",
   },
 
   relatedTests: [
-    "cbc-test",
     "blood-sugar-test",
+    "thyroid-profile",
     "liver-function-test",
     "kidney-function-test",
+    "cbc-test",
+    "vitamin-d-test",
   ],
 
   faq: {
     title: "Frequently Asked Questions",
-    description: "Common questions about lipid profile testing, normal cholesterol values, and fasting.",
+    description:
+      "Clear answers about the lipid profile test, its normal range, fasting rules and report timing.",
     items: [
       {
-        question: "Why is fasting necessary for a Lipid Profile?",
+        question: "What is a lipid profile test, and what does it include?",
         answer:
-          "Triglyceride and LDL levels are significantly altered by recently consumed food. 10 to 12 hours of overnight fasting ensures an accurate baseline reading.",
+          "A lipid profile (also called a lipid panel or cholesterol test) is a blood test that measures the fats in your blood. 'Lipid' means fat, so the name has no abbreviation. Our lipid profile reports total cholesterol, HDL, LDL, VLDL and triglycerides along with the TC/HDL ratio. Many labs calculate VLDL as triglycerides divided by 5 and calculate LDL from the other values, which is why very high triglycerides can affect the LDL figure. If your doctor has advised only one of these values, contact us on WhatsApp or phone (+91 89680-38602) before booking.",
       },
       {
-        question: "What is a healthy total cholesterol level?",
+        question: "What is the normal range of a lipid profile?",
         answer:
-          "Generally, a total cholesterol level below 200 mg/dL is desirable. Levels between 200–239 mg/dL are borderline high, and 240 mg/dL or above is considered high.",
+          "For adults, commonly used targets are total cholesterol below 200 mg/dL, LDL below 100 mg/dL, triglycerides below 150 mg/dL, and HDL of at least 40 mg/dL in men and 50 mg/dL in women (60 mg/dL or more is protective). Doctors may set a stricter LDL target if you have diabetes, heart disease or other risk factors. Ranges differ slightly by lab and age, so compare against the reference range on your report. Our cholesterol guide has the full chart.",
       },
       {
-        question: "Can I get home sample collection for Lipid Profile in Garhshankar?",
+        question: "Why is fasting needed for a lipid profile, how long, and can I drink water?",
         answer:
-          "Yes, we provide morning home sample collection across Garhshankar and surrounding areas for fasting blood tests at affordable rates.",
+          "Triglycerides, and the LDL and VLDL values calculated from them, rise after a meal, so fasting gives the most reliable baseline. At our lab we advise 10 to 12 hours of fasting, which most people manage overnight. Plain water is allowed. Avoid tea or coffee with milk or sugar, juice, snacks and alcohol during the fast. If your doctor has said a non-fasting lipid profile is acceptable for you, follow their advice and tell us when booking.",
       },
       {
-        question: "How long does the Lipid Profile report take?",
+        question: "What happens if I do a lipid profile without fasting?",
         answer:
-          "Reports are delivered within 24 hours via WhatsApp and email.",
+          "A non-fasting sample usually shows higher triglycerides, and calculated LDL and VLDL can shift with it, so the results may look worse than your true baseline. Total cholesterol and HDL change very little after a meal. Some doctors accept non-fasting tests for screening, so ask your doctor, and tell the technician if you could not fast so the report is read correctly.",
+      },
+      {
+        question: "How do I read my lipid profile report, and which is bad, HDL or LDL?",
+        answer:
+          "Your report lists each value with a reference range and a flag. LDL is called bad cholesterol because high levels build up in artery walls. HDL is called good cholesterol because it helps clear cholesterol, so a higher HDL is better. High triglycerides with low HDL also raise risk. Look at all values together and discuss them with your doctor, who will also consider your age, blood pressure, diabetes and family history.",
+      },
+      {
+        question: "Can a lipid profile detect heart blockage or fatty liver?",
+        answer:
+          "A lipid profile shows how likely fat is to build up in your arteries, but it cannot show an existing blockage. ECG, TMT or other heart tests are used for that, and your doctor decides which. It also does not diagnose fatty liver, although high triglycerides often go with it. Liver tests and an ultrasound are used for that.",
+      },
+      {
+        question: "Is a lipid profile part of LFT, and is HbA1c a lipid test?",
+        answer:
+          "No to both. A lipid profile is a separate panel from the liver function test (LFT), and HbA1c measures your average blood sugar over about 3 months, not fats. Doctors often order lipid profile, HbA1c and thyroid tests together in a routine or diabetic checkup.",
+      },
+      {
+        question: "How long does the lipid profile report take?",
+        answer:
+          "Reports are ready within 24 hours of sample collection and are delivered digitally on WhatsApp and email.",
+      },
+      {
+        question: "Is home sample collection available, and what does the test cost?",
+        answer:
+          "Yes. Free home sample collection is available across Garhshankar and nearby villages, so please call to confirm a morning slot for your fasting sample. The lipid profile is ₹450 and the price page lists the packages that include it.",
       },
     ],
   },
@@ -1902,17 +1950,17 @@ export const tests = [
   cta: {
     title: "Book Your Lipid Profile Test Today",
     description:
-      "Protect your heart with an accurate 5-parameter cholesterol screening in Garhshankar.",
+      "Protect your heart with a complete 5-parameter cholesterol screening, free home collection in Garhshankar and reports within 24 hours.",
     highlights: [
-      "Complete 5-Parameter Panel",
-      "Home Sample Collection Available",
+      "5-Parameter Lipid Panel",
+      "Free Home Collection",
       "Reports Within 24 Hours",
     ],
     price: "450",
     priceText: "Comprehensive lipid profile for only ₹450.",
-    bookingUrl: "/contact",
+    bookingUrl: "/prices/lipid-profile-test-price-garhshankar",
     phone: "+918968038602",
-    buttonText: "Book Lipid Profile",
+    buttonText: "View Price & Book",
   },
 },
 
