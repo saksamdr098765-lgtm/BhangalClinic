@@ -2170,6 +2170,239 @@ priceList: {
     ],
   },
 },
+{
+  slug: "lft-test-price-garhshankar",
+  seo: {
+    title: `Liver Function Test (LFT) Price in Garhshankar – ₹${getTestPrice("liver-function-test")}`,
+    // 53 chars
+    description:
+      `LFT (liver function test) price in Garhshankar is ₹${getTestPrice("liver-function-test")}. Free home collection, reports within 24 hours and a price list with checkup packages.`,
+    // 141 chars
+    keywords: [
+      "lft test price",
+      "liver function test price",
+      "liver function test cost",
+      "lft test cost",
+      "lft blood test price",
+      "sgpt test price",
+      "sgot sgpt test price",
+      "lft test package",
+      "lft test price garhshankar",
+      "liver function test price garhshankar",
+    ],
+  },
+  homeCollection: true,
+  hero: {
+    badge: "Transparent Local Pricing",
+    title: "LFT Test (Liver Function Test) Price in Garhshankar",
+    subtitle:
+      "Clear pricing for the complete liver function test in Garhshankar, plus the checkup packages that include it and the tests doctors often pair with it.",
+    image: "/prices/liver-function-test.webp", 
+  },
+  priceCard: {
+    actualPrice: 650, // REPLACE with the real MRP from the client (or remove the strikethrough)
+    offerPrice: getTestPrice("liver-function-test"),
+    offerText: "LFT Offer Price",
+    reportTime: "24 hours",
+    fasting: "8-10 Hours Advised",
+    sampleType: "Blood Sample",
+    homeCollection: true,
+    labVisit: true,
+    includes: {
+      title: "Every Booking Includes",
+      items: [
+        "Bilirubin (Total, Direct, Indirect), SGOT, SGPT & ALP",
+        "Digital Report on WhatsApp & Email",
+        "No Advance Payment Required",
+      ],
+    },
+  },
+  whyGetTest: {
+    title: "Why Get a Liver Function Test in Garhshankar",
+    description:
+      "The liver rarely gives warning signs until it is badly strained, so a blood test is the most reliable early check.",
+    reasons: [
+      {
+        title: "Catch Silent Liver Strain",
+        description: "Fatty liver, medicine effects and early hepatitis can raise liver enzymes long before you feel unwell.",
+      },
+      {
+        title: "Find the Cause of Jaundice",
+        description: "Separate bilirubin values help your doctor work out why the eyes or skin have turned yellow.",
+      },
+      {
+        title: "Monitor Medicines and Treatment",
+        description: "People on long-term medicines or being treated for liver problems need regular checks to track their numbers.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "How much does an LFT test cost in Garhshankar?",
+      answer: `The liver function test (LFT) at ${SITE_CONFIG.name} costs ₹${getTestPrice("liver-function-test")}, with free home sample collection across Garhshankar and reports within 24 hours.`,
+    },
+    {
+      question: "What is included in the LFT price?",
+      answer: "The price covers total, direct and indirect bilirubin, SGOT, SGPT and ALP from one blood sample, along with a digital report on WhatsApp and email.",
+    },
+    {
+      question: "Can I book only an SGOT, SGPT or bilirubin test?",
+      answer: `The ₹${getTestPrice("liver-function-test")} price is for the complete LFT, which includes all of these values. If your doctor has advised only one of them, please contact us on WhatsApp or phone (${SITE_CONFIG.phoneFormatted}) before booking.`,
+    },
+    {
+      question: "Which health packages include an LFT, and what do they cost?",
+      answer: `You can choose BCL MED Health Pro (₹${getPackagePrice("bcl-med-health-pro-package")}), Bhangal Basic Profile (₹${getPackagePrice("bhangal-basic-profile")}, 45 parameters), Bhangal Diabetic Profile (₹${getPackagePrice("bhangal-diabetic-profile")}, 67 parameters) or Bhangal Advance Full Body Checkup (₹${getPackagePrice("bhangal-advance-full-body-checkup")}, 70 parameters). All of them include a liver profile and follow a 10-12 Hours fasting rule.`,
+    },
+    {
+      question: "Does the price include home sample collection?",
+      answer: "Yes. Home sample collection is free across Garhshankar and nearby villages, with no advance payment. Please call to confirm a morning slot for your fasting sample.",
+    },
+    {
+      question: "Is LFT the same as KFT or RFT?",
+      answer: "No. LFT checks the liver, while KFT (also called RFT) checks the kidneys. They are separate panels that doctors often order together in a checkup. Contact us for the current kidney test rate.",
+    },
+  ],
+  relatedTests: [
+    "lipid-profile",
+    "blood-sugar-test",
+    "kidney-function-test",
+    "cbc-test",
+    "thyroid-profile",
+    "vitamin-b12-test",
+  ],
+  interlinks: {
+    badge: "Included Services & Local Availability",
+    heading: "What's Included & Nearby Availability",
+    description:
+      "Review what the LFT measures, find us in Garhshankar, read our liver guide or compare the lipid profile price.",
+    items: [
+      {
+        title: "What Does the LFT Cover?",
+        subtitle: "Test Details & Fasting Advice",
+        description:
+          "Read what each marker measures, the fasting advice, normal ranges and report timing.",
+        href: "/tests/liver-function-test",
+        icon: "FiActivity",
+        badge: "Test Guide",
+        badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
+        btnText: "View Test Details",
+        tracking: "price-interlink-service",
+      },
+      {
+        title: "Available Near You in Garhshankar",
+        subtitle: "Location & Home Collection",
+        description:
+          "Check our centre opposite Civil Hospital, home collection areas and opening hours.",
+        href: "/locations/lft-test-in-garhshankar",
+        icon: "FiMapPin",
+        badge: "Garhshankar Location",
+        badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
+        btnText: "Visit Garhshankar Hub",
+        tracking: "price-interlink-location",
+      },
+      {
+        title: "Liver Symptoms & LFT Guide",
+        subtitle: "Fatty Liver, Jaundice & Normal Range",
+        description:
+          "Liver damage and fatty liver symptoms, SGOT, SGPT and bilirubin ranges, causes and diet.",
+        href: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide",
+        icon: "FiBookOpen",
+        badge: "Health Guide",
+        badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
+        btnText: "Read Full Guide",
+        tracking: "price-interlink-blog",
+      },
+      {
+        title: "Lipid Profile Test Price",
+        subtitle: "Cholesterol Panel",
+        description:
+          "Fatty liver often goes with high triglycerides. See the lipid profile price and packages.",
+        href: "/prices/lipid-profile-test-price-garhshankar",
+        icon: "FiTag",
+        badge: "Compare Pricing",
+        badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
+        btnText: "Lipid profile price",
+        tracking: "price-interlink-lipid-price",
+      },
+    ],
+  },
+  cta: {
+    title: "Book Your Liver Function Test in Garhshankar Today",
+    description:
+      "Clear pricing for a complete liver panel, with free home sample collection across Garhshankar and reports within 24 hours.",
+    offerPrice: getTestPrice("liver-function-test"),
+    actualPrice: 650, // REPLACE with the real MRP from the client (or remove)
+    buttonText: "Book a Test",
+    testName: "Liver Function Test (LFT)",
+    blogUrl: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide",
+    serviceUrl: "/tests/liver-function-test",
+    locationUrl: "/locations/lft-test-in-garhshankar",
+    packageUrl: "/packages",
+    highlights: [
+      "Complete 6-Marker LFT Panel",
+      "Free Home Collection",
+      "Clear Pricing",
+      "Reports Within 24 Hours",
+    ],
+  },
+  packageComparison: {
+    type: "table",
+    title: "LFT, Packages & Related Tests Price List",
+    subtitle:
+      "Current prices at our Garhshankar centre for the liver function test, checkup packages that include it, and tests doctors often pair with it.",
+    headers: ["Test / Package", "Price", "What It Covers", "Fasting"],
+    rows: [
+      [
+        "Liver Function Test (LFT)",
+        `₹${getTestPrice("liver-function-test")}`,
+        "Bilirubin (total, direct, indirect), SGOT, SGPT and ALP",
+        "8-10 Hours Advised",
+      ],
+      [
+        "BCL MED Health Pro",
+        `₹${getPackagePrice("bcl-med-health-pro-package")}`,
+        "LFT with CBC, fasting glucose, lipid and kidney tests",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Basic Profile",
+        `₹${getPackagePrice("bhangal-basic-profile")}`,
+        "45 parameters including liver, kidney, lipid, glucose and T3, T4, TSH",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Diabetic Profile",
+        `₹${getPackagePrice("bhangal-diabetic-profile")}`,
+        "67 parameters including HbA1c, liver, kidney and lipid profiles",
+        "10-12 Hours",
+      ],
+      [
+        "Bhangal Advance Full Body Checkup",
+        `₹${getPackagePrice("bhangal-advance-full-body-checkup")}`,
+        "70 parameters including liver, lipid, HbA1c, vitamin D and B12",
+        "10-12 Hours",
+      ],
+      [
+        "Lipid Profile",
+        `₹${getTestPrice("lipid-profile")}`,
+        "Fatty liver often goes with high triglycerides and cholesterol",
+        "10-12 Hours",
+      ],
+      [
+        "Blood Sugar Test",
+        `₹${getTestPrice("blood-sugar-test")}`,
+        "Diabetes is a common cause of fatty liver",
+        "Fasting sugar only",
+      ],
+      [
+        "Complete Blood Count (CBC)",
+        `₹${getTestPrice("cbc-test")}`,
+        "Checks anaemia and platelets alongside liver tests",
+        "Not Required",
+      ],
+    ],
+  },
+},
 ];
 
 

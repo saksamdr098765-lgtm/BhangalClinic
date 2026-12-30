@@ -2057,7 +2057,6 @@ export const tests = [
 // =========================
 // LIVER FUNCTION TEST (LFT)
 // =========================
-
 {
   slug: "liver-function-test",
   name: "Liver Function Test",
@@ -2070,49 +2069,55 @@ export const tests = [
   homeCollection: true,
   popular: true,
   description:
-    "Comprehensive liver profile evaluating bilirubin (Total, Direct, Indirect), enzymes (SGOT, SGPT, ALP), and proteins for jaundice, fatty liver, or hepatic health.",
+    "Liver function test (LFT) measures bilirubin (total, direct, indirect), SGOT, SGPT and ALP from one blood sample to check liver health, jaundice and liver enzyme levels.",
   price: 500,
   reportTime: "24 hours",
   status: "published",
 
   seo: {
-    title: "Liver Function Test (LFT) - Normal Range & Price | Garhshankar",
+    title: "Liver Function Test (LFT) - Normal Range & Full Form",
+    // 52 chars
     description:
-      "Book Liver Function Test (LFT) in Garhshankar with home collection. Check SGOT, SGPT, Bilirubin & ALP with reports within 24 hours.",
+      "What is a liver function test (LFT)? See what it checks, SGOT, SGPT, bilirubin and ALP normal ranges, the fasting advice, and reports within 24 hours.",
+    // 150 chars
     keywords: [
       "liver function test",
-      "lft test price garhshankar",
-      "sgpt test price",
-      "sgot sgot normal range",
-      "bilirubin test garhshankar",
+      "lft test",
+      "what is lft test",
+      "lft full form",
+      "liver function test normal range",
       "lft test normal range",
+      "liver function test normal values chart",
+      "lft test parameters",
+      "lft test report",
+      "lft test fasting required",
     ],
   },
 
   hero: {
     badge: "Home Sample Collection Available",
-    title: "Liver Function Test (LFT Panel)",
+    title: "Liver Function Test (LFT) – Normal Range, Fasting & Guide",
     description:
-      "Comprehensive evaluation of liver enzymes, bilirubin, and protein levels with comfortable sample collection and reports within 24 hours in Garhshankar.",
+      "Check bilirubin, SGOT, SGPT and ALP from one blood sample, with free home collection in Garhshankar and reports within 24 hours.",
     image: "/tests/liver-function-test.webp",
-    imageAlt: "Liver Function Test LFT - Hepatic Health and Enzymes Screening",
+    imageAlt: "Liver Function Test LFT - Liver Enzymes and Bilirubin Blood Test",
     reportTime: "24 hours",
     homeCollection: "Available",
     trustPoints: [
-      "6 Vital Hepatic Markers",
+      "6 Liver Markers in One Sample",
+      "8-10 Hours Fasting Advised",
       "Reports Within 24 Hours",
-      "Experienced Phlebotomists",
-      "Partner Lab Processing",
+      "Free Home Collection in Garhshankar",
     ],
     bookButton: "Book LFT Test",
-    bookingUrl: "/contact",
+    bookingUrl: "/prices/lft-test-price-garhshankar",
     phone: "+918968038602",
   },
 
   quickFacts: {
     sample: "Blood Sample",
     reportTime: "24 hours",
-    fasting: "Required (8-10 Hours Fasting)",
+    fasting: "Advised (8-10 Hours Fasting)",
     homeCollection: "Available",
     ageGroup: "Adults & Children",
   },
@@ -2120,23 +2125,27 @@ export const tests = [
   whyChooseUs: {
     title: "Why Choose Our Liver Function Test?",
     description:
-      "Detect fatty liver, jaundice, and medication side-effects early with comprehensive liver enzyme screening processed by partner laboratories.",
+      "Clear liver enzyme and bilirubin reporting with free home collection across Garhshankar and digital reports you can share with your doctor.",
     items: [
       {
-        title: "Comprehensive Enzyme Panel",
-        description: "Accurate quantification of SGOT/AST, SGPT/ALT, and Alkaline Phosphatase.",
+        title: "Complete Liver Panel",
+        description:
+          "SGOT (AST), SGPT (ALT) and alkaline phosphatase (ALP) are reported together with bilirubin.",
       },
       {
         title: "Bilirubin Breakdown",
-        description: "Clear fractionation of Total, Direct, and Indirect Bilirubin to pinpoint causes of jaundice.",
+        description:
+          "Total, direct and indirect bilirubin are reported separately to help your doctor look into the cause of jaundice.",
       },
       {
-        title: "Home Sample Collection",
-        description: "Trained phlebotomists collect fasting samples safely at your home.",
+        title: "Fasting-Friendly Collection",
+        description:
+          "Book an early centre visit or ask for a morning home collection across Garhshankar and nearby villages.",
       },
       {
-        title: "Affordable ₹500 Pricing",
-        description: "Complete 6-test panel priced affordably with reports within 24 hours.",
+        title: "Transparent Lab Pricing",
+        description:
+          "The complete 6-marker panel is priced at ₹500 with reports within 24 hours and no hidden charges.",
       },
     ],
   },
@@ -2144,8 +2153,8 @@ export const tests = [
   testDetails: {
     title: "About Liver Function Test (LFT)",
     description: [
-      "The Liver Function Test (LFT) is a group of blood tests that detect inflammation, infection, or damage to the liver. The liver is vital for detoxifying the blood, aiding digestion, and storing essential nutrients.",
-      "An LFT is commonly recommended for individuals experiencing yellowing of eyes/skin (jaundice), abdominal discomfort, nausea, unexplained fatigue, or those taking long-term medications.",
+      "A liver function test (LFT), also called a liver panel, is a group of blood tests that shows how well your liver is working. The liver filters your blood, makes bile for digestion and stores energy. Our LFT measures bilirubin (total, direct and indirect), SGOT (AST), SGPT (ALT) and alkaline phosphatase (ALP).",
+      "Doctors order it for jaundice, upper abdominal discomfort, nausea, unexplained tiredness, long-term medicines, alcohol use, hepatitis exposure or known fatty liver. As a general guide for adults, SGOT is about 8 to 48 U/L, SGPT about 7 to 56 U/L, ALP about 44 to 147 U/L and total bilirubin 0.1 to 1.2 mg/dL, but ranges vary by lab, age and sex, so read your result against the range on your report. An LFT shows irritation or a blockage but does not name the cause, so your doctor reads it with your history and sometimes an ultrasound.",
     ],
     included: [
       "Serum Bilirubin Total",
@@ -2159,42 +2168,51 @@ export const tests = [
 
   preparation: {
     title: "Preparation for LFT Test",
-    description: "Follow these simple guidelines before your liver blood test.",
+    description:
+      "A few simple steps help your liver numbers reflect your normal baseline.",
     items: [
       {
-        title: "8-10 Hours Fasting",
-        description: "Fasting overnight ensures liver enzymes and bilirubin are not influenced by recent meals.",
+        title: "8-10 Hours Fasting Advised",
+        description:
+          "Our lab advises an overnight fast of 8 to 10 hours, with plain water allowed. Some doctors do not require fasting for an LFT, so if yours has said a non-fasting test is fine, follow their advice and tell the technician. If your LFT is booked with sugar or lipid tests, follow the fasting rule for those too.",
       },
       {
-        title: "Avoid Alcohol",
-        description: "Do not consume alcoholic beverages for at least 48 hours prior to testing.",
+        title: "Avoid Alcohol for 48 Hours",
+        description:
+          "Do not drink alcohol for at least 48 hours before the test, as it can temporarily raise liver enzymes.",
       },
       {
-        title: "Mention Medications",
-        description: "Tell the technician about all regular prescription drugs, antibiotics, or herbal supplements.",
+        title: "Tell Us About Medicines & Supplements",
+        description:
+          "Many medicines, painkillers, antibiotics and herbal supplements affect the liver. Do not stop any medicine on your own, and tell the technician and your doctor what you take.",
       },
     ],
   },
 
   bookingProcess: {
     title: "How to Book Your LFT Test",
-    description: "Simple online or phone booking for Garhshankar residents.",
+    description:
+      "A simple four-step process for a centre visit or home collection in Garhshankar.",
     steps: [
       {
-        title: "Book Test",
-        description: "Reserve your slot online, call +91 89680-38602, or message via WhatsApp.",
+        title: "Request Appointment",
+        description:
+          "View pricing and request a slot online, call +91 89680-38602, or message us on WhatsApp.",
       },
       {
         title: "Blood Sample Collection",
-        description: "Visit our lab opposite Civil Hospital or request home sample pickup.",
+        description:
+          "Visit our centre opposite Civil Hospital, or request free home collection and confirm a morning slot.",
       },
       {
-        title: "Biochemical Testing",
-        description: "Blood sample processed at our partner laboratory for bilirubin and liver enzymes.",
+        title: "Partner Laboratory Processing",
+        description:
+          "Your blood sample is processed at a partner laboratory for bilirubin and liver enzymes.",
       },
       {
-        title: "Reports Within 24 Hours",
-        description: "Receive your verified digital report within 24 hours via WhatsApp and email.",
+        title: "Receive Digital Report",
+        description:
+          "Get your report within 24 hours on WhatsApp and email and review it with your doctor.",
       },
     ],
   },
@@ -2202,36 +2220,71 @@ export const tests = [
   pricePreview: {
     title: "Liver Function Test Price",
     description:
-      "Check pricing for comprehensive LFT screening in Garhshankar.",
+      "See the transparent price for the complete LFT panel in Garhshankar and the packages that include it.",
     price: 500,
-    priceUrl: "/prices/blood-test-price-garhshankar",
+    priceUrl: "/prices/lft-test-price-garhshankar",
+    secondaryPriceUrl: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide",
+    secondaryPriceLabel: "Read Liver Symptoms & LFT Guide",
   },
 
   relatedTests: [
-    "cbc-test",
-    "blood-sugar-test",
     "lipid-profile",
+    "blood-sugar-test",
     "kidney-function-test",
+    "cbc-test",
+    "thyroid-profile",
+    "vitamin-b12-test",
   ],
 
   faq: {
     title: "Frequently Asked Questions",
-    description: "Common questions about LFT tests, normal ranges, and liver health.",
+    description:
+      "Clear answers about the liver function test, its normal range, fasting and what your report means.",
     items: [
       {
-        question: "What do high SGOT and SGPT levels mean?",
+        question: "What is an LFT test, and what does it include?",
         answer:
-          "Elevated SGOT and SGPT enzymes typically indicate liver inflammation or cell irritation, frequently caused by fatty liver, viral hepatitis, certain medications, or alcohol consumption.",
+          "LFT stands for liver function test. It is a blood panel that shows how well your liver is working. Our LFT reports bilirubin (total, direct and indirect), SGOT, SGPT and ALP. Panels differ between labs, and a common list of seven markers also includes albumin and total protein, with GGT sometimes added. If your doctor has advised albumin, protein, GGT or only a single value such as SGPT, contact us on WhatsApp or phone (+91 89680-38602) before booking.",
       },
       {
-        question: "Is fasting strictly required for LFT?",
+        question: "What is the normal range of a liver function test?",
         answer:
-          "Yes, an 8–10 hour overnight fast is recommended for the most reliable enzyme and bilirubin readings.",
+          "For adults, typical values are SGOT about 8 to 48 U/L, SGPT about 7 to 56 U/L, ALP about 44 to 147 U/L, total bilirubin 0.1 to 1.2 mg/dL and direct bilirubin up to about 0.3 mg/dL. Enzymes are reported in U/L and bilirubin in mg/dL. Many labs print a lower upper limit, nearer 40 U/L for SGOT and SGPT, and some give separate ranges for men and women, so compare your result with the reference range on your own report.",
       },
       {
-        question: "What is the cost of LFT in Garhshankar?",
+        question: "Is fasting required for an LFT, and can I eat or drink before it?",
         answer:
-          "At Bhangal Clinical Laboratories, the complete Liver Function Test is available at an affordable rate of ₹500.",
+          "Our lab advises 8 to 10 hours of fasting, usually overnight, because a recent meal can slightly change a few values, such as ALP after a fatty meal. Plain water is allowed. Some doctors accept a non-fasting LFT, so follow your doctor's advice and tell us if you could not fast. If you are also booking a fasting sugar or lipid profile, follow the 8 to 12 hour rule for those tests.",
+      },
+      {
+        question: "What should I avoid before a liver blood test?",
+        answer:
+          "Avoid alcohol for 48 hours and very fatty meals the night before. Do not stop prescribed medicines on your own, but tell the technician about every medicine, painkiller and herbal supplement, since many of them affect liver values.",
+      },
+      {
+        question: "What happens if my LFT is high?",
+        answer:
+          "A high LFT means one or more liver markers are above range, which can happen with fatty liver, viral hepatitis, alcohol, some medicines or a bile duct problem. A report alone does not give the cause, so your doctor will look at the pattern, your symptoms and often an ultrasound. Our liver guide explains common patterns, and yellow eyes, dark urine, severe abdominal pain or repeated vomiting need urgent care.",
+      },
+      {
+        question: "Can an LFT detect fatty liver?",
+        answer:
+          "An LFT can hint at it, because SGPT is often raised, but it cannot confirm it and can even be normal in fatty liver. Doctors confirm fatty liver with an ultrasound or other scans, so LFT and ultrasound are often used together.",
+      },
+      {
+        question: "Is an LFT a kidney test?",
+        answer:
+          "No. LFT checks the liver. Kidney health is checked with a kidney function test (KFT or RFT), which is a separate panel. Doctors often order liver, kidney and lipid tests together in a routine checkup.",
+      },
+      {
+        question: "Why do doctors order an LFT?",
+        answer:
+          "Common reasons are jaundice, tiredness, nausea, upper abdominal pain, checking the effect of long-term medicines, alcohol use, hepatitis exposure, known fatty liver, and routine health checkups or pre-surgery evaluation.",
+      },
+      {
+        question: "How is the LFT done, how long does the report take, and is home collection available?",
+        answer:
+          "A trained technician draws a small blood sample, which takes only a few minutes. Reports are ready within 24 hours on WhatsApp and email. Free home sample collection is available across Garhshankar and nearby villages, so please call to confirm a morning slot. The LFT is priced at ₹500, and the price page lists packages that include it.",
       },
     ],
   },
@@ -2239,17 +2292,17 @@ export const tests = [
   cta: {
     title: "Book Your Liver Function Test Today",
     description:
-      "Get accurate liver enzyme and bilirubin insights with reports within 24 hours in Garhshankar.",
+      "Get accurate liver enzyme and bilirubin results with free home collection in Garhshankar and reports within 24 hours.",
     highlights: [
-      "Complete 6-Parameter LFT",
-      "Home Collection Available",
+      "Complete 6-Marker LFT Panel",
+      "Free Home Collection",
       "Reports Within 24 Hours",
     ],
     price: "500",
     priceText: "Comprehensive LFT panel for only ₹500.",
-    bookingUrl: "/contact",
+    bookingUrl: "/prices/lft-test-price-garhshankar",
     phone: "+918968038602",
-    buttonText: "Book LFT Test",
+    buttonText: "View Price & Book",
   },
 },
 

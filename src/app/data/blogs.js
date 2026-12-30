@@ -4784,4 +4784,498 @@ seo: {
     ],
   },
 },
+{
+  id: 13,
+  slug: "liver-damage-fatty-liver-symptoms-lft-guide",
+  title: "Liver Damage & Fatty Liver Symptoms: SGOT, SGPT, Bilirubin Normal Range, Diet & Treatment",
+  excerpt:
+    "Liver damage and fatty liver symptoms, jaundice signs, SGOT, SGPT, bilirubin and ALP normal ranges, causes of high liver enzymes, diet and treatment basics.",
+  quickDefinition:
+    "The liver filters your blood, makes bile and stores energy. Liver problems often cause no symptoms until late, so doctors rely on a liver function test (LFT) that measures SGOT, SGPT, ALP and bilirubin. Typical adult values are SGOT about 8 to 48 U/L, SGPT about 7 to 56 U/L, ALP about 44 to 147 U/L and total bilirubin 0.1 to 1.2 mg/dL, though each lab prints its own range.",
+  topCta: {
+    note: "LFT with free home sample collection across Garhshankar. Fasting samples are easiest in the morning, so call to confirm a slot.",
+    links: [
+      { label: "LFT Test Details", href: "/tests/liver-function-test" },
+      { label: "Check LFT Price", href: "/prices/lft-test-price-garhshankar" },
+      { label: "LFT Test in Garhshankar", href: "/locations/lft-test-in-garhshankar" },
+      { label: "Free Home Sample Collection", href: "/services/home-sample-collection" },
+    ],
+  },
+  category: "Health Tips",
+  author: {
+    name: "Bhangal Lab",
+    image: "/team/author.jpg",
+  },
+  publishedAt: "December 30, 2026",
+  updatedAt: "2026-12-30",
+  readingTime: "12 min read",
+  coverImage: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide/cover.webp",
+  featured: false,
+
+  relatedPackages: [
+    "bcl-med-health-pro-package",
+    "bhangal-basic-profile",
+    "bhangal-diabetic-profile",
+    "bhangal-advance-full-body-checkup",
+    "bhangal-senior-citizen-profile",
+  ],
+  relatedTests: [
+    "liver-function-test",
+    "lipid-profile",
+    "blood-sugar-test",
+    "cbc-test",
+    "kidney-function-test",
+    "vitamin-b12-test",
+  ],
+
+  seo: {
+    title: "Liver Damage Symptoms, Fatty Liver Diet & LFT Normal Range",
+    // 58 chars
+    description:
+      "Liver damage and fatty liver symptoms, jaundice signs, SGOT, SGPT and bilirubin normal range, high liver enzyme causes, diet and when to get an LFT.",
+    // 148 chars
+    keywords: [
+      "fatty liver symptoms",
+      "jaundice symptoms",
+      "liver damage symptoms",
+      "liver kharab hone ke lakshan",
+      "sgot normal range",
+      "sgpt normal range",
+      "bilirubin total normal range",
+      "alkaline phosphatase normal range",
+      "fatty liver diet",
+      "fatty liver treatment",
+      "high liver enzymes causes",
+    ],
+  },
+
+  quickInfo: [
+    { label: "You Will Learn", value: "Liver Symptoms, LFT Range & Diet", icon: "activity" },
+    { label: "Reading Time", value: "12 Minutes", icon: "clock" },
+    { label: "Suitable For", value: "Adults & Seniors", icon: "users" },
+    { label: "Symptoms", value: "Often None; Jaundice, Dark Urine, Tiredness", icon: "heart" },
+    { label: "Recommended Test", value: "Liver Function Test (LFT)", icon: "test" },
+    { label: "Fasting", value: "8-10 Hours Advised", icon: "file" },
+    { label: "Report Time", value: "Within 24 Hours", icon: "clock" },
+    { label: "Price", value: `₹${getTestPrice("liver-function-test")}`, icon: "price" },
+    { label: "Home Collection", value: "Free in Garhshankar", icon: "home" },
+  ],
+
+  tags: ["Liver Health", "LFT", "Fatty Liver", "Jaundice", "SGPT", "Preventive Healthcare"],
+
+  content: [
+    {
+      type: "paragraph",
+      text: "Patients often come to us with an LFT report in hand, worried about one flagged number, usually SGPT. Others arrive with yellow eyes or dark urine, or after an ultrasound report mentioned 'fatty liver'. The liver rarely complains until it is badly strained, so this guide connects the symptoms you can notice with the numbers on your report: what SGOT, SGPT, ALP and bilirubin mean, what raises them, and what helps.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Does the Liver Do, and What Does an LFT Measure?",
+    },
+    {
+      type: "paragraph",
+      text: "Your liver filters your blood, makes bile to digest fat, stores energy and processes medicines. A liver function test (LFT) is a group of blood tests that measures enzymes released when liver cells are irritated and pigments that build up when bile cannot flow properly.",
+    },
+    {
+      type: "table",
+      title: "What Each LFT Marker Shows",
+      headers: ["Marker", "What It Shows"],
+      rows: [
+        ["SGOT (AST)", "An enzyme found in the liver, heart and muscle; rises when liver cells are irritated"],
+        ["SGPT (ALT)", "An enzyme found mainly in the liver, so it is the more liver-specific marker"],
+        ["ALP (Alkaline Phosphatase)", "An enzyme from the bile ducts and bone; rises when bile flow is blocked"],
+        ["Total bilirubin", "A yellow pigment from old red blood cells; high levels cause jaundice"],
+        ["Direct bilirubin", "Bilirubin already processed by the liver; rises when bile cannot drain"],
+        ["Indirect bilirubin", "Bilirubin not yet processed; rises with red-cell breakdown or reduced liver processing"],
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "LFT Normal Range: SGOT, SGPT, ALP and Bilirubin",
+    },
+    {
+      type: "paragraph",
+      text: "Enzymes are reported in U/L and bilirubin in mg/dL. Ranges differ between labs, and many print a lower upper limit, nearer 40 U/L for SGOT and SGPT. Some labs give separate ranges for men and women, ALP is higher in children, teenagers and pregnancy, and the doctor interprets those cases. Always compare your result with the range printed on your own report.",
+    },
+    {
+      type: "table",
+      title: "Typical Adult LFT Normal Range",
+      headers: ["Marker", "Typical Adult Range", "Unit"],
+      rows: [
+        ["SGOT (AST)", "About 8 to 48", "U/L"],
+        ["SGPT (ALT)", "About 7 to 56", "U/L"],
+        ["ALP", "About 44 to 147", "U/L"],
+        ["Total bilirubin", "0.1 to 1.2", "mg/dL"],
+        ["Direct bilirubin", "Up to about 0.3", "mg/dL"],
+        ["Indirect bilirubin", "About 0.2 to 0.9 (total minus direct)", "mg/dL"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "A normal LFT is reassuring but does not rule out every liver condition. Fatty liver and early scarring can exist with normal enzymes, which is why doctors sometimes add an ultrasound.",
+    },
+    {
+      type: "interlinking",
+      title: "Check Your Liver Numbers in Garhshankar",
+      description: "An LFT reports bilirubin, SGOT, SGPT and ALP from one blood sample, with reports within 24 hours.",
+      items: [
+        {
+          title: "Liver Function Test Details",
+          description: "See what the panel measures, the fasting advice and how to prepare.",
+          href: "/tests/liver-function-test",
+        },
+        {
+          title: "LFT Test Price in Garhshankar",
+          description: "Check the price and checkup packages that include an LFT.",
+          href: "/prices/lft-test-price-garhshankar",
+        },
+      ],
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Does a High LFT Mean?",
+    },
+    {
+      type: "table",
+      title: "Common LFT Patterns",
+      headers: ["Pattern on Your Report", "What It Often Points To"],
+      rows: [
+        ["SGPT and SGOT raised, bilirubin normal", "Irritation of liver cells, such as fatty liver, viral hepatitis, alcohol or some medicines"],
+        ["ALP and direct bilirubin raised", "A bile flow problem, such as gallstones or a blocked bile duct"],
+        ["Bilirubin raised on its own", "Often red-cell breakdown or a harmless inherited condition such as Gilbert syndrome; needs doctor review"],
+        ["SGOT clearly higher than SGPT", "Can point to alcohol-related injury, though heart and muscle can also raise SGOT"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Is an SGPT of 72 normal? It is above the usual upper limit of about 40 to 56 U/L, so it is mildly raised. Mild rises are common with fatty liver, a recent illness, hard exercise, alcohol or certain medicines, and doctors usually repeat the test and look for the cause. It is rarely an emergency on its own, but it should not be ignored.",
+    },
+    {
+      type: "tip",
+      title: "Dangerous Levels: When to Seek Urgent Care",
+      text: "There is no single dangerous number for everyone. Enzymes many times above the upper limit (often 5 to 10 times), or any rise together with yellow eyes, dark urine, severe abdominal pain, repeated vomiting, confusion, extreme drowsiness or bleeding, needs urgent medical care.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Causes of High SGPT and SGOT, and How to Bring Them Down",
+    },
+    {
+      type: "list",
+      items: [
+        "Fatty liver, linked to excess weight, diabetes and high triglycerides",
+        "Alcohol, even in moderate amounts over time",
+        "Viral hepatitis such as hepatitis A, B or C",
+        "Medicines, including some painkillers, antibiotics, anti-TB drugs and herbal products",
+        "Gallstones or other bile duct problems",
+        "Hard exercise or muscle injury, which mainly raises SGOT",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "To reduce a raised SGPT, the cause has to be treated. That usually means gradual weight loss if you are overweight, regular activity, good control of blood sugar and cholesterol, no alcohol, and a review of your medicines with your doctor. Be careful with herbal or unlabelled remedies and with long-term or heavy use of painkillers, as these can themselves injure the liver. Your doctor will usually repeat the LFT after a few weeks to see the trend.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Liver Damage Symptoms",
+    },
+    {
+      type: "paragraph",
+      text: "Early liver problems often cause no symptoms at all, so a blood test may be the first sign. When symptoms do appear they can include:",
+    },
+    {
+      type: "list",
+      items: [
+        "Unusual tiredness and weakness",
+        "Loss of appetite, nausea or vomiting",
+        "Pain or fullness in the upper right abdomen",
+        "Yellow skin or eyes (jaundice)",
+        "Dark urine and pale or clay-coloured stools",
+        "Itchy skin",
+        "Swelling in the legs or abdomen",
+        "Easy bruising or bleeding",
+      ],
+    },
+    {
+      type: "tip",
+      title: "Do Not Wait for Symptoms",
+      text: "Yellow eyes, severe abdominal pain, repeated vomiting, vomiting blood, black stools, confusion or extreme drowsiness need emergency care at the nearest hospital.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Liver Kharab Hone Ke Lakshan (Hinglish Summary)",
+    },
+    {
+      type: "list",
+      items: [
+        "Shuruaat mein aksar koi lakshan nahi hote",
+        "Bahut thakaan aur kamzori",
+        "Bhookh na lagna, ji machlana ya ulti",
+        "Pet ke upar daayein hisse mein dard ya bhaaripan",
+        "Aankhon aur skin ka peela padna (peelia ya jaundice)",
+        "Peshab ka gehra rang ya halke rang ka mal",
+        "Pairon ya pet mein sujan, khujli, aasani se neel padna",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Peelia, tez pet dard, baar baar ulti, behoshi ya khoon aane par turant hospital jayein. Sirf lakshanon se liver ki bimari tay nahi hoti, isliye LFT blood test karwakar report doctor ko dikhayein.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Fatty Liver Symptoms, Diet and Treatment",
+    },
+    {
+      type: "paragraph",
+      text: "Fatty liver means extra fat has built up in liver cells. It is very common, mostly linked to excess weight, diabetes, high triglycerides and inactivity, and sometimes to alcohol. Most people have no symptoms. Some feel tired or notice a dull ache or fullness in the upper right abdomen. An LFT may show a raised SGPT, but it can also be normal, so doctors confirm fatty liver with an ultrasound or other scans.",
+    },
+    {
+      type: "table",
+      title: "Fatty Liver Diet: Eat More vs Limit",
+      headers: ["Eat More", "Limit or Avoid"],
+      rows: [
+        ["Vegetables and fruit, especially high-fibre ones", "Sugary drinks, sweets and bakery items"],
+        ["Whole grains such as oats and brown rice", "White bread, maida and refined snacks"],
+        ["Dals, chana and other beans", "Deep-fried foods such as samosa, pakora and chips"],
+        ["A small handful of nuts and seeds", "Excess ghee, butter, cream and vanaspati"],
+        ["Fish such as sardines and mackerel, if you eat fish", "Fatty and processed meats"],
+        ["Water and unsweetened drinks", "Alcohol"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Treatment of fatty liver is mainly lifestyle. Gradual weight loss, regular exercise such as brisk walking for about 150 minutes a week, good control of blood sugar and cholesterol, and avoiding alcohol can reduce liver fat. Even modest weight loss helps. Your doctor may also treat related conditions such as diabetes or high cholesterol, and will advise follow-up tests. Do not start herbal liver tonics or supplements without asking your doctor.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Jaundice Symptoms and the Bilirubin Test",
+    },
+    {
+      type: "paragraph",
+      text: "Jaundice is a yellow colour of the skin and eyes caused by too much bilirubin in the blood. It often comes with dark urine, pale stools, itching and tiredness. Common causes include hepatitis, gallstones, a blocked bile duct and red-cell breakdown. The bilirubin results in an LFT (total, direct and indirect) help your doctor narrow down the cause. Jaundice in a newborn is common, but it should always be checked by a paediatrician.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Foods for Liver Health and How to Improve Liver Function Naturally",
+    },
+    {
+      type: "list",
+      items: [
+        "Eat plenty of vegetables, fruit, whole grains, dals and nuts",
+        "Keep sugar, deep-fried food and bakery items low",
+        "Stay at a healthy weight and stay active most days",
+        "Avoid alcohol, or keep it very limited if your doctor allows it",
+        "Take medicines only as prescribed, and avoid unneeded painkillers and herbal remedies",
+        "Ask your doctor about hepatitis A and B vaccination",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "There is no food or 'detox' product that cleans the liver. The most reliable way to look after it is to remove what strains it and to check your numbers with a blood test.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Who Should Get an LFT, and How Often?",
+    },
+    {
+      type: "table",
+      title: "Suggested LFT Testing",
+      headers: ["Group", "Suggested Testing"],
+      rows: [
+        ["Adults in a routine health checkup", "Once a year as part of a checkup, or as your doctor advises"],
+        ["Overweight, diabetes, high cholesterol or fatty liver", "Every 6 to 12 months, or as your doctor advises"],
+        ["People on long-term medicines that affect the liver", "As your doctor schedules, often every few months"],
+        ["Heavy or regular alcohol use, or hepatitis exposure", "As advised by your doctor"],
+        ["Yellow eyes, dark urine, upper abdominal pain or unexplained tiredness", "As soon as possible, and see a doctor"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: `At our centre the liver function test is ₹${getTestPrice("liver-function-test")}, with free home sample collection across Garhshankar. We advise an 8 to 10 hour fast, with plain water allowed, and no alcohol for 48 hours before the test. Reports arrive within 24 hours on WhatsApp and email.`,
+    },
+    {
+      type: "interlinking",
+      title: "Related Tests in Garhshankar",
+      description: "Tests doctors often advise alongside an LFT.",
+      items: [
+        {
+          title: "Lipid Profile Test",
+          description: "Fatty liver often goes with high triglycerides and cholesterol.",
+          href: "/tests/lipid-profile",
+        },
+        {
+          title: "Blood Sugar & HbA1c Test",
+          description: "Diabetes is a common cause of fatty liver.",
+          href: "/tests/blood-sugar-test",
+        },
+        {
+          title: "Full Body Checkup Packages",
+          description: "Packages that include liver, kidney, lipid and sugar tests.",
+          href: "/prices/full-body-checkup-price-garhshankar",
+        },
+        {
+          title: "Free Home Sample Collection",
+          description: "Book doorstep blood collection anywhere in Garhshankar.",
+          href: "/services/home-sample-collection",
+        },
+      ],
+    },
+    {
+      type: "success",
+      title: "Key Takeaway",
+      text: "The liver is quiet until it is badly strained, so an LFT is how you find trouble early. Read SGOT, SGPT, ALP and bilirubin against the range on your own report, treat the cause behind any raised value with your doctor, and get urgent care for yellow eyes, dark urine or severe abdominal pain.",
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Book Your Liver Function Test",
+    },
+    {
+      type: "paragraph",
+      text: "Bhangal Clinical Laboratories & ECG Center is located opposite Civil Hospital on Sri Anandpur Sahib Road, Garhshankar, Hoshiarpur district, Punjab. We are open Monday to Friday 7:30 AM to 8:00 PM, Saturday 8:30 AM to 5:30 PM, and Sunday 9:00 AM to 4:00 PM (with dedicated hours for the elderly from 9:00 AM to 5:00 PM daily). Walk in, call ahead, or book a home sample collection.",
+    },
+    {
+      type: "interlinking",
+      title: "Areas We Serve",
+      description: "We provide home sample collection and diagnostic services across the following locations.",
+      items: [
+        {
+          title: "Garhshankar",
+          description: "Liver function test and free home sample collection.",
+          href: "/locations/lft-test-in-garhshankar",
+        },
+        { title: "Hoshiarpur", description: "Diagnostic laboratory services." },
+        { title: "Nawanshahr", description: "Health checkups and pathology tests." },
+      ],
+    },
+    {
+      type: "references",
+      items: [
+        {
+          title: "Liver Diseases",
+          publisher: "MedlinePlus",
+          url: "https://medlineplus.gov/liverdiseases.html",
+        },
+        {
+          title: "Liver Disease",
+          publisher: "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+          url: "https://www.niddk.nih.gov/health-information/liver-disease",
+        },
+        {
+          title: "Jaundice",
+          publisher: "NHS UK",
+          url: "https://www.nhs.uk/conditions/jaundice/",
+        },
+      ],
+    },
+  ],
+
+  faq: [
+    {
+      question: "What are the signs of poor liver function?",
+      answer:
+        "Often there are none early on. Later signs include tiredness, loss of appetite, nausea, upper right abdominal discomfort, yellow skin or eyes, dark urine, pale stools, itching and swelling in the legs or abdomen. An LFT blood test is how liver problems are usually found.",
+    },
+    {
+      question: "What are the symptoms of fatty liver?",
+      answer:
+        "Most people have no symptoms. Some feel tired or notice a dull ache or fullness in the upper right abdomen. Fatty liver is usually found through an ultrasound or a raised SGPT on an LFT.",
+    },
+    {
+      question: "What are the symptoms of jaundice?",
+      answer:
+        "Yellow skin and eyes, dark urine, pale stools, itching and tiredness. Jaundice needs a doctor's review, because the cause can range from hepatitis and gallstones to red-cell breakdown.",
+    },
+    {
+      question: "What are the SGOT and SGPT normal ranges?",
+      answer:
+        "For adults, SGOT is about 8 to 48 U/L and SGPT about 7 to 56 U/L. Many labs print a lower upper limit near 40 U/L, so compare with the range on your own report.",
+    },
+    {
+      question: "What is the normal range of bilirubin and ALP?",
+      answer:
+        "Total bilirubin is typically 0.1 to 1.2 mg/dL, with direct bilirubin up to about 0.3 mg/dL. ALP is about 44 to 147 U/L in adults and is higher in children, teenagers and pregnancy.",
+    },
+    {
+      question: "Is 72 SGPT normal?",
+      answer:
+        "It is above the usual upper limit, so it counts as mildly raised. Common reasons are fatty liver, alcohol, recent illness, hard exercise or medicines. Your doctor will usually repeat the test and look for the cause.",
+    },
+    {
+      question: "What causes high liver enzymes?",
+      answer:
+        "Common causes are fatty liver, alcohol, viral hepatitis, certain medicines and herbal products, and gallstones or bile duct problems. Hard exercise or muscle injury can raise SGOT.",
+    },
+    {
+      question: "What are dangerous levels on a liver function test?",
+      answer:
+        "There is no single number. Enzymes many times above the upper limit, or any rise with yellow eyes, dark urine, severe abdominal pain, repeated vomiting, confusion or bleeding, needs urgent medical care.",
+    },
+    {
+      question: "How can I reduce SGPT levels?",
+      answer:
+        "Treat the cause. That usually means gradual weight loss, regular exercise, controlling blood sugar and cholesterol, avoiding alcohol and reviewing medicines with your doctor. Avoid herbal remedies and unneeded painkillers unless your doctor advises, and repeat the LFT as advised.",
+    },
+    {
+      question: "Can LFT confirm fatty liver?",
+      answer:
+        "No. An LFT may show a raised SGPT, but it can also be normal in fatty liver. Doctors confirm it with an ultrasound or other scans.",
+    },
+    {
+      question: "How can I check liver function at home?",
+      answer:
+        "Not reliably. Symptoms give only a rough idea. A liver function test on a blood sample is the dependable way to check, and we offer free home sample collection across Garhshankar.",
+    },
+    {
+      question: "What is the best test to check the liver?",
+      answer:
+        "A liver function test is the usual first test. Your doctor may add an ultrasound or other tests depending on your symptoms and results.",
+    },
+    {
+      question: "Is the LFT normal range different in pregnancy?",
+      answer:
+        "ALP normally rises in pregnancy, while SGOT, SGPT and bilirubin generally stay in the usual range. Severe itching, especially on the palms and soles, in pregnancy should be reported to your doctor straight away.",
+    },
+    {
+      question: "How often should I get an LFT?",
+      answer:
+        "As part of a yearly checkup for most adults, and every 6 to 12 months if you are overweight, have diabetes, high cholesterol or fatty liver, or take medicines that affect the liver. Your doctor will advise the interval.",
+    },
+    {
+      question: "एलएफटी ज्यादा होने पर क्या होता है?",
+      answer:
+        "एलएफटी ज्यादा आने का मतलब है कि लिवर एंजाइम (SGOT, SGPT, ALP) या बिलीरुबिन सामान्य सीमा से ऊपर हैं। यह फैटी लिवर, वायरल हेपेटाइटिस, शराब, कुछ दवाओं या पित्त नली की रुकावट जैसे कारणों से हो सकता है। सिर्फ रिपोर्ट से बीमारी तय नहीं होती, इसलिए रिपोर्ट अपने डॉक्टर को दिखाएं। पीलिया, गहरे रंग का पेशाब, तेज पेट दर्द, उल्टी या बहुत कमजोरी हो तो तुरंत अस्पताल जाएं।",
+    },
+    {
+      question: "एलएफटी टेस्ट नॉर्मल रेंज क्या है?",
+      answer:
+        "आम तौर पर वयस्कों में SGOT लगभग 8 से 48 U/L, SGPT लगभग 7 से 56 U/L, ALP लगभग 44 से 147 U/L और कुल बिलीरुबिन 0.1 से 1.2 mg/dL माना जाता है। हर लैब की रेंज थोड़ी अलग होती है, इसलिए अपनी रिपोर्ट में लिखी रेंज से तुलना करें।",
+    },
+  ],
+
+  cta: {
+    title: "Book Your Liver Function Test Today",
+    description:
+      "Looking for an LFT in Garhshankar? Book with free home sample collection, clear pricing and reports within 24 hours.",
+    serviceName: "Liver Function Test (LFT)",
+    serviceLink: "/tests/liver-function-test",
+    bookingLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20want%20to%20book%20a%20Liver%20Function%20Test%20(LFT).%20Please%20share%20the%20available%20slots.`,
+    whatsappLink: `https://wa.me/${SITE_CONFIG.whatsapp}?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Liver%20Function%20Test%20(LFT).`,
+    features: [
+      "Complete 6-Marker LFT Panel",
+      "Free Home Collection",
+      "Reports Within 24 Hours",
+      "Lipid & Sugar Tests Can Be Added",
+    ],
+  },
+},
 ];

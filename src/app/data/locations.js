@@ -3079,6 +3079,279 @@ homeCollection:false,
   hours: "Monday – Friday: 7:30 AM – 8:00 PM | Saturday: 8:30 AM – 5:30 PM | Sunday: 9:00 AM – 4:00 PM",
   elderlyHours: "Monday – Sunday: 9:00 AM – 5:00 PM",
 },
+{
+  id: 13,
+  slug: "lft-test-in-garhshankar",
+  city: "Garhshankar",
+  homeCollection: true,
+  state: "Punjab",
+  title: "Liver Function Test (LFT) in Garhshankar",
+  shortDescription:
+    "Book a liver function test (LFT) in Garhshankar at Bhangal Clinical Laboratories & ECG Center with free home collection, early centre hours for fasting samples and reports within 24 hours.",
+
+  seo: {
+    title: "Liver Function Test in Garhshankar | Home Collection",
+    // 52 chars
+    description:
+      "Book an LFT (liver function test) in Garhshankar at Bhangal Clinical Laboratories with free home collection and reports within 24 hours.",
+    // 136 chars
+    keywords: [
+      "lft test in garhshankar",
+      "lft test garhshankar",
+      "liver function test garhshankar",
+      "lft test near me",
+      "liver function test near me",
+      "lft test at home",
+      "lft test home collection garhshankar",
+      "lft test lab near me",
+      "best lab for lft test garhshankar",
+      "lft test hoshiarpur",
+    ],
+  },
+
+  overview: {
+    heading: "Liver Function Test (LFT) in Garhshankar",
+    paragraphs: [
+      "Yellow eyes, tiredness, upper abdominal discomfort or a flagged SGPT on a routine report are the usual reasons people in Garhshankar book a liver function test. Bhangal Clinical Laboratories & ECG Center, opposite Civil Hospital on Sri Anandpur Sahib Road, reports bilirubin (total, direct and indirect), SGOT, SGPT and ALP from one blood sample for ₹500.",
+      "We advise an 8 to 10 hour fast for the test, and the centre opens from 7:30 AM on weekdays, so an early sample is easy to plan. Free home sample collection is available across Garhshankar and nearby villages, so call to confirm a morning slot. Reports arrive within 24 hours on WhatsApp and email, and a lipid profile or blood sugar test can be added to the same visit, since fatty liver often goes with high cholesterol and diabetes.",
+    ],
+    highlights: [
+      "6 Liver Markers in One Sample",
+      "Free Home Collection in Garhshankar",
+      "Early Centre Hours for Fasting Samples",
+      "Lipid & Sugar Tests Can Be Added",
+      "Reports Within 24 Hours",
+    ],
+  },
+
+  popularTests: {
+    heading: "Liver Function & Related Tests in Garhshankar",
+    test: [
+      "liver-function-test",
+      "lipid-profile",
+      "blood-sugar-test",
+      "cbc-test",
+      "kidney-function-test",
+      "thyroid-profile",
+      "vitamin-b12-test",
+    ],
+  },
+
+  packages: [
+    "bcl-med-health-pro-package",
+    "bhangal-basic-profile",
+    "bhangal-diabetic-profile",
+    "bhangal-advance-full-body-checkup",
+  ],
+
+  process: {
+    heading: "How to Get an LFT Test in Garhshankar",
+    steps: [
+      {
+        icon: "search",
+        title: "Choose Your Test",
+        description:
+          "Book the ₹500 liver function test on its own, or pick a checkup package that includes it.",
+      },
+      {
+        icon: "calendar",
+        title: "Book a Morning Slot",
+        description:
+          "Call +91 89680-38602 or message us on WhatsApp and choose a centre visit or free home collection.",
+      },
+      {
+        icon: "lab",
+        title: "Fast 8 to 10 Hours",
+        description:
+          "Have only plain water after dinner and avoid alcohol for 48 hours. A trained technician then collects your sample.",
+      },
+      {
+        icon: "report",
+        title: "Receive Your Report",
+        description:
+          "Your digital report arrives within 24 hours on WhatsApp and email for review with your doctor.",
+      },
+    ],
+  },
+
+  whyChoose: {
+    features: [
+      {
+        icon: "activity",
+        title: "Complete Liver Panel",
+        description:
+          "Bilirubin, SGOT, SGPT and ALP are reported together in one panel.",
+      },
+      {
+        icon: "clock",
+        title: "Fasting-Friendly Timings",
+        description:
+          "The centre opens at 7:30 AM Monday to Friday, which suits people who have fasted overnight.",
+      },
+      {
+        icon: "home",
+        title: "Free Home Collection",
+        description:
+          "Skip the trip while fasting. A technician can collect the sample at your home across Garhshankar.",
+      },
+      {
+        icon: "check",
+        title: "Reports Within 24 Hours",
+        description:
+          "Digital reports are delivered on WhatsApp and email within 24 hours.",
+      },
+      {
+        icon: "award",
+        title: "Add Lipid or Sugar Tests",
+        description:
+          "Fatty liver often goes with high cholesterol or diabetes, so related tests can be added to the same sample.",
+      },
+      {
+        icon: "shield",
+        title: "Partner Laboratory Processing",
+        description:
+          "Samples are collected cleanly by trained staff and processed by a partner laboratory.",
+      },
+    ],
+  },
+
+  areas: [
+    "Garhshankar City",
+    "Civil Hospital Area",
+    "Sri Anandpur Sahib Road",
+    "Railway Road",
+    "Main Bazaar",
+    "Nawanshahr Road",
+    "Hoshiarpur Road",
+    "Banga Road",
+    "Mahilpur Road",
+    "Saila Khurd",
+    "Binewal",
+    "Denowal Kalan",
+    "Denowal Khurd",
+    "Chak Guru",
+    "Pojewal",
+    "Pandori",
+    "Purhiran",
+    "Chak Singha",
+    "Bharta",
+    "Nearby Villages of Garhshankar",
+  ],
+
+  hubLinks: {
+    heading: "Liver Health & LFT Resources for Garhshankar Patients",
+    badge: "Garhshankar Central Diagnostics Hub",
+    description:
+      "Understand the test and its normal range, compare prices and packages, or read about liver symptoms, fatty liver and diet.",
+    items: [
+      {
+        title: "LFT Test Details & Normal Range",
+        subtitle: "Test Guide",
+        description:
+          "See what the test measures, fasting advice, normal ranges and report timing.",
+        href: "/tests/liver-function-test",
+        icon: "FiActivity",
+        badge: "Test Overview",
+        badgeColor: "bg-teal-100 text-teal-700 border-teal-200",
+        btnText: "Explore Test Details",
+        tag: "Test Guide",
+      },
+      {
+        title: "LFT Test Price in Garhshankar",
+        subtitle: "₹500 Price & Package List",
+        description:
+          "Check the LFT price and the checkup packages that include it.",
+        href: "/prices/lft-test-price-garhshankar",
+        icon: "FiTag",
+        badge: "Price & Packages",
+        badgeColor: "bg-amber-100 text-amber-700 border-amber-200",
+        btnText: "View Price List",
+        tag: "Cost & Rates",
+      },
+      {
+        title: "Liver Damage & Fatty Liver Symptoms Guide",
+        subtitle: "SGOT, SGPT, Bilirubin, Diet & Treatment",
+        description:
+          "Liver damage and fatty liver symptoms, jaundice signs, enzyme ranges, causes and diet basics.",
+        href: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide",
+        icon: "FiBookOpen",
+        badge: "Health Article",
+        badgeColor: "bg-blue-100 text-blue-700 border-blue-200",
+        btnText: "Read Full Guide",
+        tag: "Educational",
+      },
+    ],
+  },
+
+  relatedLinks: {
+    heading: "Explore Related LFT Pages",
+    links: [
+      {
+        label: "Liver Function Test Details",
+        description: "What the panel measures, fasting advice and report timing.",
+        slug: "/tests/liver-function-test",
+      },
+      {
+        label: "LFT Test Price in Garhshankar",
+        description: "Current price and checkup packages that include an LFT.",
+        slug: "/prices/lft-test-price-garhshankar",
+      },
+      {
+        label: "Liver Damage & Fatty Liver Symptoms Guide",
+        description: "Symptoms, SGOT, SGPT and bilirubin ranges, causes and diet.",
+        slug: "/blogs/liver-damage-fatty-liver-symptoms-lft-guide",
+      },
+    ],
+  },
+
+  blogs: [
+    "liver-damage-fatty-liver-symptoms-lft-guide",
+    "normal-cholesterol-level-symptoms-diet-guide",
+    "full-body-checkup-full-guide",
+  ],
+  services: ["blood-tests", "home-sample-collection"],
+
+  faq: [
+    {
+      question: "Where can I get an LFT test in Garhshankar?",
+      answer:
+        "You can get a liver function test (LFT) at Bhangal Clinical Laboratories & ECG Center, Opposite Civil Hospital, Sri Anandpur Sahib Road, Garhshankar, or book free home sample collection.",
+    },
+    {
+      question: "Is home sample collection available for an LFT in Garhshankar?",
+      answer:
+        "Yes. Free home sample collection is available across Garhshankar and nearby villages. Because we advise fasting, please call +91 89680-38602 or message on WhatsApp to confirm a morning slot.",
+    },
+    {
+      question: "Do I need to fast before an LFT, and can I drink water?",
+      answer:
+        "We advise a fast of 8 to 10 hours, usually overnight. Plain water is allowed, but avoid food, tea, coffee, juice and alcohol during the fast. If your doctor has told you a non-fasting test is fine, follow their instruction and tell us when booking.",
+    },
+    {
+      question: "How much does an LFT test cost in Garhshankar?",
+      answer:
+        "The liver function test is ₹500, with free home sample collection available. See our price page for checkup packages that include it.",
+    },
+    {
+      question: "How soon will I get my LFT report?",
+      answer:
+        "Reports are delivered within 24 hours on WhatsApp and email, or you can collect a printed copy from our centre.",
+    },
+    {
+      question: "Can I add a lipid profile or blood sugar test to my LFT sample?",
+      answer:
+        "Yes. A lipid profile or blood sugar test can be added to the same fasting sample, which is useful because fatty liver is often linked with high cholesterol and diabetes. Each test is priced separately.",
+    },
+    {
+      question: "What are your centre hours and senior citizen hours?",
+      answer:
+        "Our centre is open Monday to Friday from 7:30 AM to 8:00 PM, Saturday from 8:30 AM to 5:30 PM, and Sunday from 9:00 AM to 4:00 PM. Dedicated elderly hours run Monday to Sunday from 9:00 AM to 5:00 PM.",
+    },
+  ],
+
+  hours: "Monday – Friday: 7:30 AM – 8:00 PM | Saturday: 8:30 AM – 5:30 PM | Sunday: 9:00 AM – 4:00 PM",
+  elderlyHours: "Monday – Sunday: 9:00 AM – 5:00 PM",
+},
 
 ];
 
